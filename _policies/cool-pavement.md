@@ -81,7 +81,7 @@ All **non-arterial surfaces** (parking lanes, alleys, sidewalks) must use:
 
 #### Real-World Examples
 - **[Phoenix, AZ](https://www.phoenix.gov/administration/departments/streets/initiatives/pavement-maintenance/cool-pavement-program.html):** CoolSeal pilot observed surface temperature reductions up to 12°F at midday.
-- **[Los Angeles, CA](https://streetsla.lacity.org/cool-pavement-pilot-program):** Reflective coatings reduced ambient air temperatures by up to 2.1°F during heat events.
+- **[Los Angeles, CA](https://doi.org/10.1088/2515-7620/ad2a8e):** A field study of reflective coatings in the Pacoima neighborhood, in a project by the coating maker GAF, measured afternoon air up to 1.9°C (3.4°F) cooler on coated streets during a September 2022 heatwave. This is the largest effect measured, not the typical one.
 
 ## Policy 2: Right to Cool (Baseline Housing Standard)
 

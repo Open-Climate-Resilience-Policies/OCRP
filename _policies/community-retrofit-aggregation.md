@@ -40,8 +40,8 @@ This policy establishes the **Community Retrofit Aggregation & Financing Tool (C
 
 **Real-World Examples:**
 * **Energiesprong, Netherlands:** The [Energiesprong approach](https://www.energiesprong.org/) pioneered street-by-street deep retrofits using prefabricated facades and roofs, cutting installation time to days and enabling financing through energy savings.
-* **Bristol, UK:** The city's [Retrofit West program](https://www.retrofitwest.org.uk/) aggregates demand across neighborhoods to train local workers and deliver coordinated whole-house retrofits with verified energy savings.
-* **Belgium:** The [EnergyHop program](https://energyhop.eu/) combines neighborhood aggregation with standardized technical packages and consumer protection frameworks, reducing retrofit costs by 20-30%.
+* **Bristol, UK:** [Retrofit West](https://www.westofengland-ca.gov.uk/what-we-do/environment/retrofit-west-advice-service/), funded by the West of England Combined Authority, guides homeowners and landlords through a retrofit. A [sister program](https://www.westofengland-ca.gov.uk/what-we-do/environment/retrofit-west-business-support/) trains local trades.
+* **Belgium:** The EnergyHop program combines neighborhood aggregation with standardized technical packages and consumer protection frameworks, reducing retrofit costs by 20-30%. (Unverified: the linked website no longer exists, and no trace of a program with this name has been found.)
 
 ---
 

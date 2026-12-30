@@ -52,7 +52,7 @@ The City Charter is amended to require a **"Carbon Budget"** be passed simultane
 3.  **The "Gatekeeper" Rule:** No capital project (e.g., a new road or library) can be approved for funding unless its projected emissions fit within the department's remaining Carbon Cap.
 
 **Real-World Example:**
-* **Oslo, Norway:** Since 2017, [Oslo has integrated its climate budget](https://www.oslo.kommune.no/politics-and-administration/green-oslo/best-practices/climate-budget/#gref) into its financial budget. They count carbon reduction measures line-by-line. If a measure (e.g., electric buses) is delayed, the budget is "unbalanced," and the city must cut emissions elsewhere or stop projects to close the gap.
+* **Oslo, Norway:** Since 2017, [Oslo has integrated its climate budget](https://www.klimaoslo.no/oslos-climate-budget-this-is-how-it-works/) into its financial budget. They count carbon reduction measures line-by-line. If a measure (e.g., electric buses) is delayed, the budget is "unbalanced," and the city must cut emissions elsewhere or stop projects to close the gap.
 
 ## Policy 2: "Buy Clean" Infrastructure (Concrete & Steel)
 

@@ -74,7 +74,7 @@ Batteries are expensive. The utility shall subsidize them because shared storage
 3.  **Islanding Guarantee:** The homeowner retains 100% control during a grid outage. The battery automatically disconnects from the grid ("islands") to power the home indefinitely using solar.
 
 **Real-World Example:**
-* **[Green Mountain Power (Vermont, USA)](https://greenmountainpower.com/rebates-programs/home-battery-backup/):** Operates the "BYOD" program. They pay customers up to **$10,500 upfront** to install batteries. In exchange, GMP accesses that stored power during peaks. This saved all ratepayers (even those without batteries) over $3 million in just one year by avoiding expensive peak power purchases.
+* **[Green Mountain Power (Vermont, USA)](https://greenmountainpower.com/rebates-programs/home-energy-storage/bring-your-own-device/):** Operates the "BYOD" program. They pay customers up to **$10,500 upfront** to install batteries. In exchange, GMP accesses that stored power during peaks. Its stored energy network [saved all ratepayers](https://greenmountainpower.com/news/gmps-energy-storage-programs-deliver-3-million-in-savings/) (even those without batteries) about $3 million in 2020 by avoiding expensive peak power purchases.
 
 ## Policy 2: The "Mobile Power Plant" Standard (V2G/V2H)
 

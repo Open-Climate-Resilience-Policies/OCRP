@@ -55,8 +55,8 @@ co_benefits:
 - Dual land use efficiency
 - Local energy production
 related_policies:
-- renewable-energy-targets
-- eu-renewable-energy-directive
+- eco-roof-energy-resilience-mandate
+- right-to-charge
 date: '2025-12-21'
 slug: solar-parking
 keywords:

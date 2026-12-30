@@ -82,7 +82,7 @@ The City will adopt a **"Daylighting" Zoning Code**. When a developer wants to r
 
 **Why It Works:**
 * **Flood Control:** Natural streams absorb heavy rain like a sponge; pipes just overflow.
-* **Natural Air Conditioning:** Open water cools the air around it, lowering the ["Urban Heat Island"](https://www.epa.gov/heatisland) effect.
+* **Natural Air Conditioning:** Open water cools the air around it, lowering the ["Urban Heat Island"](https://www.epa.gov/heatislands) effect.
 
 **Real-World Example:**
 * **Seoul, South Korea:** The city tore down a major highway to uncover the **[Cheonggyecheon Stream](https://www.landscapeperformance.org/case-study-briefs/cheonggyecheon-stream-restoration-project)**. It lowered the temperature of the area by nearly 6°C and brought back fish and birds that hadn't been seen for decades.

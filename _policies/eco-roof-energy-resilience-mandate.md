@@ -116,4 +116,4 @@ To satisfy the requirement for insulation, the policy legally defines a "Complia
 | **Commercial "Choice" (Solar or Green)** | [France (Climate & Resilience Law)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043956924) |
 | **Mandatory Residential Solar** | [California (Title 24)](https://www.energy.ca.gov/), [Tokyo (2025 Mandate)](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/cap_and_trade-index-files-kankyo4760) |
 | **Green Roof Coverage %** | [Toronto (Green Roof Bylaw)](https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/), Hamburg |
-| **Phase-In Timeline** | [European Union (Solar Rooftop Initiative)](https://ec.europa.eu/info/news/welcome-board-agreement-faster-solar-energy-deployment-and-new-rules-supporting-union-industry_en) |
+| **Phase-In Timeline** | [European Union (Solar Rooftop Initiative)](https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en) |

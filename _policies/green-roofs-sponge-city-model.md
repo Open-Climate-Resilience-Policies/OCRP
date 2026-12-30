@@ -40,9 +40,9 @@ related_policies:
 Atmospheric rivers and convective downpours now deliver multi-hour rainfall pulses that exceed the design envelope of traditional grey drainage. European and North American cities that paired **green roofs**, **biosolar systems**, and **permeable public space** documented measurable reductions in combined sewer overflows (CSO), roof membrane failures, and surface temperatures. This policy converts those precedents into enforceable mandates with calibration pathways rather than slogans.
 
 **Real-World Examples:**
-- **Copenhagen, Denmark:** The city's [Climate Adaptation Plan](https://en.klimatilpasning.dk/) requires all new buildings to manage stormwater on-site through green roofs, permeable surfaces, and blue-green infrastructure, achieving 30% CSO reduction.
+- **Copenhagen, Denmark:** The city's Climate Adaptation Plan requires all new buildings to manage stormwater on-site through green roofs, permeable surfaces, and blue-green infrastructure, achieving 30% CSO reduction. (Unverified: the earlier link no longer works, and no source has been found yet for the requirement or the figure.)
 - **Portland, Oregon:** The [Green Streets program](https://www.portland.gov/bes/green-street-stewards/green-street-stewards) integrates bioswales and permeable pavement into right-of-way reconstructions, treating 5 billion gallons of stormwater annually.
-- **China's Sponge Cities:** The [national Sponge City initiative](http://www.china.org.cn/china/2017-10/13/content_41723964.htm) mandates that 30 pilot cities absorb and reuse 70% of rainfall through green roofs, permeable surfaces, and retention ponds by 2030.
+- **China's Sponge Cities:** The [national Sponge City initiative](https://eprints.whiterose.ac.uk/id/eprint/158437/1/Building-climate-resilience-and-water-security-in-cities-lessons-from-the-Sponge-City-of-Wuhan-China-final.pdf) aims to retain 70 to 90% of average annual rainwater on site through green infrastructure. Each of its 30 pilot cities was asked to build 20% of its land to this standard by 2020 and 80% by 2030.
 
 ## Scope
 

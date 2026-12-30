@@ -19,8 +19,8 @@ policy_area:
 status: draft
 jurisdiction: municipal / regional
 related_policies:
-- solar-ready-buildings
-- tenant-energy-rights
+- eco-roof-energy-resilience-mandate
+- right-to-charge
 official_sources:
 - url: https://en.wikipedia.org/wiki/Brise_soleil
   title: 'Wikipedia: Brise soleil'
@@ -64,7 +64,7 @@ Traditional solar requires permits, electricians, and inspections. "Balcony Sola
     * *Safety:* Systems must use certified micro-inverters that auto-shutoff during grid outages (anti-islanding) and comply with UL 1741 / IEEE 1547 / EN 50549-1.
 
 **Real-World Example:**
-* **Germany:** In 2024, [Germany recognized balcony solar](https://www.bundesnetzagentur.de/EN/Areas/Energy/Companies/RenewableEnergy/Facts_Figures_EEG/start.html) as a "privileged measure" under its plug-in PV guidance, meaning landlords can no longer block compliant systems without substantial cause (see BNetzA/DKE guidance).
+* **Germany:** Since 2024, [section 554 of the Civil Code (in German)](https://www.gesetze-im-internet.de/bgb/__554.html) lets tenants ask the landlord to allow plug-in solar devices. The landlord can refuse only if the change would be unreasonable for them, even after weighing the interests of the tenant.
 
 ## Policy 2: The "Right to Shade" (Geneva Model)
 
@@ -77,7 +77,7 @@ Air conditioning is reactive (removing heat after it enters). Shutters are proac
 2.  **Retrofit Right:** Tenants in existing buildings have the "Right to Shade." Landlords cannot unreasonably deny the installation of **non-permanent** external shading (e.g., clamp-on awnings or suction-mounted shutters) that do not drill into the facade.
 
 **Real-World Example:**
-* **Geneva, Switzerland:** [Building codes](https://www.ge.ch/legislation/rsg/f/s/rsg_l5_05.html) effectively mandate external shading to meet energy efficiency targets. This is why most Swiss apartments feature "storen" (external blinds) that can be lowered during the day, drastically reducing the need for AC even in summer heatwaves.
+* **Geneva, Switzerland:** [Building codes](https://silgeneve.ch/legis/data/rsg_l5_05.htm) effectively mandate external shading to meet energy efficiency targets. This is why most Swiss apartments feature "storen" (external blinds) that can be lowered during the day, drastically reducing the need for AC even in summer heatwaves. (Unverified: the linked building law does not mention external shading, and no other source has been found yet.)
 * **United Kingdom:** The new [**"Part O" Building Regulation**](https://www.gov.uk/government/publications/overheating-approved-document-o) (2022) legally requires new homes to be designed to limit overheating, explicitly pushing developers toward external shading rather than just adding more AC.
 
 ## Policy 3: Grid Safety & "Breaker Masking"
