@@ -87,7 +87,8 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          # html-validate 11.30 needs Node 22.22 or later
+          node-version: '22'
           cache: 'npm'
 
       - name: Install html-validate
@@ -120,7 +121,8 @@ jobs:
 
   accessibility:
     name: Accessibility Testing
-    runs-on: ubuntu-latest
+    # Playwright 1.57 does not support the newer Ubuntu behind ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: jekyll-build
     steps:
       - name: Checkout repository
@@ -157,7 +159,8 @@ jobs:
 
   behavior-tests:
     name: Behavior Testing
-    runs-on: ubuntu-latest
+    # Playwright 1.57 does not support the newer Ubuntu behind ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: jekyll-build
     steps:
       - name: Checkout repository
