@@ -9,8 +9,9 @@ layout: default
   <p class="policy-summary"><strong>{{ page.summary }}</strong></p>
   {% endif %}
 
-  {% if page.jurisdiction or page.date_enacted or page.legal_reference %}
+  {% if page.status or page.jurisdiction or page.date_enacted or page.legal_reference %}
   <div class="policy-metadata">
+    {% if page.status %}<div><strong>Status:</strong> {{ page.status | capitalize }}</div>{% endif %}
     {% if page.jurisdiction %}<div><strong>Jurisdiction:</strong> {{ page.jurisdiction }}</div>{% endif %}
     {% if page.date_enacted %}<div><strong>Date Enacted:</strong> {{ page.date_enacted | date: "%B %d, %Y" }}</div>{% endif %}
     {% if page.legal_reference %}<div><strong>Legal Reference:</strong> {{ page.legal_reference }}</div>{% endif %}
