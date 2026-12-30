@@ -22,4 +22,4 @@ Add timelines, costs, responsible parties, and enforcement mechanisms.
 
 ## References
 
-Add `official_sources` entries in the frontmatter for authoritative citations.
+Add `official_sources` entries in the frontmatter for authoritative citations. Put general introductions (such as Wikipedia) and home pages in `background_reading`, in the same format.

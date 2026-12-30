@@ -13,9 +13,9 @@ official_sources:
   - url: "https://energy.ec.europa.eu/topics/renewable-energy/geothermal-energy_en"
     title: "European Commission — Geothermal energy overview and policy instruments"
     accessed: "2025-12-28"
-  - url: "https://www.irena.org/Publications/2023/11/Geothermal-Market-Report-2023"
-    title: "International Renewable Energy Agency — Geothermal Market Report 2023"
-    accessed: "2025-12-28"
+  - url: "https://www.irena.org/Publications/2023/Feb/Global-geothermal-market-and-technology-assessment"
+    title: "International Renewable Energy Agency and International Geothermal Association — Global geothermal market and technology assessment (2023)"
+    accessed: "2026-12-30"
   - url: "https://www.iea-gia.org/our-members/germany"
     title: "IEA Geothermal Implementing Agreement — Germany deep geothermal and district heat profile"
     accessed: "2025-12-28"
@@ -63,8 +63,8 @@ This ordinance expresses power and heat obligations in **megawatts (MW)** for in
 ## Evidence Snapshots
 
 **Real-World Examples:**
-- **Munich, Germany:** The city's [geothermal district heating system](https://www.swm.de/english/company/energy-supply/geothermal-energy) serves thousands of homes with deep geothermal wells (up to 3,000m), demonstrating firm baseload heat delivery with transparent tariff structures.
-- **Hellisheidi, Iceland:** The [Hellisheidi Geothermal Power Plant](https://www.on.is/en/about-on/power-generation/hellisheidi-geothermal-power-plant/) combines electricity generation with direct carbon capture and reinjection, showing how traffic-light protocols and real-time monitoring ensure safety.
+- **Munich, Germany:** The city's [geothermal district heating system](https://www.swm.de/unternehmen/geothermie) serves thousands of homes with deep geothermal wells (up to 3,000m), demonstrating firm baseload heat delivery with transparent tariff structures.
+- **Hellisheidi, Iceland:** The [Hellisheidi Geothermal Power Plant](https://www.carbfix.com/project-silverstone) combines electricity generation with the capture, injection, and mineral storage of its CO2 underground, showing how traffic-light protocols and real-time monitoring ensure safety. (Unverified: no source has been found yet for the safety protocols at this plant.)
 - **Netherlands Greenhouse Sector:** The [Dutch geothermal master plan](https://www.kasalsenergiebron.nl/) coordinates drilling permits, reinjection standards, and heat offtake agreements across horticulture clusters, validating the workforce continuity approach.
 - **Alberta, Canada:** The [University of Calgary's repurposing research](https://www.ucalgary.ca/labs/geothermal-energy/advancements/repurposing-wells) proves idle oil and gas wells can host geothermal loops, providing the technical basis for workforce transition and decommissioning bond requirements.
 

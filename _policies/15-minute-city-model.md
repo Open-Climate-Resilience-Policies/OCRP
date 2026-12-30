@@ -9,9 +9,6 @@ keywords:
 - complete neighborhoods
 - walkability
 official_sources:
-- url: https://en.wikipedia.org/wiki/15-minute_city
-  title: 'Wikipedia: 15-minute city'
-  accessed: '2025-12-28'
 - url: https://www.cnu.org/publicsquare/2021/02/08/defining-15-minute-city
   title: 'Congress for the New Urbanism: Defining the 15-minute city'
   accessed: '2025-12-27'
@@ -30,7 +27,7 @@ official_sources:
 - url: https://www.c40.org/case-studies/barcelona-superblocks/
   title: 'C40 Cities: Barcelona Superblocks case study'
   accessed: '2025-12-27'
-- url: https://ajuntament.barcelona.cat/ecologiaurbana/sites/default/files/en_gb_MESURA%20GOVERN%20SUPERILLES.pdf
+- url: https://web.archive.org/web/20260429153904/https://ajuntament.barcelona.cat/ecologiaurbana/sites/default/files/en_gb_MESURA%20GOVERN%20SUPERILLES.pdf
   title: 'Ajuntament de Barcelona: Government Measure on Superblocks (2016)'
   accessed: '2025-12-27'
 - url: https://www.who.int/news-room/fact-sheets/detail/physical-activity
@@ -41,6 +38,10 @@ official_sources:
   accessed: '2025-12-27'
 - url: https://research-repository.rmit.edu.au/articles/educational_resource/AUO_20_Minute_Neighbourhood_Scorecard/20452608/1
   title: 'RMIT Australian Urban Observatory: 20 Minute Neighbourhood Scorecard'
+  accessed: '2025-12-28'
+background_reading:
+- url: https://en.wikipedia.org/wiki/15-minute_city
+  title: 'Wikipedia: 15-minute city'
   accessed: '2025-12-28'
 summary: "A planning model where residents can reach daily needs\u2014like shops,\
   \ schools, and parks\u2014within a short walk or bike ride. This reduces vehicle\
@@ -187,7 +188,7 @@ If you are a city councilor or planner, use this checklist to launch this policy
 * **Plan Melbourne:** [Plan Melbourne 2017–2050](https://www.planning.vic.gov.au/guides-and-resources/strategies-and-initiatives/plan-melbourne)
 * **City of Portland:** [Inclusionary Housing](https://www.portland.gov/phb/inclusionary-housing)
 * **C40 Cities:** [Barcelona Superblocks case study](https://www.c40.org/case-studies/barcelona-superblocks/)
-* **Ajuntament de Barcelona:** [Government Measure on Superblocks (PDF)](https://ajuntament.barcelona.cat/ecologiaurbana/sites/default/files/en_gb_MESURA%20GOVERN%20SUPERILLES.pdf)
+* **Ajuntament de Barcelona:** [Government Measure on Superblocks (PDF)](https://web.archive.org/web/20260429153904/https://ajuntament.barcelona.cat/ecologiaurbana/sites/default/files/en_gb_MESURA%20GOVERN%20SUPERILLES.pdf)
 * **WHO:** [Physical activity fact sheet](https://www.who.int/news-room/fact-sheets/detail/physical-activity)
 * **CATS:** [SmartCode resources](https://transect.org/codes.html)
 * **Victoria Suburban Revitalisation:** [20-minute neighbourhood pilots](https://www.suburbandevelopment.vic.gov.au/suburban-revitalisation/20-minute-neighbourhoods)

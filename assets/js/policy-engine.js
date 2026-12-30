@@ -21,35 +21,6 @@
     role: 'activist',
   };
 
-  function getGeolocation() {
-    return new Promise((resolve) => {
-      if (!navigator.geolocation) {
-        resolve(null);
-        return;
-      }
-      navigator.geolocation.getCurrentPosition(
-        (position) => {
-          const { latitude, longitude } = position.coords;
-          fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${latitude}&lon=${longitude}`, {
-            headers: { 'Accept': 'application/json' }
-          })
-            .then((r) => r.json())
-            .then((data) => {
-              const addr = data.address || {};
-              resolve({
-                city: addr.city || addr.town || addr.village || '',
-                region: addr.state || '',
-                country: addr.country || ''
-              });
-            })
-            .catch(() => resolve(null));
-        },
-        () => resolve(null),
-        { timeout: 5000 }
-      );
-    });
-  }
-
   function loadProfile() {
     if (!storage) return null;
     try {
@@ -144,6 +115,7 @@
       .pa-hint { background: #0f172a; color: #e2e8f0; padding: 10px 12px; border-radius: 12px; box-shadow: 0 10px 24px rgba(0,0,0,0.2); font-size: 13px; max-width: 260px; text-align: left; display: none; }
       .pa-hint.show { display: block; }
       .pa-hint strong { display: block; color: #99f6e4; margin-bottom: 2px; }
+      @media (forced-colors: active) { .pa-launch, .pa-panel, .pa-btn, .pa-copy-btn, .pa-hint { border: 1px solid ButtonText; } }
       @media (max-width: 480px) { #pa-widget { right: 8px; bottom: 8px; } .pa-panel { width: 320px; max-height: calc(85vh); } .pa-body { max-height: calc(85vh - 70px); } }
     `;
     document.head.appendChild(style);
@@ -167,7 +139,6 @@
     const hintText = ideaHint ? `Want more ideas on how to implement ${ideaHint}?` : 'Want more ideas on how to implement this policy?';
     launch.innerHTML = '<span aria-hidden="true">\u2699</span><span>Policy Assistant</span>';
     launch.title = hintText;
-    launch.setAttribute('aria-label', hintText);
 
     const panel = document.createElement('div');
     panel.className = 'pa-panel';
@@ -430,20 +401,6 @@
     
     // Display profile UI: show summary if profile exists, otherwise show form
     showProfileSummary(state.profile, elements);
-    
-    // Auto-detect location on load if no profile yet
-    if (!state.profile || !state.profile.city) {
-      getGeolocation().then((geo) => {
-        if (geo && (!state.profile || !state.profile.city)) {
-          if (!state.profile) state.profile = {};
-          state.profile.city = geo.city;
-          state.profile.region = geo.region;
-          state.profile.country = geo.country;
-          saveProfile(state.profile);
-          showProfileSummary(state.profile, elements);
-        }
-      });
-    }
 
     function openPanel() {
       panel.classList.add('open');
@@ -677,9 +634,10 @@ IMPORTANT: Explicitly reference ${location} throughout your response and avoid g
     });
 
     document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && panel.classList.contains('open')) {
-        closePanel();
-      }
+      if (event.key !== 'Escape') return;
+      if (panel.classList.contains('open')) closePanel();
+      // The hint opens on hover and focus, so Escape must close it too (WCAG 1.4.13)
+      container.querySelector('.pa-hint').classList.remove('show');
     });
   }
 

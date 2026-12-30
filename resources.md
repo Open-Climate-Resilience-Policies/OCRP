@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Resources
+summary: Guides, research, and organizations that can help you write and adopt climate resilience policies.
 permalink: /resources/
 date: 2026-05-03
 slug: resources

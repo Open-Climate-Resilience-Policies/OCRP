@@ -29,7 +29,7 @@ scripts/
 ├── (Production tools - used in standard workflow)
 ├── consistency_guardian.py      Main quality checker (Agent D)
 ├── validate_frontmatter.py      YAML validation
-├── find_broken_links.py         URL scanner for official_sources
+├── find_broken_links.py         URL scanner for the sources and policy text
 ├── detect_redundancy.py         Policy overlap detection
 ├── build_taxonomy.py            Taxonomy generation
 ├── apply_wayback_replacements.py Dead link archiving
@@ -285,7 +285,7 @@ src/
 - Include usage examples in README
 
 **Dependencies**:
-- Always in `scripts/requirements.txt`
+- Always in `requirements.txt`
 - Pin versions for reproducibility
 
 **Testing**:

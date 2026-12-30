@@ -24,7 +24,7 @@ hazard_type:
 policy_category: "waste management & economy"
 implementation_level: "municipal/state"
 related_policies:
-  - "organic-waste-ban"
+  - "food-and-organic-waste"
   - "circular-construction-model"
 
 improvements:

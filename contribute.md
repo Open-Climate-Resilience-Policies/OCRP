@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Contribute
+summary: How to share a climate policy, report an error, or suggest a change to the library.
 permalink: /contribute/
 ---
 

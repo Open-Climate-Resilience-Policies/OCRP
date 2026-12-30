@@ -35,16 +35,17 @@ official_sources:
   title: "ASTM E1980 \u2014 Standard practice for calculating solar reflectance index\
     \ of horizontal and low-sloped opaque surfaces"
   accessed: '2025-12-27'
+- url: https://doi.org/10.1016/j.buildenv.2006.11.016
+  title: Scholz, M. & Grabowiecki, P. (2007). Review of permeable pavement systems.
+    Building and Environment 42(11):3830-3836
+  note: Peer-reviewed synthesis of permeable pavement performance, including winter
+    maintenance and de-icing dynamics.
+  accessed: '2026-12-30'
+background_reading:
 - url: https://en.wikipedia.org/wiki/Permeable_paving
   title: Permeable paving
   note: Overview of permeable pavement materials, installation practices, and hydrologic
     performance considerations.
-  accessed: '2025-12-28'
-- url: http://web.archive.org/web/20230210202809/https://onlinelibrary.wiley.com/doi/10.1111/j.1747-6593.2006.00056.x
-  title: Scholz, M. & Grabowiecki, P. (2007). Review of permeable pavement systems.
-    Water and Environment Journal 21(2):113-124
-  note: Peer-reviewed synthesis of permeable pavement performance, including winter
-    maintenance and de-icing dynamics.
   accessed: '2025-12-28'
 ---
 ## Overview
@@ -81,7 +82,7 @@ All **non-arterial surfaces** (parking lanes, alleys, sidewalks) must use:
 
 #### Real-World Examples
 - **[Phoenix, AZ](https://www.phoenix.gov/administration/departments/streets/initiatives/pavement-maintenance/cool-pavement-program.html):** CoolSeal pilot observed surface temperature reductions up to 12°F at midday.
-- **[Los Angeles, CA](https://streetsla.lacity.org/cool-pavement-pilot-program):** Reflective coatings reduced ambient air temperatures by up to 2.1°F during heat events.
+- **[Los Angeles, CA](https://doi.org/10.1088/2515-7620/ad2a8e):** A field study of reflective coatings in the Pacoima neighborhood, in a project by the coating maker GAF, measured afternoon air up to 1.9°C (3.4°F) cooler on coated streets during a September 2022 heatwave. This is the largest effect measured, not the typical one.
 
 ## Policy 2: Right to Cool (Baseline Housing Standard)
 

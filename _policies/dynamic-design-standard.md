@@ -10,13 +10,23 @@ keywords:
 - risk-management
 - engineering
 official_sources:
-- url: https://en.wikipedia.org/wiki/Climate_change_adaptation
-  title: 'Wikipedia: Climate change adaptation'
-  accessed: '2025-12-28'
+- url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021XC0916(03)"
+  title: "European Commission Notice 2021/C 373/01: Technical guidance on the climate proofing of infrastructure in the period 2021-2027"
+  accessed: '2026-12-30'
+- url: https://www.nyc.gov/assets/sustainability/downloads/pdf/publications/CRDG-4-1-May-2022.pdf
+  title: "New York City: Climate Resiliency Design Guidelines, version 4.1 (May 2022)"
+  accessed: '2026-12-30'
+- url: https://www.pub.gov.sg/-/media/PUB/PDF/Code-of-Practices-and-Submission-Guidelines/Surface-Water-Drainage/Code-of-Practice-on-Surface-Water-Drainage.pdf
+  title: "Singapore PUB: Code of Practice on Surface Water Drainage, 7th edition, with amendments up to April 2025"
+  accessed: '2026-12-30'
+background_reading:
 - url: https://knowledge4policy.ec.europa.eu/home_en
   title: "European Commission Knowledge for Policy \u2014 resilience and adaptation\
     \ resources"
   accessed: '2025-12-27'
+- url: https://en.wikipedia.org/wiki/Climate_change_adaptation
+  title: 'Wikipedia: Climate change adaptation'
+  accessed: '2025-12-28'
 - url: https://www.iso.org/home.html
   title: ISO standards relevant to design resilience and risk management
   accessed: '2025-12-27'
@@ -47,8 +57,8 @@ Engineering has traditionally relied on "Stationarity"—the idea that the futur
 
 **Real-World Examples:**
 * **Netherlands:** The [Delta Programme](https://english.deltaprogramma.nl/) uses climate scenarios (KNMI'14) to design flood defenses for 2050 and 2100, incorporating sea level rise and increased river discharge projections.
-* **New York City:** The [Climate Resiliency Design Guidelines](https://www.nyc.gov/site/orr/initiatives/climate-resiliency-design-guidelines.page) require all city-funded infrastructure to use forward-looking climate projections, including updated rainfall intensity curves.
-* **Singapore:** The [Code of Practice on Surface Water Drainage](https://www.pub.gov.sg/404?item=%2fcodes-of-practice&user=extranet%5cAnonymous&site=Default) requires engineers to use climate-adjusted rainfall intensities, increasing design storm depths by 20-40%.
+* **New York City:** The [Climate Resiliency Design Guidelines](https://www.nyc.gov/assets/sustainability/downloads/pdf/publications/CRDG-4-1-May-2022.pdf) apply to all City capital projects except coastal flood protection systems. They add forward-looking data on heat, rainfall, and sea level to the historic climate data in codes and standards.
+* **Singapore:** The [Code of Practice on Surface Water Drainage](https://www.pub.gov.sg/-/media/PUB/PDF/Code-of-Practices-and-Submission-Guidelines/Surface-Water-Drainage/Code-of-Practice-on-Surface-Water-Drainage.pdf) sets the storm return periods and rainfall intensities that every drainage system must be designed for.
 
 ### ❤️ The Life: "The Dry Basement Guarantee"
 * **The Pain:** Neighborhoods built in the last decade are flooding during "routine" storms because the pipes were sized for a climate that no longer exists.

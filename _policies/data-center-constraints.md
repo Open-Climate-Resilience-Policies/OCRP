@@ -23,6 +23,9 @@ official_sources:
   - url: "https://www.iso.org/standard/77692.html"
     title: "ISO/IEC 30134-9:2022 — Water Usage Effectiveness (WUE) definition and reporting"
     accessed: "2025-12-28"
+  - url: "https://www.iso.org/standard/77691.html"
+    title: "ISO/IEC 30134-8:2022 — Carbon Usage Effectiveness (CUE)"
+    accessed: "2026-12-30"
 summary: "A zoning and operating framework that prevents hyperscale data centers from overwhelming local water, grid capacity, and public health. It mandates hard caps, continuous monitoring, public reporting, community benefits agreements, and decommissioning bonds."
 hazard_type:
   - "water scarcity"
@@ -63,7 +66,7 @@ This policy treats new data centers as a **Conditional Use**: approval is earned
 - **Potable Water:** Drinking-quality municipal supply.
 - **Water Withdrawal vs Consumption:** Withdrawal is water taken from a source; consumption is water not returned (e.g., evaporated).
 - **PUE / WUE:** As defined by ISO/IEC 30134-2 and ISO/IEC 30134-9 (reporting categories and methods matter). See Official Sources.
-- **CUE:** Carbon Usage Effectiveness calculated per ISO/IEC 30134-3 or successor guidance.
+- **CUE:** Carbon Usage Effectiveness calculated per ISO/IEC 30134-8 or successor guidance.
 - **NOx / PM2.5:** Nitrogen oxides and particulate matter ≤2.5 μm in diameter; concentrations must be reported in μg/m³.
 - **PPA:** Power Purchase Agreement for procuring long-term electricity supply.
 - **REC:** Renewable Energy Certificate representing 1 MWh of renewable generation.

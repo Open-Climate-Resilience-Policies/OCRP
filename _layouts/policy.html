@@ -3,14 +3,15 @@ layout: default
 ---
 
 <article class="policy-content">
-  <h1>{{ page.title }}</h1>
+  <h1>{{ page.title | escape }}</h1>
   
   {% if page.summary %}
   <p class="policy-summary"><strong>{{ page.summary }}</strong></p>
   {% endif %}
 
-  {% if page.jurisdiction or page.date_enacted or page.legal_reference %}
+  {% if page.status or page.jurisdiction or page.date_enacted or page.legal_reference %}
   <div class="policy-metadata">
+    {% if page.status %}<div><strong>Status:</strong> {{ page.status | capitalize }}</div>{% endif %}
     {% if page.jurisdiction %}<div><strong>Jurisdiction:</strong> {{ page.jurisdiction }}</div>{% endif %}
     {% if page.date_enacted %}<div><strong>Date Enacted:</strong> {{ page.date_enacted | date: "%B %d, %Y" }}</div>{% endif %}
     {% if page.legal_reference %}<div><strong>Legal Reference:</strong> {{ page.legal_reference }}</div>{% endif %}
@@ -21,19 +22,27 @@ layout: default
     {{ content }}
   </div>
 
-  {% if page.official_sources or page.news_sources %}
+  {% if page.official_sources or page.news_sources or page.background_reading %}
   <div class="policy-sources">
     {% if page.official_sources %}
     <h2>Official Sources</h2>
     <ul>{% for source in page.official_sources %}
-      <li><a href="{{ source.url }}">{{ source.title }}</a></li>{% endfor %}
+      <li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a></li>{% endfor %}
     </ul>
     {% endif %}
 
     {% if page.news_sources %}
     <h2>News Coverage</h2>
     <ul>{% for source in page.news_sources %}
-      <li><a href="{{ source.url }}">{{ source.title }}</a></li>{% endfor %}
+      <li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if page.background_reading %}
+    <h2>Background Reading</h2>
+    <p>General introductions and home pages. These are not primary sources.</p>
+    <ul>{% for source in page.background_reading %}
+      <li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a></li>{% endfor %}
     </ul>
     {% endif %}
   </div>
@@ -62,13 +71,13 @@ layout: default
   {% endfor %}
   
   {% if related_policies.size > 0 %}
-  <aside class="related-policies" role="complementary" aria-labelledby="related-policies-heading">
+  <aside class="related-policies" aria-labelledby="related-policies-heading">
     <h2 id="related-policies-heading">Related Policies</h2>
     <ul class="related-policies-list">{% for policy in related_policies limit: 5 %}
       <li>
         <a href="{{ policy.url | relative_url }}">
-          <strong>{{ policy.title }}</strong>
-          {% if policy.summary %}<span class="related-summary">{{ policy.summary | truncate: 120 }}</span>{% endif %}
+          <strong>{{ policy.title | escape }}</strong>
+          {% if policy.summary %}<span class="related-summary">{{ policy.summary | truncate: 120 | escape }}</span>{% endif %}
         </a>
       </li>{% endfor %}
     </ul>
@@ -88,20 +97,20 @@ layout: default
   {% assign prev_index = current_index | minus: 1 %}
   {% assign next_index = current_index | plus: 1 %}
 
-  <nav class="policy-pagination" role="navigation" aria-label="Policy navigation">
+  <nav class="policy-pagination" aria-label="Policy navigation">
     <div class="policy-pagination-inner">
       {% if prev_index >= 0 %}
         {% assign prev_policy = policies_sorted[prev_index] %}
-        <a class="policy-prev" href="{{ prev_policy.url | relative_url }}" rel="prev" aria-label="Previous policy: {{ prev_policy.title }}">← Previous: {{ prev_policy.title }}</a>
+        <a class="policy-prev" href="{{ prev_policy.url | relative_url }}" rel="prev">← Previous: {{ prev_policy.title | escape }}</a>
       {% else %}
         <span class="policy-prev disabled">← Previous</span>
       {% endif %}
 
-      <a class="policy-index-link" href="{{ '/policies/' | relative_url }}" aria-label="Back to policy index">Back to policies</a>
+      <a class="policy-index-link" href="{{ '/policies/' | relative_url }}">Back to policies</a>
 
       {% if next_index < policies_sorted.size %}
         {% assign next_policy = policies_sorted[next_index] %}
-        <a class="policy-next" href="{{ next_policy.url | relative_url }}" rel="next" aria-label="Next policy: {{ next_policy.title }}">Next: {{ next_policy.title }} →</a>
+        <a class="policy-next" href="{{ next_policy.url | relative_url }}" rel="next">Next: {{ next_policy.title | escape }} →</a>
       {% else %}
         <span class="policy-next disabled">Next →</span>
       {% endif %}

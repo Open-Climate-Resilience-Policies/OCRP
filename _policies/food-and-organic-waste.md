@@ -29,6 +29,7 @@ official_sources:
   - url: "https://web.archive.org/web/20240930120000/https://www.epa.gov/sustainable-management-food/wasted-food-scale"
     title: "US EPA — Food Recovery Hierarchy (Wasted Food Scale) — archived 2024-09-30"
     accessed: "2025-12-28"
+background_reading:
   - url: "https://refed.org/"
     title: "ReFED — food waste prevention and measurement resources"
     accessed: "2025-12-28"
@@ -53,7 +54,7 @@ The policy aligns municipal practice with jurisdictions that mandate **separate 
 **Real-World Examples:**
 * **Milan, Italy:** The city's [mandatory organics separation program](https://www.comune.milano.it/en/news/milan-first-european-city-separate-collection-organic-waste) achieved 60% diversion rates through universal curbside collection and commercial food service mandates.
 * **San Francisco, USA:** The city's mandatory composting ordinance requires all residents and businesses to separate compostables, achieving 80% landfill diversion. Details available on [SF.gov Recycling Programs](https://sfgov.org/topics/composting-recycling).
-* **South Korea:** The [volume-based food waste fee system](https://www.recycling-magazine.com/2019/04/15/south-korea-food-waste-wonder/) uses RFID-tagged bins that charge by weight, reducing food waste generation by 30%.
+* **South Korea:** The [volume-based food waste fee system](https://www.undp.org/sites/g/files/zskgke326/files/migration/seoul_policy_center/USPC-Policy-Brief-6-Food-Waste.pdf) includes RFID-based machines that charge by weight. In a test run, these machines cut food waste by 31%, compared with 14% and 13% for the two other payment methods.
 
 ## Definitions
 

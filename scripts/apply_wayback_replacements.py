@@ -2,7 +2,7 @@
 """
 Apply Wayback snapshot replacements suggested by `find_broken_links.py`.
 
-For each `official_sources` entry with a `suggestion` (Wayback URL),
+For each `official_sources` or `background_reading` entry with a `suggestion` (Wayback URL),
 - create a timestamped backup of the original policy in `archive/` per project rules
 - update the frontmatter URL to the Wayback snapshot
 - preserve other frontmatter fields
@@ -38,7 +38,7 @@ def backup_file(path: Path):
     return target
 
 
-def update_frontmatter_file(path: Path, index: int, new_url: str):
+def update_frontmatter_file(path: Path, field: str, index: int, new_url: str):
     text = path.read_text(encoding='utf-8')
     # Simple frontmatter extraction: find the first two '---' markers
     parts = text.split('---')
@@ -48,13 +48,13 @@ def update_frontmatter_file(path: Path, index: int, new_url: str):
     fm_text = parts[1]
     body = '---'.join(parts[2:])
     fm = yaml.safe_load(fm_text) or {}
-    sources = fm.get('official_sources', [])
+    sources = fm.get(field, [])
     if index < 0 or index >= len(sources):
-        raise IndexError('official_sources index out of range')
+        raise IndexError(f'{field} index out of range')
     if not isinstance(sources[index], dict) or 'url' not in sources[index]:
-        raise RuntimeError('unexpected official_sources item format')
+        raise RuntimeError(f'unexpected {field} item format')
     sources[index]['url'] = new_url
-    fm['official_sources'] = sources
+    fm[field] = sources
     # Dump YAML preserving block style
     new_fm = yaml.safe_dump(fm, sort_keys=False, allow_unicode=True)
     new_text = '---\n' + new_fm + '---\n\n' + body.lstrip('\n')
@@ -64,7 +64,7 @@ def update_frontmatter_file(path: Path, index: int, new_url: str):
 def main():
     print('Running find_broken_links.py to collect suggestions...')
     results = run_finder()
-    candidates = [r for r in results if r.get('suggestion')]
+    candidates = [r for r in results if r.get('suggestion') and r['location'] != 'body']
     if not candidates:
         print('No Wayback suggestions found; nothing to apply.')
         return
@@ -72,16 +72,16 @@ def main():
     applied = []
     for entry in candidates:
         file = Path(entry['file'])
-        index = entry['index']
+        field, index = entry['location'], entry['index']
         suggestion = entry.get('suggestion')
         if not file.exists():
             print('Skipping missing file', file)
             continue
         print(f'Backing up {file}...')
         backup = backup_file(file)
-        print(f'Updating {file} official_sources[{index}] -> {suggestion}')
+        print(f'Updating {file} {field}[{index}] -> {suggestion}')
         try:
-            update_frontmatter_file(file, index, suggestion)
+            update_frontmatter_file(file, field, index, suggestion)
             applied.append({'file': str(file), 'index': index, 'new_url': suggestion, 'backup': str(backup)})
         except Exception as e:
             print('Failed to update', file, e)

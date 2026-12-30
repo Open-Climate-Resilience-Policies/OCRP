@@ -9,15 +9,28 @@ keywords:
   - "induction"
   - "healthy homes"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Indoor_air_quality
-    title: 'Wikipedia: Indoor air quality'
-    accessed: '2025-12-28'
-  - url: "https://pubmed.ncbi.nlm.nih.gov/26960814/"
-    title: "Gas cooking, indoor NO2 and childhood asthma risk (Lin et al., 2013)"
-    accessed: "2025-12-27"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23962958/"
+    title: "Lin, W., Brunekreef, B. & Gehring, U. (2013). Meta-analysis of the effects of indoor nitrogen dioxide and gas cooking on asthma and wheeze in children. International Journal of Epidemiology 42(6):1724-1737"
+    accessed: "2026-12-30"
+  - url: "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/01/02/21-16278.pdf"
+    title: "California Restaurant Association v. City of Berkeley, No. 21-16278 (9th Cir., opinion of 17 April 2023, amended 2 January 2024)"
+    accessed: "2026-12-30"
+  - url: "https://berkeleyca.gov/sites/default/files/documents/2024-06-04%20Item%2001%20Repeal%20of%20Berkeley%20Municipal%20Code%20Chapter%2012.80.pdf"
+    title: "City of Berkeley Ordinance No. 7,907-N.S. (2024), repealing the prohibition on natural gas infrastructure in new buildings"
+    accessed: "2026-12-30"
+  - url: "https://www.nyc.gov/assets/buildings/local_laws/ll154of2021.pdf"
+    title: "New York City Local Law 154 of 2021"
+    accessed: "2026-12-30"
+  - url: "https://dos.ny.gov/system/files/documents/2026/07/decision-mulhern-gas-v.-mosley-2d-cir.pdf"
+    title: "Mulhern Gas Co. v. Mosley, No. 25-2041 (2d Cir., 30 June 2026)"
+    accessed: "2026-12-30"
   - url: "https://web.archive.org/web/20230315013653/https://www.euro.who.int/en/health-topics/environment-and-health/urban-health"
     title: "WHO Regional Office for Europe — Urban Health resources (archived)"
     accessed: "2025-12-28"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Indoor_air_quality
+    title: 'Wikipedia: Indoor air quality'
+    accessed: '2025-12-28'
 summary: "A public health-focused policy that phases out gas cooking to improve indoor air quality (IAQ) and mandates 'Induction-Ready' circuits to future-proof housing."
 hazard_type:
   - "indoor air pollution (NOx/Benzene)"
@@ -32,12 +45,12 @@ related_policies:
 
 ## Overview
 
-Gas stoves emit Nitrogen Dioxide (NOx) and Benzene inside homes, often reaching levels that would be illegal outdoors. Children in homes with gas stoves have a **42% higher risk** of asthma symptoms. This policy frames electrification as a **Public Health intervention** rather than just a climate one.
+Gas stoves emit Nitrogen Dioxide (NOx) and Benzene inside homes, often reaching levels that would be illegal outdoors. A 2013 meta-analysis of 41 studies found that children in homes with gas cooking had **32% higher odds** of asthma ([Lin et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23962958/): odds ratio 1.32, 95% confidence interval 1.18 to 1.48). This policy frames electrification as a **Public Health intervention** rather than just a climate one.
 
 ## Problem Statement: Indoor Combustion Is Unregulated Smoke
 
-- **Exposure Spike:** Peak NO2 concentrations from a single burner frequently exceed 200 micrograms per cubic meter inside small kitchens, surpassing the EU one-hour outdoor limit.
-- **Equity Gap:** 70% of public housing units still rely on open-flame cooking, concentrating asthma risk in low-income and racialized communities.
+- **Exposure Spike:** Peak NO2 concentrations from a single burner can exceed 200 micrograms per cubic meter inside small kitchens, the level of the EU one-hour outdoor limit. (Unverified: no source has been found yet for how often this happens.)
+- **Equity Gap:** Renters and public housing residents usually cannot replace their own stoves. Adopting jurisdictions shall publish the share of their public housing units that still use gas for cooking.
 - **Infrastructure Trap:** Kitchens wired with only a single 120 V circuit cannot accept modern induction hardware, locking renters into fossil devices.
 
 ## Policy 1: The "Breathable Kitchen" Standard
@@ -50,8 +63,17 @@ We regulate lead paint and asbestos; we must regulate indoor combustion.
 2.  **Commercial Kitchen Variance:** Restaurants may apply for a "Specialty Cooking Variance" (e.g., for woks/char-broilers) only if they install **hospital-grade ventilation** and carbon monoxide sensors, paid for by a "Combustion Permit Fee."
 3.  **The "Impulse" Incentive:** Offer specific rebates for **Battery-Integrated Induction Stoves** (like Impulse Labs). These plug into standard 120V outlets, avoiding the need for expensive electrical panel upgrades (240V) that usually block renters from switching.
 
-**Real-World Example:**
-* **[Berkeley](https://www.cityofberkeley.info/naturalgas/) & [New York City](https://www.nyc.gov/site/buildings/codes/foil-gas-ban.page):** Both have passed bans on gas hookups in new construction, driven largely by the health evidence regarding childhood asthma.
+**Real-World Examples:**
+* **New York City (in force):** [Local Law 154 of 2021](https://www.nyc.gov/assets/buildings/local_laws/ll154of2021.pdf) does not ban gas pipes. It limits the carbon dioxide emitted by fuels burned inside new buildings to less than 25 kg per million BTU, which effectively rules out gas appliances. A federal appeals court [upheld it in June 2026](https://dos.ny.gov/system/files/documents/2026/07/decision-mulhern-gas-v.-mosley-2d-cir.pdf).
+* **Berkeley, California (repealed):** Berkeley banned gas piping in new buildings in 2019. A federal appeals court [ruled in 2023](https://cdn.ca9.uscourts.gov/datastore/opinions/2024/01/02/21-16278.pdf) that federal law preempts the ban, and the city [repealed it in 2024](https://berkeleyca.gov/sites/default/files/documents/2024-06-04%20Item%2001%20Repeal%20of%20Berkeley%20Municipal%20Code%20Chapter%2012.80.pdf). Use it as a legal lesson, not as a current example.
+
+**Legal Risk in the United States:**
+The New Construction Ban above has the same form as the Berkeley ordinance: it refuses permits because of a gas connection. US jurisdictions must take legal advice before adopting it.
+* **Where it is preempted:** In the Ninth Circuit (Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon and Washington), the Berkeley decision holds that the federal Energy Policy and Conservation Act (EPCA) preempts building codes that ban gas piping in new buildings.
+* **Where a different design survived:** In the Second Circuit (Connecticut, New York and Vermont), the court held in *Mulhern Gas Co. v. Mosley* that EPCA does not preempt New York City's emission limit or New York State's all-electric building rules.
+* **What could change:** The two decisions conflict. A petition asking the US Supreme Court to review the Second Circuit decision (No. 26-648) was filed in November 2026.
+
+EPCA is a US statute, so this risk does not apply in other countries. Last verified: 2026-12-30.
 
 ## Policy 2: The "Burner Replacement" Notification
 

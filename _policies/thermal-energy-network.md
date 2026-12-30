@@ -12,22 +12,23 @@ official_sources:
 - url: https://eur-lex.europa.eu/eli/dir/2010/31/oj
   title: EU Directive 2010/31/EU on the energy performance of buildings (EPBD)
   accessed: '2025-12-27'
-- url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0660
+- url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0299
   title: EU Strategy for Energy System Integration (COM/2020/299)
-  accessed: '2025-12-27'
+  accessed: '2026-12-30'
 - url: https://eur-lex.europa.eu/eli/reg/2018/1999/oj
   title: EU Regulation 2018/1999 on the Governance of the Energy Union and Climate
     Action
   accessed: '2025-12-27'
+- url: https://linkinghub.elsevier.com/retrieve/pii/S0360544214002369
+  title: Lund, H. et al. (2014). 4th Generation District Heating (4GDH). Energy 68:1-11
+  note: Peer-reviewed framework detailing low-temperature district energy systems
+    and their role in winter peak reduction.
+background_reading:
 - url: https://en.wikipedia.org/wiki/District_heating
   title: District heating
   note: Describes centralized thermal networks, typical supply temperatures, and seasonal
     efficiency considerations.
   accessed: '2025-12-28'
-- url: https://linkinghub.elsevier.com/retrieve/pii/S0360544214002369
-  title: Lund, H. et al. (2014). 4th Generation District Heating (4GDH). Energy 68:1-11
-  note: Peer-reviewed framework detailing low-temperature district energy systems
-    and their role in winter peak reduction.
 summary: A regulatory framework that mandates gas utilities to decarbonize via a 'Clean
   Heat Standard' and authorizes the creation of 'Thermal Energy Networks' to replace
   gas pipes with neighborhood-scale geothermal loops.
@@ -61,7 +62,7 @@ Just as a "Renewable Portfolio Standard" forced electric utilities to buy wind/s
 3.  **The "Alternative Compliance Payment":** If the utility fails to meet the target, they pay a massive fine into a "Low-Income Electrification Fund."
 
 **Real-World Example:**
-* **[Vermont Affordable Heat Act](https://legislature.vermont.gov/statutes/section/06/00001/00000099)** (Passed 2023): This establishes a Clean Heat Standard that requires fossil fuel importers to pay for clean heat measures, effectively creating a market mechanism to fund heat pumps.
+* **[Vermont Affordable Heat Act](https://www.uvm.edu/d10-files/documents/2025-03/Clean-Heat-Standard.pdf)** (Passed 2023): This act set up a Clean Heat Standard, a market for clean heat credits meant to fund measures such as heat pumps. It never took effect. The legislature had to vote a second time and did not, and [regulators closed the case by February 2026](https://www.wcax.com/2026/02/07/vermonts-clean-heat-standard-will-not-go-into-effect/). Use it as a design example, not as a program in force.
 
 ## Policy 2: The "Thermal Energy Network" (TEN) Authorization
 
@@ -75,7 +76,7 @@ Current laws often force utilities to fix old gas pipes even if they are obsolet
 
 **Real-World Examples:**
 * **New York Thermal Energy Networks** (Passed 2022): This law explicitly authorizes utilities to own and operate thermal networks, preserving union jobs (pipefitters) while transitioning off gas. Details available from [NYSERDA](https://www.nyserda.ny.gov/).
-* **[Framingham, Massachusetts](https://www.eversource.com/error/page-not-found?initialRequestUrl=https%3a%2f%2fwww.eversource.com%2fresidential%2fabout-us%2fnews-media%2fnews%2feversource-brings-geothermal-technology-to-framingham)**: The local utility (Eversource) installed a neighborhood geothermal loop connecting homes, a fire station, and low-income housing, proving the "gas-to-geo" transition works.
+* **[Framingham, Massachusetts](https://www.mapc.org/wp-content/uploads/2024/10/MARPA-2024_Climate-Eversource-Geothermal-Pilot-Project.pdf)**: The local utility (Eversource) installed a neighborhood geothermal loop connecting homes, a fire station, and public housing, proving the "gas-to-geo" transition works.
 
 ## Policy 3: The "All-ACs-Are-Heat-Pumps" Rule
 

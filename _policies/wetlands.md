@@ -6,7 +6,6 @@ slug: "wetlands"
 type: "Ecosystem-and-watershed-management"
 jurisdiction: "Generic / Multi-level"
 date: "2026-01-03"
-date_enacted: "2026-01-03"
 keywords:
   - ecosystem-restoration
   - biodiversity-corridors
@@ -17,7 +16,7 @@ official_sources:
   - title: "EU Invasive Alien Species Regulation (1143/2014)"
     url: "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
   - title: "New Zealand Biosecurity Act 1993"
-    url: "https://www.legislation.govt.nz/act/public/1993/0025/latest/whole.html"
+    url: "https://www.legislation.govt.nz/act/public/1993/95/en/latest/"
 related_policies:
   - "Biodiversity Corridors & Rewilding Mandate"
 ---
@@ -88,10 +87,10 @@ Requirements:
 4. Marine pathways (vessel biofouling, ballast water) shall be addressed where applicable per international maritime standards (International Maritime Organization guidelines).
 
 **Canadian example:**  
-The **[Great Lakes basin invasive species programs](https://www.epa.gov/greatlakes/great-lakes-binational-toxics-strategy)** demonstrate coordinated freshwater invasive management across jurisdictions, recognizing invasive species as a core driver of wetland and coastal habitat loss.
+The **[Great Lakes basin invasive species programs](https://www.epa.gov/greatlakes/invasive-species-great-lakes-0)** demonstrate coordinated freshwater invasive management across jurisdictions, recognizing invasive species as a core driver of wetland and coastal habitat loss.
 
 **International examples:**  
-[EU Invasive Alien Species Regulation (1143/2014)](https://environment.ec.europa.eu/topics/nature-and-biodiversity/invasive-alien-species_en); [New Zealand Biosecurity Act 1993](https://www.beehive.govt.nz/information/biosecurity)
+[EU Invasive Alien Species Regulation (1143/2014)](https://environment.ec.europa.eu/topics/nature-and-biodiversity/invasive-alien-species_en); [New Zealand Biosecurity Act 1993](https://www.legislation.govt.nz/act/public/1993/95/en/latest/)
 
 ---
 
@@ -106,7 +105,7 @@ Requirements:
 4. Enforcement mechanisms shall include inspection authority with power to issue stop-work orders for non-compliance; inspection schedule shall be monthly during active construction.
 
 **Canadian example:**  
-British Columbia's **[Integrated Stormwater Management Planning](https://www2.gov.bc.ca/gov/content/environment/air-land-water-climate-change/water/integrated-water-management)** approach explicitly links erosion control, runoff management, and stream health protection.
+British Columbia's **[Integrated Stormwater Management Planning](https://www2.gov.bc.ca/gov/content/governments/local-governments/infrastructure/water-systems/stormwater-infrastructure)** approach explicitly links erosion control, runoff management, and stream health protection.
 
 ---
 
@@ -121,7 +120,7 @@ Requirements:
 4. Fish passage restoration is mandatory for all in-stream barriers; barrier removal or redesign shall be completed within [X] years of project approval; post-restoration monitoring shall track species passage for minimum 3 years.
 
 **Canadian example:**  
-The **[Still Creek Integrated Watershed and Stream Restoration (Metro Vancouver)](https://metrovancouver.org/search/Pages/page-not-found.aspx)** demonstrates urban stream daylighting, riparian restoration, invasive removal, and rainwater integration to support fish and wildlife recovery.
+The restoration of **[Still Creek (Vancouver and Burnaby)](https://www.sfu.ca/act/reports/transboundary-ecosystem-governance-still-creek.html)** shows how two cities worked together on a daylit urban stream, and spawning salmon returned.
 
 ---
 
@@ -135,7 +134,7 @@ Requirements:
 3. Require proponents to demonstrate meaningful engagement (minimum 120-day consultation period) and accommodation of Indigenous concerns in project design; engagement process shall be documented and made public.
 
 **Canadian examples:**
-- **[Gwaii Haanas Cooperative Management Board](https://www.pc.gc.ca/en/proms/shnl-nhs/co-management)**, a joint federal–Haida governance model spanning terrestrial and marine ecosystems
+- **[Gwaii Haanas Cooperative Management Board](https://parks.canada.ca/pn-np/bc/gwaiihaanas/info/coop/amb)**, a joint federal–Haida governance model spanning terrestrial and marine ecosystems
 - **[Indigenous Protected and Conserved Areas (IPCAs)](https://www.canada.ca/errors/404.html)**, which provide a national framework for Indigenous-led conservation across land and water
 
 **International examples:**  

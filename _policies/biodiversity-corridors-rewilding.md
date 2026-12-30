@@ -9,14 +9,8 @@ keywords:
   - "wildlife corridors"
   - "rewilding"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Wildlife_corridor
-    title: 'Wikipedia: Wildlife corridor'
-    accessed: '2025-12-28'
   - url: "https://environment.ec.europa.eu/strategy/biodiversity-strategy-2030_en"
     title: "EU Biodiversity Strategy for 2030"
-    accessed: "2025-12-27"
-  - url: "https://www.cbd.int/"
-    title: "Convention on Biological Diversity — official site"
     accessed: "2025-12-27"
   - url: "https://www.utrecht.nl/city-of-utrecht/green-roofed-bus-shelters-in-utrecht"
     title: "Utrecht Bee Stops (green-roof bus shelters)"
@@ -26,6 +20,13 @@ official_sources:
     accessed: "2025-12-27"
   - url: "https://www.nparks.gov.sg/visit/parks/bukit-timah-nature-reserve/special-features/eco-link-bke"
     title: "Eco-Link@BKE wildlife overpass (Singapore NParks)"
+    accessed: "2025-12-27"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Wildlife_corridor
+    title: 'Wikipedia: Wildlife corridor'
+    accessed: '2025-12-28'
+  - url: "https://www.cbd.int/"
+    title: "Convention on Biological Diversity — official site"
     accessed: "2025-12-27"
 summary: "A plan to reconnect nature in cities using green roofs, restored streams, and wildlife bridges. This reduces flooding, cools the city, and protects animals."
 hazard_type:
@@ -82,7 +83,7 @@ The City will adopt a **"Daylighting" Zoning Code**. When a developer wants to r
 
 **Why It Works:**
 * **Flood Control:** Natural streams absorb heavy rain like a sponge; pipes just overflow.
-* **Natural Air Conditioning:** Open water cools the air around it, lowering the ["Urban Heat Island"](https://www.epa.gov/heatisland) effect.
+* **Natural Air Conditioning:** Open water cools the air around it, lowering the ["Urban Heat Island"](https://www.epa.gov/heatislands) effect.
 
 **Real-World Example:**
 * **Seoul, South Korea:** The city tore down a major highway to uncover the **[Cheonggyecheon Stream](https://www.landscapeperformance.org/case-study-briefs/cheonggyecheon-stream-restoration-project)**. It lowered the temperature of the area by nearly 6°C and brought back fish and birds that hadn't been seen for decades.

@@ -19,12 +19,16 @@ keywords:
   - "bulk procurement"
   - "property-linked finance"
 official_sources:
+  - url: "https://eur-lex.europa.eu/eli/dir/2024/1275/oj"
+    title: "Directive (EU) 2024/1275 on the energy performance of buildings (recast): financing and aggregation of projects (Article 17), one-stop shops (Article 18)"
+    accessed: "2026-12-30"
+  - url: "https://eur-lex.europa.eu/eli/dir/2023/1791/oj"
+    title: "Directive (EU) 2023/1791 on energy efficiency (recast): one-stop shops (Article 22), on-bill financing (Article 30)"
+    accessed: "2026-12-30"
+background_reading:
   - url: https://en.wikipedia.org/wiki/Retrofit
     title: 'Wikipedia: Retrofit'
     accessed: '2025-12-28'
-  - url: "https://eur-lex.europa.eu/eli/dir/2010/31/oj"
-    title: "EU Directive 2010/31/EU on the energy performance of buildings (EPBD)"
-    accessed: "2025-12-27"
 improvements:
   - "Add case_studies for pilot retrofit zones and repayment performance."
   - "Include grid constraint assessment checklist for clustered deployments."
@@ -40,8 +44,8 @@ This policy establishes the **Community Retrofit Aggregation & Financing Tool (C
 
 **Real-World Examples:**
 * **Energiesprong, Netherlands:** The [Energiesprong approach](https://www.energiesprong.org/) pioneered street-by-street deep retrofits using prefabricated facades and roofs, cutting installation time to days and enabling financing through energy savings.
-* **Bristol, UK:** The city's [Retrofit West program](https://www.retrofitwest.org.uk/) aggregates demand across neighborhoods to train local workers and deliver coordinated whole-house retrofits with verified energy savings.
-* **Belgium:** The [EnergyHop program](https://energyhop.eu/) combines neighborhood aggregation with standardized technical packages and consumer protection frameworks, reducing retrofit costs by 20-30%.
+* **Bristol, UK:** [Retrofit West](https://www.westofengland-ca.gov.uk/what-we-do/environment/retrofit-west-advice-service/), funded by the West of England Combined Authority, guides homeowners and landlords through a retrofit. A [sister program](https://www.westofengland-ca.gov.uk/what-we-do/environment/retrofit-west-business-support/) trains local trades.
+* **Belgium:** The EnergyHop program combines neighborhood aggregation with standardized technical packages and consumer protection frameworks, reducing retrofit costs by 20-30%. (Unverified: the linked website no longer exists, and no trace of a program with this name has been found.)
 
 ---
 

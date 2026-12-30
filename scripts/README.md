@@ -6,7 +6,7 @@
 scripts/
 ├── consistency_guardian.py          # Agent D quality checker (main tool)
 ├── validate_frontmatter.py          # YAML validation
-├── find_broken_links.py             # Scan official_sources URLs
+├── find_broken_links.py             # Scan URLs in the sources and policy text
 ├── detect_redundancy.py             # Find policy overlap
 ├── build_taxonomy.py                # Generate policy taxonomy
 ├── apply_wayback_replacements.py    # Auto-archive dead links
@@ -27,7 +27,7 @@ scripts/
 ```bash
 python3 -m venv venv
 source venv/bin/activate
-pip install -r scripts/requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Primary Tools (Use These)
@@ -71,7 +71,7 @@ Validates all `_policies/` files for required YAML fields and syntax.
 python scripts/find_broken_links.py
 ```
 
-Scans all `official_sources` URLs for dead or inaccessible links (4xx/5xx status).
+Scans all URLs in `official_sources`, `background_reading` and the policy text for dead or inaccessible links (4xx/5xx status).
 
 ### Detect Redundancy
 ```bash

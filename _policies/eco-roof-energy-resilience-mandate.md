@@ -18,13 +18,14 @@ official_sources:
   - url: "https://eur-lex.europa.eu/eli/reg/2019/1020/oj"
     title: "EU Regulation on market surveillance and compliance of products (relevant to roof materials)"
     accessed: "2025-12-27"
+  - url: "https://bioone.org/journals/bioscience/volume-57/issue-10/0006-3568(2007)57%5B823:GRASCE%5D2.0.CO;2/Green-Roofs-as-Urban-Ecosystems-Challenges-and-Opportunities/10.1641/B571005.full"
+    title: "Oberndorfer, E. et al. (2007). Green Roofs as Urban Ecosystems: Ecological Structures, Functions, and Services. BioScience 57(10):823-833"
+    note: "Peer-reviewed evidence on green roof insulation, stormwater retention, and climate resilience impacts."
+    accessed: "2025-12-28"
+background_reading:
   - url: "https://en.wikipedia.org/wiki/Green_roof"
     title: "Green roof"
     note: "Summarizes thermal, hydrologic, and biodiversity benefits of vegetated roofing systems."
-    accessed: "2025-12-28"
-  - url: "https://bioone.org/journals/bioscience/volume-57/issue-10/0006-3568(2007)57%5B823:GRASCE%5D2.0.CO;2/Green-Roofs-as-Urban-Ecosystems-Challenges-and-Opportunities/10.1641/B571005.full"
-    title: "Oberndorfer, E. et al. (2007). Green roofs as urban ecosystems: challenges and opportunities. BioScience 57(10):823-833"
-    note: "Peer-reviewed evidence on green roof insulation, stormwater retention, and climate resilience impacts."
     accessed: "2025-12-28"
 summary: "A comprehensive framework mandating solar or green roofs on all new buildings, with a robust phase-in plan for existing structures to ensure energy generation and climate resilience."
 hazard_type:
@@ -116,4 +117,4 @@ To satisfy the requirement for insulation, the policy legally defines a "Complia
 | **Commercial "Choice" (Solar or Green)** | [France (Climate & Resilience Law)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043956924) |
 | **Mandatory Residential Solar** | [California (Title 24)](https://www.energy.ca.gov/), [Tokyo (2025 Mandate)](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/cap_and_trade-index-files-kankyo4760) |
 | **Green Roof Coverage %** | [Toronto (Green Roof Bylaw)](https://www.toronto.ca/city-government/planning-development/official-plan-guidelines/green-roofs/green-roof-bylaw/), Hamburg |
-| **Phase-In Timeline** | [European Union (Solar Rooftop Initiative)](https://ec.europa.eu/info/news/welcome-board-agreement-faster-solar-energy-deployment-and-new-rules-supporting-union-industry_en) |
+| **Phase-In Timeline** | [European Union (Solar Rooftop Initiative)](https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en) |

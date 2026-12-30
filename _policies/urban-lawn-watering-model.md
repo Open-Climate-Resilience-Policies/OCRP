@@ -12,7 +12,6 @@ policy_category: water management
 implementation_level: municipal
 related_policies:
 - urban-forest-management-model
-- urban-forest-management-model
 date: '2025-12-21'
 slug: urban-lawn-watering-model
 keywords:
@@ -20,15 +19,16 @@ keywords:
 - drought
 - water restrictions
 official_sources:
-- url: https://en.wikipedia.org/wiki/Water_conservation
-  title: 'Wikipedia: Water conservation'
-  accessed: '2025-12-28'
 - url: https://www.unwater.org/water-facts/water-scarcity
   title: 'UN Water: Global water scarcity facts'
   accessed: '2025-12-27'
 - url: https://www.eea.europa.eu/en/topics
   title: "European Environment Agency \u2014 Water theme (monitoring and guidance)"
   accessed: '2025-12-27'
+background_reading:
+- url: https://en.wikipedia.org/wiki/Water_conservation
+  title: 'Wikipedia: Water conservation'
+  accessed: '2025-12-28'
 ---
 ## Overview
 
@@ -39,9 +39,9 @@ This model policy outlines best practices for urban lawn watering, designed to m
 Municipalities implement these bylaws to manage peak demand on water treatment plants and ensure reserves for emergencies such as firefighting.
 
 **Real-World Examples:**
-* **Cape Town, South Africa:** During the 2018 water crisis, the city implemented [strict water restrictions](https://www.capetown.gov.za/Family%20and%20home/residential-utility-services/residential-water-and-sanitation-services/make-water-savings-permanent) limiting outdoor watering to two days per week, helping avoid "Day Zero" reservoir depletion.
-* **California, USA:** The [Model Water Efficient Landscape Ordinance](https://water.ca.gov/Error-Pages/Error-404-Page?item=%2fprograms%2fwater-use-and-efficiency%2fmwelo&user=extranet%5cAnonymous&site=website) requires irrigation controllers with weather-based or soil moisture sensors to prevent watering during rain.
-* **Sydney, Australia:** The city's [water restrictions framework](https://www.sydneywater.com.au/water-the-environment/how-we-manage-water/water-restrictions.html) uses tiered levels that progressively ban specific irrigation practices as reservoir levels drop.
+* **Cape Town, South Africa:** During the 2018 water crisis, the city's [Level 6B water restrictions](https://www.sanews.gov.za/node/37579) limited each person to 50 litres a day and also limited irrigation from boreholes, to help avoid "Day Zero", the day taps would be closed.
+* **California, USA:** The [Model Water Efficient Landscape Ordinance](https://www.law.cornell.edu/regulations/california/23-CCR-493.2.2) requires irrigation controllers with weather-based or soil moisture sensors to prevent watering during rain.
+* **Sydney, Australia:** The city has used [tiered restriction levels](https://www.bom.gov.au/water/nwa/2010/sydney/water-restrictions-2.html) that progressively ban specific irrigation practices as reservoir levels drop. Outside a drought, permanent [Water Wise Guidelines](https://www.sydneywater.com.au/residential/save-water/water-wise-guidelines.html) apply.
 
 ### Odd/Even Scheduling
 

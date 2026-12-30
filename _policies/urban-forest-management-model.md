@@ -12,7 +12,6 @@ policy_category: "urban forestry"
 implementation_level: "municipal"
 related_policies:
   - "urban-heat-model"
-  - "urban-heat-model"
 date: "2025-12-21"
 slug: "urban-forest-management-model"
 keywords:
@@ -20,15 +19,22 @@ keywords:
   - "canopy"
   - "tree protection"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Urban_forestry
-    title: 'Wikipedia: Urban forestry'
-    accessed: '2025-12-28'
   - url: "https://environment.ec.europa.eu/strategy/biodiversity-strategy-2030_en"
     title: "EU Biodiversity Strategy for 2030"
     accessed: "2025-12-27"
-  - url: "https://www.efanet.org/"
-    title: "European Forum on Urban Forestry — resources and standards"
-    accessed: "2025-12-27"
+  - url: "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives/urban-forest-plan"
+    title: "City of Sacramento: Urban Forest Plan (adopted 24 June 2025)"
+    accessed: "2026-12-30"
+  - url: "https://www.klimaoslo.no/wp-content/uploads/sites/2/2024/04/Climate-Strategy-for-Oslo_short-version.pdf"
+    title: "City of Oslo: Climate Strategy for Oslo towards 2030 (short version)"
+    accessed: "2026-12-30"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Urban_forestry
+    title: 'Wikipedia: Urban forestry'
+    accessed: '2025-12-28'
+  - url: "https://efuf.org/"
+    title: "European Forum on Urban Forestry"
+    accessed: "2026-12-30"
 ---
 
 ## Overview
@@ -50,7 +56,7 @@ The framework is built on four pillars: Policy Principles, Planning, Regulations
 - Account for the "forest footprint" of city procurement decisions (timber, food, materials)
 
 **Examples in Practice:**
-- **Oslo, Norway**: Protects the ["Marka" forest ring](https://www.oslo.kommune.no/politics-and-administration/green-oslo/best-practices/climate-strategy/#gref) from development sprawl and tracks deforestation impact of goods purchased by the city
+- **Oslo, Norway**: Manages the ["Marka" forests](https://www.klimaoslo.no/wp-content/uploads/sites/2/2024/04/Climate-Strategy-for-Oslo_short-version.pdf) in and around the city to protect their carbon stocks, avoids measures that lead to deforestation, and aims to buy goods and services with low greenhouse gas emissions
 - **Mexico City, Mexico**: Focuses on preventing illegal logging and sprawl in the ["Suelo de Conservación"](https://www.c40.org/case-studies/mexico-city-creating-a-green-infrastructure-system/) (conservation land) that serves as the city's primary water source
 
 ### 2. Treat Forests as Essential Infrastructure
@@ -64,7 +70,7 @@ The framework is built on four pillars: Policy Principles, Planning, Regulations
 - Use infrastructure planning methodologies (asset management, lifecycle costing) for tree management
 
 **Examples in Practice:**
-- **Sacramento, California, USA**: Trees are legally recognized as a form of [utility and infrastructure](https://www.cityofsacramento.gov/ParksandRec/Parks/Urban-Forestry/masterplan) for cooling and air quality, integrated into the city's Climate Action & Adaptation Plan
+- **Sacramento, California, USA**: The [Urban Forest Plan](https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives/urban-forest-plan), adopted in June 2025, says that trees should be addressed as critical infrastructure that helps support climate adaptation. It is aligned with the city's Climate Action & Adaptation Plan.
 - **Jakarta, Indonesia**: Utilized [infrastructure mapping approaches](https://cities4forests.com/jakarta/) to target tree planting in flood-prone areas where trees act as natural water management systems
 
 ### 3. Prioritize Equity
@@ -79,7 +85,7 @@ The framework is built on four pillars: Policy Principles, Planning, Regulations
 
 **Examples in Practice:**
 - **Vancouver, Canada**: Set a goal to double street tree density in specific low-income neighborhoods like the [Downtown Eastside](https://vancouver.ca/files/cov/urban-forest-strategy.pdf) to address inequity
-- **Glasgow, Scotland**: Adopted a ["10 trees for every person"](https://clyderebuild.co.uk/our-work/clyde-climate-forest) target with explicit focus on urban areas to ensure residents in "grey" areas have access to green space
+- **Glasgow, Scotland**: The [Clyde Climate Forest](https://www.clydeclimateforest.co.uk/) aims to plant 18 million trees across the Glasgow City Region in a decade, up to 1.5 million of them in urban areas, to ensure residents in "grey" areas have access to green space
 
 ### 4. Use the "Right Tree, Right Place"
 
@@ -302,10 +308,10 @@ The framework is built on four pillars: Policy Principles, Planning, Regulations
 
 **Example City Implementations:**
 - Vancouver Urban Forest Strategy: [https://vancouver.ca/files/cov/urban-forest-strategy.pdf](https://vancouver.ca/files/cov/urban-forest-strategy.pdf)
-- Sacramento Urban Forest Master Plan: [https://www.cityofsacramento.gov/ParksandRec/Parks/Urban-Forestry/masterplan](https://www.cityofsacramento.gov/ParksandRec/Parks/Urban-Forestry/masterplan)
+- Sacramento Urban Forest Plan: [https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives/urban-forest-plan](https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives/urban-forest-plan)
 - Toronto Strategic Forest Management Plan: [https://www.toronto.ca/city-government/accountability-operations-customer-service/long-term-vision-plans-and-strategies/strategic-forest-management-plan/](https://www.toronto.ca/city-government/accountability-operations-customer-service/long-term-vision-plans-and-strategies/)
-- Oslo Climate Strategy 2030: [https://www.oslo.kommune.no/politics-and-administration/green-oslo/best-practices/climate-strategy/](https://www.oslo.kommune.no/politics-and-administration/green-oslo/best-practices/climate-strategy/)
-- Clyde Climate Forest: [https://clyderebuild.co.uk/our-work/clyde-climate-forest](https://clyderebuild.co.uk/our-work/clyde-climate-forest)
+- Oslo Climate Strategy 2030: [https://www.klimaoslo.no/wp-content/uploads/sites/2/2024/04/Climate-Strategy-for-Oslo_short-version.pdf](https://www.klimaoslo.no/wp-content/uploads/sites/2/2024/04/Climate-Strategy-for-Oslo_short-version.pdf)
+- Clyde Climate Forest: [https://www.clydeclimateforest.co.uk/](https://www.clydeclimateforest.co.uk/)
 - Cities4Forests Jakarta Project: [https://cities4forests.com/jakarta/](https://cities4forests.com/jakarta/)
 - Mexico City Green Infrastructure: [https://www.c40.org/case-studies/mexico-city-creating-a-green-infrastructure-system/](https://www.c40.org/case-studies/mexico-city-creating-a-green-infrastructure-system/)
 
@@ -314,4 +320,4 @@ The framework is built on four pillars: Policy Principles, Planning, Regulations
 - i-Tree Tools for urban forest assessment: [https://www.itreetools.org/](https://www.itreetools.org/)
 - C40 Cities Climate Leadership Group: [https://www.c40.org/](https://www.c40.org/)
 - ICLEI Local Governments for Sustainability: [https://iclei.org/](https://iclei.org/)
-- The Nature Conservancy's City Forest Credits: [https://www.nature.org/en-us/what-we-do/our-priorities/tackle-climate-change/climate-change-stories/city-forest-credits/](https://www.nature.org/en-us/what-we-do/our-priorities/tackle-climate-change/climate-change-stories/city-forest-credits/)
+- City Forest Credits, a nonprofit carbon registry for urban forests: [https://www.cityforestcredits.org/](https://www.cityforestcredits.org/)

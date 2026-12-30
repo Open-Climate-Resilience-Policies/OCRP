@@ -20,9 +20,6 @@ related_policies:
 - urban-heat-model
 - healthy-home
 official_sources:
-- url: https://en.wikipedia.org/wiki/Thermal_comfort
-  title: 'Wikipedia: Thermal comfort'
-  accessed: '2025-12-28'
 - url: https://www.gov.uk/government/collections/heat
   title: UK Heatwave Plan for England (UKHSA & Met Office guidance)
   accessed: '2025-12-27'
@@ -33,6 +30,10 @@ official_sources:
 - url: https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health
   title: 'WHO fact sheet: Climate change, heat and health'
   accessed: '2025-12-27'
+background_reading:
+- url: https://en.wikipedia.org/wiki/Thermal_comfort
+  title: 'Wikipedia: Thermal comfort'
+  accessed: '2025-12-28'
 ---
 # The Nighttime Recovery Standard
 
@@ -52,7 +53,7 @@ Before mechanical cooling is installed, landlords must install **external shadin
 If central AC is not feasible, the landlord may designate one "Recovery Room" that meets the standard.
 
 **Real-World Context:**
-- **Paris, France:** The city's [Heat Wave Action Plan](https://www.paris.fr/pages/plan-canicule-5433) identifies vulnerable populations and designates "îlots de fraîcheur" (cool islands) including air-conditioned public buildings where residents can seek refuge during extreme heat events.
+- **Paris, France:** The city's [Heat Wave Action Plan](https://www.paris.fr/pages/la-canicule-5469/) identifies vulnerable populations and designates "îlots de fraîcheur" (cool islands) including air-conditioned public buildings where residents can seek refuge during extreme heat events.
 - **Phoenix, Arizona:** The city operates [Heat Relief Network](https://www.phoenix.gov/administration/departments/heat.html) with cooling centers and hydration stations, recognizing that nighttime heat stress is a public health emergency requiring infrastructure response.
 
 ## 4. Compliance Timeline

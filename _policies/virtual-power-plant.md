@@ -36,6 +36,17 @@ official_sources:
   url: http://web.archive.org/web/20191028161037/https://standardscatalog.ul.com/standards/en/standard_1741_2
   note: Safety and anti-islanding requirements for inverters; UL catalog reference
     (archived).
+- title: "Kempton, W. & Tomi\u0107, J. (2005). Vehicle-to-grid power fundamentals:\
+    \ Calculating capacity and net revenue. Journal of Power Sources 144(1):268-279"
+  url: https://linkinghub.elsevier.com/retrieve/pii/S0378775305000352
+  note: Quantifies grid services revenue potential and operational constraints for
+    V2G fleets.
+- title: Lund, H. & Kempton, W. (2008). Integration of renewable energy into the transport
+    and electricity sectors through V2G. Energy Policy 36(9):3578-3587
+  url: https://linkinghub.elsevier.com/retrieve/pii/S0301421508002838
+  note: Peer-reviewed assessment of V2G-enabled virtual power plants for balancing
+    extreme-weather peaks.
+background_reading:
 - title: Virtual power plant
   url: https://en.wikipedia.org/wiki/Virtual_power_plant
   note: Defines VPP aggregation models, control strategies, and grid services use
@@ -46,20 +57,10 @@ official_sources:
   note: Summarizes bidirectional charging architectures, standards, and resilience
     applications.
   accessed: '2025-12-28'
-- title: "Kempton, W. & Tomi\u0107, J. (2005). Vehicle-to-grid power implementation.\
-    \ Journal of Power Sources 144:268-279"
-  url: https://linkinghub.elsevier.com/retrieve/pii/S0378775305000352
-  note: Quantifies grid services revenue potential and operational constraints for
-    V2G fleets.
-- title: Lund, H. & Kempton, W. (2008). Integration of renewable energy into the transport
-    and electricity sectors through V2G. Energy Policy 36(9):3578-3587
-  url: https://linkinghub.elsevier.com/retrieve/pii/S0301421508002838
-  note: Peer-reviewed assessment of V2G-enabled virtual power plants for balancing
-    extreme-weather peaks.
 ---
 ## Overview
 
-    We typically build expensive "Peaker Plants" (gas/coal) that run only a few hours a year during heatwaves. This is inefficient and dirty. Meanwhile, electric vehicles (like the Ford F-150 Lightning) and home batteries sit idle with massive stored energy.
+We typically build expensive "Peaker Plants" (gas/coal) that run only a few hours a year during heatwaves. This is inefficient and dirty. Meanwhile, electric vehicles (like the Ford F-150 Lightning) and home batteries sit idle with massive stored energy.
 
 This policy creates a **"Bring Your Own Device" (BYOD)** market. The utility pays residents to "rent" the energy in their car/home battery during peak hours, creating a **Virtual Power Plant (VPP)** that stabilizes the grid without new construction.
 ## Policy 1: The "Bring Your Own Battery" (BYOD) Rebate
@@ -74,7 +75,7 @@ Batteries are expensive. The utility shall subsidize them because shared storage
 3.  **Islanding Guarantee:** The homeowner retains 100% control during a grid outage. The battery automatically disconnects from the grid ("islands") to power the home indefinitely using solar.
 
 **Real-World Example:**
-* **[Green Mountain Power (Vermont, USA)](https://greenmountainpower.com/rebates-programs/home-battery-backup/):** Operates the "BYOD" program. They pay customers up to **$10,500 upfront** to install batteries. In exchange, GMP accesses that stored power during peaks. This saved all ratepayers (even those without batteries) over $3 million in just one year by avoiding expensive peak power purchases.
+* **[Green Mountain Power (Vermont, USA)](https://greenmountainpower.com/rebates-programs/home-energy-storage/bring-your-own-device/):** Operates the "BYOD" program. They pay customers up to **$10,500 upfront** to install batteries. In exchange, GMP accesses that stored power during peaks. Its stored energy network [saved all ratepayers](https://greenmountainpower.com/news/gmps-energy-storage-programs-deliver-3-million-in-savings/) (even those without batteries) about $3 million in 2020 by avoiding expensive peak power purchases.
 
 ## Policy 2: The "Mobile Power Plant" Standard (V2G/V2H)
 

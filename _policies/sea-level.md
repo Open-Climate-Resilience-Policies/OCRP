@@ -6,7 +6,6 @@ slug: "sea-level"
 type: "Climate-adaptation-and-land-use"
 jurisdiction: "Generic / Coastal"
 date: "2026-01-03"
-date_enacted: "2026-01-03"
 keywords:
   - coastal-resilience
   - climate-risk
@@ -17,7 +16,7 @@ official_sources:
   - title: "OECD Coastal Adaptation"
     url: "https://www.oecd.org/environment/"
   - title: "New Zealand Coastal Policy Statement"
-    url: "https://www.doc.govt.nz/about-us/our-role/how-we-do-our-work/new-zealand-coastal-policy-statement/"
+    url: "https://www.doc.govt.nz/about-us/science-publications/conservation-publications/marine-and-coastal/new-zealand-coastal-policy-statement/"
   - title: "UK Shoreline Management Plans"
     url: "https://www.gov.uk/government/publications/shoreline-management-plans-smps"
 related_policies:
@@ -175,15 +174,15 @@ Requirements:
 ## Canadian and International Examples (Non-exhaustive)
 
 ### Canada
-- **[British Columbia Sea Level Rise Adaptation Guidelines](https://www2.gov.bc.ca/gov/content/safety/natural-disaster-management/hazard-mitigation/sea-level-rise-adaptation-guidelines)**: Forward-looking projections integrated into coastal planning and development review.
-- **[Climate Ready BC](https://www2.gov.bc.ca/gov/content/environment/climate-change/adaptation/community-based-planning)** and provincial coastal flood strategies: Emphasis on adaptive planning and managed retreat.
+- **[British Columbia Flood Hazard Area Land Use Management Guidelines](https://www2.gov.bc.ca/gov/content/environment/air-land-water/water/drought-flooding-dikes-dams/integrated-flood-hazard-management/governance/flood-hazard-land-use-management)**: A 2018 amendment includes sea level rise when setting building setbacks and flood construction levels in coastal areas.
+- **[British Columbia Climate Preparedness and Adaptation Strategy](https://www2.gov.bc.ca/gov/content/environment/climate-change/adaptation)** and provincial coastal flood strategies: Emphasis on adaptive planning and managed retreat.
 - **Managed retreat discussions in Atlantic Canada**: Municipal and provincial consideration of relocation from high-risk coastal zones.
-- **[Gwaii Haanas coastal governance](https://www.pc.gc.ca/en/proms/shnl-nhs/co-management)**: Integrated land–sea management with Indigenous co-governance.
+- **[Gwaii Haanas coastal governance](https://parks.canada.ca/pn-np/bc/gwaiihaanas/info/coop/amb)**: Integrated land–sea management with Indigenous co-governance.
 
 ### International
-- **[Netherlands – Delta Programme](https://www.deltaprogramme.nl/english)**: Long-term adaptive coastal planning using multiple future scenarios.
+- **[Netherlands – Delta Programme](https://english.deltaprogramma.nl/)**: Long-term adaptive coastal planning using multiple future scenarios.
 - **[United Kingdom – Shoreline Management Plans](https://www.gov.uk/guidance/shoreline-management-plans)**: Policy-based decisions on hold-the-line, managed realignment, or no active intervention.
-- **[New Zealand – Coastal Policy Statement](https://www.doc.govt.nz/about-us)**: Strong direction to avoid new development in areas at risk from coastal hazards.
+- **[New Zealand – Coastal Policy Statement](https://www.doc.govt.nz/about-us/science-publications/conservation-publications/marine-and-coastal/new-zealand-coastal-policy-statement/policy-25-subdivision-use-and-development-in-areas-of-coastal-hazard-risk/)**: Strong direction to avoid new development in areas at risk from coastal hazards.
 - **[United States – FEMA and state coastal programs](https://www.fema.gov/flood-maps/coastal)**: Integration of flood mapping, insurance signals, and land use planning.
 - **[OECD coastal adaptation guidance](https://www.oecd.org/environment/cc/coastal-resilience/)**: Explicit recognition of managed retreat and risk-based planning.
 

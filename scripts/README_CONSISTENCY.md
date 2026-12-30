@@ -92,7 +92,7 @@ python scripts/consistency_guardian.py --all --llm llama-cpp
 
 ### ✅ PASSED
 - All required frontmatter fields present
-- All official_sources URLs accessible
+- All source URLs accessible
 
 ### ⚠️ WARNINGS
 - Keyword overlap with "balcony-solar-shade.md" (3 shared: solar, renewable, energy)

@@ -87,12 +87,16 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          # html-validate 11.30 needs Node 22.22 or later
+          node-version: '22'
           cache: 'npm'
 
       - name: Install html-validate
-        run: npm install -g html-validate
+        run: npm install -g html-validate@11.30.0
 
+      # The rules set to "off" are about code style, not valid HTML, and flag output
+      # that Jekyll and kramdown generate. valid-id is relaxed because HTML allows
+      # ids that start with a digit, such as the ones kramdown makes from headings.
       - name: Create html-validate config
         run: |
           cat > .htmlvalidate.json << 'EOF'
@@ -100,19 +104,25 @@ jobs:
             "extends": ["html-validate:recommended"],
             "rules": {
               "no-inline-style": "off",
-              "require-sri": "off"
+              "require-sri": "off",
+              "no-trailing-whitespace": "off",
+              "void-style": "off",
+              "attribute-boolean-style": "off",
+              "long-title": "off",
+              "valid-id": ["error", { "relaxed": true }]
             }
           }
           EOF
 
       - name: Validate HTML
         run: |
-          html-validate "_site/**/*.html" || true
+          html-validate "_site/**/*.html"
           echo "✅ HTML validation completed"
 
   accessibility:
     name: Accessibility Testing
-    runs-on: ubuntu-latest
+    # Playwright 1.57 does not support the newer Ubuntu behind ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: jekyll-build
     steps:
       - name: Checkout repository
@@ -149,7 +159,8 @@ jobs:
 
   behavior-tests:
     name: Behavior Testing
-    runs-on: ubuntu-latest
+    # Playwright 1.57 does not support the newer Ubuntu behind ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: jekyll-build
     steps:
       - name: Checkout repository
@@ -233,6 +244,24 @@ jobs:
           fi
 
           echo "✅ Feature/test parity check passed."
+
+  script-tests:
+    name: Script Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+
+      - name: Install Python deps
+        run: pip install requests pyyaml
+
+      - name: Test the link checker and Consistency Guardian
+        run: python3 -m unittest discover -s tests/scripts
 
   javascript-quality:
     name: JavaScript Quality

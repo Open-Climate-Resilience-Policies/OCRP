@@ -1,0 +1,16 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- comment %} Site pages end in "/". Repository documents such as /AGENTS.html do not, so they are left out. {% endcomment -%}
+{%- for page in site.html_pages -%}
+  {%- assign page_url = page.url | replace: 'index.html', '' -%}
+  {%- assign last_character = page_url | slice: -1 -%}
+  {%- if last_character == '/' %}
+  <url><loc>{{ page_url | prepend: site.url | xml_escape }}</loc></url>
+  {%- endif -%}
+{%- endfor -%}
+{%- for policy in site.policies %}
+  <url><loc>{{ policy.url | prepend: site.url | xml_escape }}</loc></url>
+{%- endfor %}
+</urlset>

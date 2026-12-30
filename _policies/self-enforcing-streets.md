@@ -18,15 +18,16 @@ hazard_type:
 related_policies:
   - "15-minute-city-model"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Traffic_calming
-    title: 'Wikipedia: Traffic calming'
-    accessed: '2025-12-28'
-  - url: "https://www.who.int/publications/i/item/9789241565684"
+  - url: "https://www.who.int/publications/i/item/save-lives-a-road-safety-technical-package"
     title: "WHO: Save Lives — A Road Safety Technical Package"
-    accessed: "2025-12-27"
+    accessed: "2026-12-30"
   - url: "https://www.pedbikeinfo.org/topics/speed.php"
     title: "Pedestrian & Bicycle Information Center — Speed Management"
     accessed: "2025-12-27"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Traffic_calming
+    title: 'Wikipedia: Traffic calming'
+    accessed: '2025-12-28'
 ---
 
 # The Self-Enforcing Street Design Code

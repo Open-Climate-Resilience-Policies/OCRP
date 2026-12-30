@@ -9,15 +9,16 @@ keywords:
   - "buy clean"
   - "carbon budgeting"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Sustainable_procurement
-    title: 'Wikipedia: Sustainable procurement'
-    accessed: '2025-12-28'
   - url: "https://eur-lex.europa.eu/eli/dir/2014/24/oj"
     title: "EU Directive 2014/24/EU on public procurement"
     accessed: "2025-12-27"
   - url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52017DC0572"
     title: "European Commission Communication COM(2017)572 on Public Procurement"
     accessed: "2025-12-27"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Sustainable_procurement
+    title: 'Wikipedia: Sustainable procurement'
+    accessed: '2025-12-28'
 summary: "A governance framework that integrates carbon limits into the municipal financial budget and mandates 'Buy Clean' standards for concrete, steel, and fleets to decarbonize the supply chain."
 hazard_type:
   - "supply chain emissions (Scope 3)"
@@ -52,7 +53,7 @@ The City Charter is amended to require a **"Carbon Budget"** be passed simultane
 3.  **The "Gatekeeper" Rule:** No capital project (e.g., a new road or library) can be approved for funding unless its projected emissions fit within the department's remaining Carbon Cap.
 
 **Real-World Example:**
-* **Oslo, Norway:** Since 2017, [Oslo has integrated its climate budget](https://www.oslo.kommune.no/politics-and-administration/green-oslo/best-practices/climate-budget/#gref) into its financial budget. They count carbon reduction measures line-by-line. If a measure (e.g., electric buses) is delayed, the budget is "unbalanced," and the city must cut emissions elsewhere or stop projects to close the gap.
+* **Oslo, Norway:** Since 2017, [Oslo has integrated its climate budget](https://www.klimaoslo.no/oslos-climate-budget-this-is-how-it-works/) into its financial budget. They count carbon reduction measures line-by-line. If a measure (e.g., electric buses) is delayed, the budget is "unbalanced," and the city must cut emissions elsewhere or stop projects to close the gap.
 
 ## Policy 2: "Buy Clean" Infrastructure (Concrete & Steel)
 
