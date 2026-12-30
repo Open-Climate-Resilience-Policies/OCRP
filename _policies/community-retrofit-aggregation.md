@@ -19,9 +19,12 @@ keywords:
   - "bulk procurement"
   - "property-linked finance"
 official_sources:
-  - url: "https://eur-lex.europa.eu/eli/dir/2010/31/oj"
-    title: "EU Directive 2010/31/EU on the energy performance of buildings (EPBD)"
-    accessed: "2025-12-27"
+  - url: "https://eur-lex.europa.eu/eli/dir/2024/1275/oj"
+    title: "Directive (EU) 2024/1275 on the energy performance of buildings (recast): financing and aggregation of projects (Article 17), one-stop shops (Article 18)"
+    accessed: "2026-12-30"
+  - url: "https://eur-lex.europa.eu/eli/dir/2023/1791/oj"
+    title: "Directive (EU) 2023/1791 on energy efficiency (recast): one-stop shops (Article 22), on-bill financing (Article 30)"
+    accessed: "2026-12-30"
 background_reading:
   - url: https://en.wikipedia.org/wiki/Retrofit
     title: 'Wikipedia: Retrofit'

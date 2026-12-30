@@ -22,6 +22,12 @@ official_sources:
   - url: "https://environment.ec.europa.eu/strategy/biodiversity-strategy-2030_en"
     title: "EU Biodiversity Strategy for 2030"
     accessed: "2025-12-27"
+  - url: "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives/urban-forest-plan"
+    title: "City of Sacramento: Urban Forest Plan (adopted 24 June 2025)"
+    accessed: "2026-12-30"
+  - url: "https://www.klimaoslo.no/wp-content/uploads/sites/2/2024/04/Climate-Strategy-for-Oslo_short-version.pdf"
+    title: "City of Oslo: Climate Strategy for Oslo towards 2030 (short version)"
+    accessed: "2026-12-30"
 background_reading:
   - url: https://en.wikipedia.org/wiki/Urban_forestry
     title: 'Wikipedia: Urban forestry'
@@ -64,7 +70,7 @@ The framework is built on four pillars: Policy Principles, Planning, Regulations
 - Use infrastructure planning methodologies (asset management, lifecycle costing) for tree management
 
 **Examples in Practice:**
-- **Sacramento, California, USA**: The [Urban Forest Plan](https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives/urban-forest-plan), adopted in June 2025, is aligned with the city's Climate Action & Adaptation Plan. (Unverified: no source has been found yet for the claim that trees are legally recognized as infrastructure.)
+- **Sacramento, California, USA**: The [Urban Forest Plan](https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/climate/Initiatives/urban-forest-plan), adopted in June 2025, says that trees should be addressed as critical infrastructure that helps support climate adaptation. It is aligned with the city's Climate Action & Adaptation Plan.
 - **Jakarta, Indonesia**: Utilized [infrastructure mapping approaches](https://cities4forests.com/jakarta/) to target tree planting in flood-prone areas where trees act as natural water management systems
 
 ### 3. Prioritize Equity

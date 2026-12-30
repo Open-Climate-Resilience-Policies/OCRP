@@ -10,11 +10,20 @@ keywords:
 - risk-management
 - engineering
 official_sources:
+- url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021XC0916(03)"
+  title: "European Commission Notice 2021/C 373/01: Technical guidance on the climate proofing of infrastructure in the period 2021-2027"
+  accessed: '2026-12-30'
+- url: https://www.nyc.gov/assets/sustainability/downloads/pdf/publications/CRDG-4-1-May-2022.pdf
+  title: "New York City: Climate Resiliency Design Guidelines, version 4.1 (May 2022)"
+  accessed: '2026-12-30'
+- url: https://www.pub.gov.sg/-/media/PUB/PDF/Code-of-Practices-and-Submission-Guidelines/Surface-Water-Drainage/Code-of-Practice-on-Surface-Water-Drainage.pdf
+  title: "Singapore PUB: Code of Practice on Surface Water Drainage, 7th edition, with amendments up to April 2025"
+  accessed: '2026-12-30'
+background_reading:
 - url: https://knowledge4policy.ec.europa.eu/home_en
   title: "European Commission Knowledge for Policy \u2014 resilience and adaptation\
     \ resources"
   accessed: '2025-12-27'
-background_reading:
 - url: https://en.wikipedia.org/wiki/Climate_change_adaptation
   title: 'Wikipedia: Climate change adaptation'
   accessed: '2025-12-28'
