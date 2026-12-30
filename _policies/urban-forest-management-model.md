@@ -25,9 +25,9 @@ official_sources:
   - url: "https://environment.ec.europa.eu/strategy/biodiversity-strategy-2030_en"
     title: "EU Biodiversity Strategy for 2030"
     accessed: "2025-12-27"
-  - url: "https://www.efanet.org/"
-    title: "European Forum on Urban Forestry — resources and standards"
-    accessed: "2025-12-27"
+  - url: "https://efuf.org/"
+    title: "European Forum on Urban Forestry"
+    accessed: "2026-12-30"
 ---
 
 ## Overview

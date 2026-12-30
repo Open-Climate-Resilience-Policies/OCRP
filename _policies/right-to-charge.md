@@ -37,9 +37,9 @@ official_sources:
   - url: "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025A/107283.pdf"
     title: "Gazette officielle du Québec — draft Regulation text (EV supply equipment infrastructure requirements)"
     accessed: "2025-12-28"
-  - url: "https://web.archive.org/web/20231204190754/https://www.nysenate.gov/legislation/bills/2023/A8134"
-    title: "New York State Assembly Bill A8134 — prohibiting sale of uncertified lithium-ion batteries"
-    accessed: "2025-12-28"
+  - url: "https://nyassembly.gov/leg/?bn=S00154&term=2023&Summary=Y&Actions=Y"
+    title: "New York State Bill S154-F / A4938-D (signed July 2024, chapter 195) — prohibiting the sale of lithium-ion batteries for micromobility devices that do not meet set standards"
+    accessed: "2026-12-30"
   - url: "https://www.nfpa.org/Education-and-Research/Electrical/Ebikes"
     title: "NFPA — e-bike and e-scooter lithium-ion battery safety guidance"
     accessed: "2025-12-28"
@@ -143,7 +143,7 @@ Micromobility is essential for low-carbon trips, but uncertified lithium-ion bat
 **The Policy:**
 1. **Safe Storage Rooms:** Multi-family and commercial buildings with more than ten dwellings shall provide secure, ground-level or elevator-accessible micromobility rooms separated from primary egress paths.
 2. **Minimum Safety Features:** Rooms must have one-hour fire-resistance construction, sprinkler or fire detection tied to the central alarm, mechanical ventilation, signage banning corridor charging, tamper-resistant receptacles, and lockable racks to prevent blockage of exits.
-3. **Certified Devices Only:** Charging is limited to devices and batteries certified under UL2849 or another recognized standard. Non-certified or damaged batteries must be removed, mirroring [New York enforcement actions](https://www.nysenate.gov/legislation/bills/2023/A8134) that target uncertified sales statewide.
+3. **Certified Devices Only:** Charging is limited to devices and batteries certified under UL2849 or another recognized standard. Non-certified or damaged batteries must be removed, mirroring a [New York State law](https://nyassembly.gov/leg/?bn=S00154&term=2023&Summary=Y&Actions=Y) signed in 2024, which prohibits the sale of batteries for micromobility devices that do not meet set standards.
 4. **Retail & Education Measures:** Where authority allows, the city restricts sale or lease of uncertified batteries/devices and publishes a tenant-facing NFPA-aligned safety guide plus multilingual notices for building lobbies.
 
 **Verification:**

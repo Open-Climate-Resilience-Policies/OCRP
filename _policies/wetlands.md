@@ -16,7 +16,7 @@ official_sources:
   - title: "EU Invasive Alien Species Regulation (1143/2014)"
     url: "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
   - title: "New Zealand Biosecurity Act 1993"
-    url: "https://www.legislation.govt.nz/act/public/1993/0025/latest/whole.html"
+    url: "https://www.legislation.govt.nz/act/public/1993/95/en/latest/"
 related_policies:
   - "Biodiversity Corridors & Rewilding Mandate"
 ---
@@ -90,7 +90,7 @@ Requirements:
 The **[Great Lakes basin invasive species programs](https://www.epa.gov/greatlakes/invasive-species-great-lakes-0)** demonstrate coordinated freshwater invasive management across jurisdictions, recognizing invasive species as a core driver of wetland and coastal habitat loss.
 
 **International examples:**  
-[EU Invasive Alien Species Regulation (1143/2014)](https://environment.ec.europa.eu/topics/nature-and-biodiversity/invasive-alien-species_en); [New Zealand Biosecurity Act 1993](https://www.legislation.govt.nz/act/public/1993/0025/latest/whole.html)
+[EU Invasive Alien Species Regulation (1143/2014)](https://environment.ec.europa.eu/topics/nature-and-biodiversity/invasive-alien-species_en); [New Zealand Biosecurity Act 1993](https://www.legislation.govt.nz/act/public/1993/95/en/latest/)
 
 ---
 
