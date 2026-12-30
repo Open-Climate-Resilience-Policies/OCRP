@@ -4,9 +4,6 @@ slug: time-health-safety-act
 summary: "Abolishes biannual clock changes and adopts permanent standard time to reduce accidents, improve public health, and lower carbon emissions."
 keywords: [time, daylight saving, standard time, health, safety]
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Daylight_saving_time
-    title: 'Wikipedia: Daylight saving time'
-    accessed: '2025-12-28'
   - title: "Fritz, J. et al. (2020). A Chronobiological Evaluation of the Acute Effects of Daylight Saving Time on Traffic Accident Risk. Current Biology 30(4):729-735"
     url: "https://pubmed.ncbi.nlm.nih.gov/32008905/"
     note: "University of Colorado Boulder researchers quantify a 6% increase in fatal crash risk after the spring transition (732,835 US crashes, 1996 to 2017)."
@@ -23,6 +20,10 @@ official_sources:
     url: "https://pubmed.ncbi.nlm.nih.gov/37904574/"
     note: "Peer-reviewed statement from the American Academy of Sleep Medicine supporting permanent standard time."
     accessed: "2026-12-30"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Daylight_saving_time
+    title: 'Wikipedia: Daylight saving time'
+    accessed: '2025-12-28'
 status: Draft
 layout: policy
 title: Time Health & Safety Act

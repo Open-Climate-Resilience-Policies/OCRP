@@ -9,14 +9,8 @@ keywords:
   - "wildlife corridors"
   - "rewilding"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Wildlife_corridor
-    title: 'Wikipedia: Wildlife corridor'
-    accessed: '2025-12-28'
   - url: "https://environment.ec.europa.eu/strategy/biodiversity-strategy-2030_en"
     title: "EU Biodiversity Strategy for 2030"
-    accessed: "2025-12-27"
-  - url: "https://www.cbd.int/"
-    title: "Convention on Biological Diversity — official site"
     accessed: "2025-12-27"
   - url: "https://www.utrecht.nl/city-of-utrecht/green-roofed-bus-shelters-in-utrecht"
     title: "Utrecht Bee Stops (green-roof bus shelters)"
@@ -26,6 +20,13 @@ official_sources:
     accessed: "2025-12-27"
   - url: "https://www.nparks.gov.sg/visit/parks/bukit-timah-nature-reserve/special-features/eco-link-bke"
     title: "Eco-Link@BKE wildlife overpass (Singapore NParks)"
+    accessed: "2025-12-27"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Wildlife_corridor
+    title: 'Wikipedia: Wildlife corridor'
+    accessed: '2025-12-28'
+  - url: "https://www.cbd.int/"
+    title: "Convention on Biological Diversity — official site"
     accessed: "2025-12-27"
 summary: "A plan to reconnect nature in cities using green roofs, restored streams, and wildlife bridges. This reduces flooding, cools the city, and protects animals."
 hazard_type:

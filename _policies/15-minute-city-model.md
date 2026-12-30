@@ -9,9 +9,6 @@ keywords:
 - complete neighborhoods
 - walkability
 official_sources:
-- url: https://en.wikipedia.org/wiki/15-minute_city
-  title: 'Wikipedia: 15-minute city'
-  accessed: '2025-12-28'
 - url: https://www.cnu.org/publicsquare/2021/02/08/defining-15-minute-city
   title: 'Congress for the New Urbanism: Defining the 15-minute city'
   accessed: '2025-12-27'
@@ -41,6 +38,10 @@ official_sources:
   accessed: '2025-12-27'
 - url: https://research-repository.rmit.edu.au/articles/educational_resource/AUO_20_Minute_Neighbourhood_Scorecard/20452608/1
   title: 'RMIT Australian Urban Observatory: 20 Minute Neighbourhood Scorecard'
+  accessed: '2025-12-28'
+background_reading:
+- url: https://en.wikipedia.org/wiki/15-minute_city
+  title: 'Wikipedia: 15-minute city'
   accessed: '2025-12-28'
 summary: "A planning model where residents can reach daily needs\u2014like shops,\
   \ schools, and parks\u2014within a short walk or bike ride. This reduces vehicle\

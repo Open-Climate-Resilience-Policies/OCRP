@@ -20,9 +20,6 @@ related_policies:
 - urban-heat-model
 - healthy-home
 official_sources:
-- url: https://en.wikipedia.org/wiki/Thermal_comfort
-  title: 'Wikipedia: Thermal comfort'
-  accessed: '2025-12-28'
 - url: https://www.gov.uk/government/collections/heat
   title: UK Heatwave Plan for England (UKHSA & Met Office guidance)
   accessed: '2025-12-27'
@@ -33,6 +30,10 @@ official_sources:
 - url: https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health
   title: 'WHO fact sheet: Climate change, heat and health'
   accessed: '2025-12-27'
+background_reading:
+- url: https://en.wikipedia.org/wiki/Thermal_comfort
+  title: 'Wikipedia: Thermal comfort'
+  accessed: '2025-12-28'
 ---
 # The Nighttime Recovery Standard
 

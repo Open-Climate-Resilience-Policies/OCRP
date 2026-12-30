@@ -35,17 +35,18 @@ official_sources:
   title: "ASTM E1980 \u2014 Standard practice for calculating solar reflectance index\
     \ of horizontal and low-sloped opaque surfaces"
   accessed: '2025-12-27'
-- url: https://en.wikipedia.org/wiki/Permeable_paving
-  title: Permeable paving
-  note: Overview of permeable pavement materials, installation practices, and hydrologic
-    performance considerations.
-  accessed: '2025-12-28'
 - url: https://doi.org/10.1016/j.buildenv.2006.11.016
   title: Scholz, M. & Grabowiecki, P. (2007). Review of permeable pavement systems.
     Building and Environment 42(11):3830-3836
   note: Peer-reviewed synthesis of permeable pavement performance, including winter
     maintenance and de-icing dynamics.
   accessed: '2026-12-30'
+background_reading:
+- url: https://en.wikipedia.org/wiki/Permeable_paving
+  title: Permeable paving
+  note: Overview of permeable pavement materials, installation practices, and hydrologic
+    performance considerations.
+  accessed: '2025-12-28'
 ---
 ## Overview
 

@@ -9,9 +9,6 @@ keywords:
 - benchmarking
 - transparency
 official_sources:
-- url: https://en.wikipedia.org/wiki/Low-energy_building
-  title: 'Wikipedia: Low-energy building'
-  accessed: '2025-12-28'
 - url: https://eur-lex.europa.eu/eli/dir/2010/31/oj
   title: EU Directive 2010/31/EU on the energy performance of buildings (EPBD)
   accessed: '2025-12-27'
@@ -21,10 +18,6 @@ official_sources:
 - url: https://www.iso.org/standard/69426.html
   title: "ISO 50001:2018 \u2014 Energy management systems \u2014 Requirements with\
     \ guidance for use"
-  accessed: '2025-12-27'
-- url: https://energy.ec.europa.eu/index_en
-  title: 'European Commission: Energy Performance Certificates (EPBD implementation
-    guidance)'
   accessed: '2025-12-27'
 - url: https://web.archive.org/web/20240930120000/https://doee.dc.gov/service/building-energy-performance-standards-beps
   title: 'Washington, D.C.: Building Energy Performance Standards (BEPS) — archived 2024-09-30'
@@ -41,6 +34,14 @@ official_sources:
   title: City and County of Denver - Energize Denver performance policy technical
     guidance for buildings >=25,000 sq ft — archived 2024-09-30
   accessed: '2025-12-28'
+background_reading:
+- url: https://en.wikipedia.org/wiki/Low-energy_building
+  title: 'Wikipedia: Low-energy building'
+  accessed: '2025-12-28'
+- url: https://energy.ec.europa.eu/index_en
+  title: 'European Commission: Energy Performance Certificates (EPBD implementation
+    guidance)'
+  accessed: '2025-12-27'
 summary: A framework for reducing building emissions through a phased approach of
   benchmarking, transparency, and mandatory performance standards.
 hazard_type:

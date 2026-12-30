@@ -22,9 +22,6 @@ related_policies:
 - eco-roof-energy-resilience-mandate
 - right-to-charge
 official_sources:
-- url: https://en.wikipedia.org/wiki/Brise_soleil
-  title: 'Wikipedia: Brise soleil'
-  accessed: '2025-12-28'
 - url: http://web.archive.org/web/20200105002649/https://standardscatalog.ul.com/standards/en/standard_1741
   title: 'UL 1741: Standard for Inverters, Converters, Controllers and Interconnection
     System Equipment (archived)'
@@ -33,6 +30,10 @@ official_sources:
   title: 'IEEE 1547-2018: Standard for Interconnection and Interoperability of Distributed
     Energy Resources (archived)'
   accessed: '2025-12-27'
+background_reading:
+- url: https://en.wikipedia.org/wiki/Brise_soleil
+  title: 'Wikipedia: Brise soleil'
+  accessed: '2025-12-28'
 - url: https://www.cencenelec.eu
   title: 'EN 50549-1: Requirements for generating plants to be connected in parallel
     with distribution networks'

@@ -19,15 +19,16 @@ official_sources:
   title: EU Regulation 2018/1999 on the Governance of the Energy Union and Climate
     Action
   accessed: '2025-12-27'
+- url: https://linkinghub.elsevier.com/retrieve/pii/S0360544214002369
+  title: Lund, H. et al. (2014). 4th Generation District Heating (4GDH). Energy 68:1-11
+  note: Peer-reviewed framework detailing low-temperature district energy systems
+    and their role in winter peak reduction.
+background_reading:
 - url: https://en.wikipedia.org/wiki/District_heating
   title: District heating
   note: Describes centralized thermal networks, typical supply temperatures, and seasonal
     efficiency considerations.
   accessed: '2025-12-28'
-- url: https://linkinghub.elsevier.com/retrieve/pii/S0360544214002369
-  title: Lund, H. et al. (2014). 4th Generation District Heating (4GDH). Energy 68:1-11
-  note: Peer-reviewed framework detailing low-temperature district energy systems
-    and their role in winter peak reduction.
 summary: A regulatory framework that mandates gas utilities to decarbonize via a 'Clean
   Heat Standard' and authorizes the creation of 'Thermal Energy Networks' to replace
   gas pipes with neighborhood-scale geothermal loops.

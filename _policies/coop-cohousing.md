@@ -20,12 +20,6 @@ keywords:
   - "housing cooperatives"
   - "community land trust"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Cohousing
-    title: 'Wikipedia: Cohousing'
-    accessed: '2025-12-28'
-  - url: "https://www.housingeurope.eu/"
-    title: "Housing Europe — European Federation of Public, Cooperative & Social Housing"
-    accessed: "2025-12-27"
   - url: "http://web.archive.org/web/20240615043021/https://www.oecd.org/social/"
     title: "OECD — Housing and social policy guidance (archived)"
     accessed: "2025-12-27"
@@ -35,14 +29,21 @@ official_sources:
   - url: "https://council.vancouver.ca/20080624/icam20080624dec.htm"
     title: "City of Vancouver: June 24, 2008 in-camera decisions - Purchase of 1700 Kingsway for social housing"
     accessed: "2025-12-28"
-  - url: "https://www.chf.bc.ca/?section=sanford-housing-society"
-    title: "Co-operative Housing Federation of BC - Sanford Housing Society profile for The Brice apartments"
-    accessed: "2025-12-28"
   - url: "https://eumiesawards.com/heritageobject/de-warren-cooperative-housing/"
     title: "EUmies Awards case study - De Warren cooperative housing, Amsterdam"
     accessed: "2025-12-28"
   - url: "https://www.cityofkingston.ca/media/5zfnc4ru/planning_report_densitybydesign_issuesoptions.pdf"
     title: "City of Kingston: Density by Design Issues & Options Report (2025)"
+    accessed: "2025-12-28"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Cohousing
+    title: 'Wikipedia: Cohousing'
+    accessed: '2025-12-28'
+  - url: "https://www.housingeurope.eu/"
+    title: "Housing Europe — European Federation of Public, Cooperative & Social Housing"
+    accessed: "2025-12-27"
+  - url: "https://www.chf.bc.ca/?section=sanford-housing-society"
+    title: "Co-operative Housing Federation of BC - Sanford Housing Society profile for The Brice apartments"
     accessed: "2025-12-28"
 improvements:
   - "Add legal references and defensible zoning definitions for Functional Family reforms."

@@ -29,6 +29,7 @@ official_sources:
   - url: "https://web.archive.org/web/20240930120000/https://www.epa.gov/sustainable-management-food/wasted-food-scale"
     title: "US EPA — Food Recovery Hierarchy (Wasted Food Scale) — archived 2024-09-30"
     accessed: "2025-12-28"
+background_reading:
   - url: "https://refed.org/"
     title: "ReFED — food waste prevention and measurement resources"
     accessed: "2025-12-28"

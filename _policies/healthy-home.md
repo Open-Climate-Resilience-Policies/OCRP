@@ -9,9 +9,6 @@ keywords:
   - "induction"
   - "healthy homes"
 official_sources:
-  - url: https://en.wikipedia.org/wiki/Indoor_air_quality
-    title: 'Wikipedia: Indoor air quality'
-    accessed: '2025-12-28'
   - url: "https://pubmed.ncbi.nlm.nih.gov/23962958/"
     title: "Lin, W., Brunekreef, B. & Gehring, U. (2013). Meta-analysis of the effects of indoor nitrogen dioxide and gas cooking on asthma and wheeze in children. International Journal of Epidemiology 42(6):1724-1737"
     accessed: "2026-12-30"
@@ -30,6 +27,10 @@ official_sources:
   - url: "https://web.archive.org/web/20230315013653/https://www.euro.who.int/en/health-topics/environment-and-health/urban-health"
     title: "WHO Regional Office for Europe — Urban Health resources (archived)"
     accessed: "2025-12-28"
+background_reading:
+  - url: https://en.wikipedia.org/wiki/Indoor_air_quality
+    title: 'Wikipedia: Indoor air quality'
+    accessed: '2025-12-28'
 summary: "A public health-focused policy that phases out gas cooking to improve indoor air quality (IAQ) and mandates 'Induction-Ready' circuits to future-proof housing."
 hazard_type:
   - "indoor air pollution (NOx/Benzene)"

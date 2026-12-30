@@ -36,16 +36,6 @@ official_sources:
   url: http://web.archive.org/web/20191028161037/https://standardscatalog.ul.com/standards/en/standard_1741_2
   note: Safety and anti-islanding requirements for inverters; UL catalog reference
     (archived).
-- title: Virtual power plant
-  url: https://en.wikipedia.org/wiki/Virtual_power_plant
-  note: Defines VPP aggregation models, control strategies, and grid services use
-    cases.
-  accessed: '2025-12-28'
-- title: Vehicle-to-grid
-  url: https://en.wikipedia.org/wiki/Vehicle-to-grid
-  note: Summarizes bidirectional charging architectures, standards, and resilience
-    applications.
-  accessed: '2025-12-28'
 - title: "Kempton, W. & Tomi\u0107, J. (2005). Vehicle-to-grid power fundamentals:\
     \ Calculating capacity and net revenue. Journal of Power Sources 144(1):268-279"
   url: https://linkinghub.elsevier.com/retrieve/pii/S0378775305000352
@@ -56,6 +46,17 @@ official_sources:
   url: https://linkinghub.elsevier.com/retrieve/pii/S0301421508002838
   note: Peer-reviewed assessment of V2G-enabled virtual power plants for balancing
     extreme-weather peaks.
+background_reading:
+- title: Virtual power plant
+  url: https://en.wikipedia.org/wiki/Virtual_power_plant
+  note: Defines VPP aggregation models, control strategies, and grid services use
+    cases.
+  accessed: '2025-12-28'
+- title: Vehicle-to-grid
+  url: https://en.wikipedia.org/wiki/Vehicle-to-grid
+  note: Summarizes bidirectional charging architectures, standards, and resilience
+    applications.
+  accessed: '2025-12-28'
 ---
 ## Overview
 
