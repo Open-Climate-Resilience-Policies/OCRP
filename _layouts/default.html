@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title | escape }} - {% endif %}{{ site.title }}</title>
-  {% assign absolute_url = site.url | append: page.url %}
+  {% assign absolute_url = page.url | replace: 'index.html', '' | prepend: site.url %}
   {% assign default_og_image = site.url | append: '/assets/img/icon-512.png' %}
   {% assign og_image = page.og_image | default: page.image | default: default_og_image %}
   {% assign og_desc = page.summary | default: site.description %}
@@ -12,6 +12,8 @@
   {% if page.collection == 'policies' or page.layout == 'policy' %}
     {% assign is_policy = 'true' %}
   {% endif %}
+  <meta name="description" content="{{ og_desc | strip | escape }}">
+  <link rel="canonical" href="{{ absolute_url }}">
   <meta property="og:title" content="{% if page.title %}{{ page.title | escape }} - {{ site.title }}{% else %}{{ site.title }}{% endif %}">
   <meta property="og:description" content="{{ og_desc | strip | escape }}">
   <meta property="og:image" content="{{ og_image }}">
@@ -86,7 +88,7 @@
     <div class="footer-actions">
       <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/issues/new?labels=content-error&amp;template=content_error.md&amp;title=Content+error%3A+" target="_blank" rel="noopener" class="feedback-btn">🚩 Report an Issue</a>
     </div>
-    <p>&copy; 2025 {{ site.title }}. Code licensed under <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="license noopener">AGPL-3.0</a>. <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP">View on GitHub</a>.</p>
+    <p>&copy; 2025 {{ site.title }}. Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener">CC BY 4.0</a>. Code licensed under <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="license noopener">AGPL-3.0</a>. <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP">View on GitHub</a>.</p>
     <p>Community-driven • Open Source • Climate Action</p>
     <div class="share-controls" role="group" aria-label="Share this page">
       {% assign hashtags_text = '' %}

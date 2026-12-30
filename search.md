@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Search Policy Library
+summary: Search the full text of every policy in the Open Climate Resilience Policies library.
 permalink: /search/
 ---
 

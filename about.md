@@ -1,6 +1,7 @@
 ---
 layout: default
 title: About
+summary: Who runs Open Climate Resilience Policies, how the policy library is compiled, and what is checked by people, by AI tools, and by scripts.
 permalink: /about/
 date: 2025-12-21
 slug: about

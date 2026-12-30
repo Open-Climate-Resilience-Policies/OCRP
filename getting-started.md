@@ -88,7 +88,7 @@ You don't need to be a lawyer, coder, or climate scientist. Here are real ways t
 ## Frequently asked questions
 
 **Is this free to use?**
-Yes. All content is open. Code is licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Policy text is intended to be freely adapted.
+Yes. All content is open. Code is licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Policy text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you can adapt it if you give credit.
 
 **Can I use these policies in my city or country?**
 Yes. The policies are written as generic model templates. You will need to adapt legal terminology to your jurisdiction. The [Contribute](/contribute/) page includes an AI prompt that helps with this.
