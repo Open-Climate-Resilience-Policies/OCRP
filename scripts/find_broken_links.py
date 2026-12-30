@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """
-Scan `_policies/` for `official_sources` URLs, check reachability, and (optionally)
-emit per-policy stats useful for spotting thin or under-cited policies.
+Scan `_policies/` for URLs in `official_sources` and in the policy text, check
+reachability, and (optionally) emit per-policy stats useful for spotting thin or
+under-cited policies.
+
+Each result has a `status`:
+    ok          the page answered
+    dead        the site says the page is gone (404, 410 and similar)
+    unverified  the site blocks scripts, is down, or did not answer; check by hand
 
 Usage examples:
     python scripts/find_broken_links.py --mode links   # (default) link health JSON
@@ -13,6 +19,7 @@ import re
 import yaml
 import json
 import requests
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
@@ -26,6 +33,9 @@ SECTION_KEYWORDS = {
     'metrics/verification': ['metrics', 'verification', 'monitoring', 'success', 'compliance']
 }
 ENFORCEMENT_TERMS = ['shall', 'must', 'penalty', 'inspection', 'report', 'revoked', 'license', 'permit']
+# 401/403/429: bot-blocking or auth-required. 500/502/503/504: often transient.
+UNCERTAIN_CODES = {401, 403, 429, 500, 502, 503, 504}
+ARCHIVE_ORG_HOST = 'web.archive.org'
 SESSION = requests.Session()
 SESSION.headers.update({
     'User-Agent': 'OCRaP-LinkChecker/1.0 (+https://ocrap.ai/tools/link-checker)',
@@ -48,8 +58,8 @@ def check_url(url: str):
         # Try HEAD first
         resp = SESSION.head(url, timeout=TIMEOUT, allow_redirects=True)
         code = resp.status_code
-        if code in (405, 403):
-            # Some servers disallow HEAD; fall back to GET
+        if code >= 400:
+            # Some servers answer HEAD with an error; ask again with GET
             resp = SESSION.get(url, timeout=TIMEOUT, allow_redirects=True)
             code = resp.status_code
         if code >= 500:
@@ -68,6 +78,35 @@ def check_url(url: str):
             return None, str(e)
     except Exception as e:
         return None, str(e)
+
+
+def classify(url: str, code):
+    """Return 'ok', 'dead' or 'unverified' for the status code of a URL."""
+    if code is None or code in UNCERTAIN_CODES:
+        return 'unverified'
+    if code >= 400:
+        # archive.org often throttles scripts, so its errors prove nothing
+        return 'unverified' if urlparse(url).netloc == ARCHIVE_ORG_HOST else 'dead'
+    return 'ok'
+
+
+def check_urls(urls):
+    """Check each distinct URL once, several at a time. Returns {url: (code, final_url_or_error)}."""
+    distinct = list(dict.fromkeys(urls))
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        return dict(zip(distinct, pool.map(check_url, distinct)))
+
+
+def body_links(body: str):
+    """Return (line, url) for each distinct URL in the text, as a Markdown link or bare."""
+    found = {}
+    for number, line in enumerate(body.splitlines(), start=1):
+        for url in re.findall(r'https?://[^\s<>"\]]+', line):
+            # Drop what follows the link, but keep brackets that belong to the URL
+            while url[-1] in '.,;:*' or (url[-1] == ')' and url.count(')') > url.count('(')):
+                url = url[:-1]
+            found.setdefault(url, number)
+    return [(number, url) for url, number in found.items()]
 
 
 def wayback_suggestion(url: str):
@@ -123,7 +162,7 @@ def save_policy(md: Path, front: dict, body: str):
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Check official_sources links and emit policy stats')
+    parser = argparse.ArgumentParser(description='Check links in policies and emit policy stats')
     parser.add_argument('--mode', choices=['links', 'stats', 'both'], default='links',
                         help='links = broken link report (default); stats = policy metadata; both = combined payload')
     parser.add_argument('--update-redirects', action='store_true',
@@ -133,21 +172,32 @@ def main():
     results = []
     stats = []
     pending_writes = []
+    policies = []
 
     for md in sorted(POLICIES_DIR.glob('*.md')):
         text = md.read_text(encoding='utf-8')
         front, body = extract_frontmatter(text)
-        if not front:
-            continue
+        if front:
+            policies.append((md, front, body, text[:len(text) - len(body)].count('\n')))
+
+    statuses = {}
+    if args.mode in ('links', 'both'):
+        statuses = check_urls(
+            url for _, front, body, _ in policies
+            for url in [s['url'] for s in front.get('official_sources') or [] if isinstance(s, dict) and 'url' in s]
+            + [u for _, u in body_links(body)])
+
+    for md, front, body, offset in policies:
 
         if args.mode in ('links', 'both'):
-            sources = front.get('official_sources', [])
+            sources = front.get('official_sources') or []
             front_changed = False
             for i, src in enumerate(sources):
                 if isinstance(src, dict) and 'url' in src:
                     url = src['url']
-                    code, final_url = check_url(url)
-                    entry = {'file': str(md), 'index': i, 'url': url, 'status_code': code}
+                    code, final_url = statuses[url]
+                    entry = {'file': str(md), 'location': 'official_sources', 'index': i, 'url': url,
+                             'status_code': code, 'status': classify(url, code)}
                     if code is None:
                         entry['error'] = final_url
                     else:
@@ -157,14 +207,23 @@ def main():
                             if args.update_redirects and 200 <= code < 400:
                                 src['url'] = final_url
                                 front_changed = True
-                    if code is None or (isinstance(code, int) and code >= 400):
-                        entry['suggestion'] = wayback_suggestion(url)
                     results.append(entry)
+            for line, url in body_links(body):
+                code, final_url = statuses[url]
+                entry = {'file': str(md), 'location': 'body', 'line': line + offset, 'url': url,
+                         'status_code': code, 'status': classify(url, code)}
+                entry['error' if code is None else 'final_url'] = final_url
+                results.append(entry)
             if front_changed and body is not None:
                 pending_writes.append((md, front, body))
 
         if args.mode in ('stats', 'both') and body is not None:
             stats.append(policy_stats(md, front, body))
+
+    problems = [entry for entry in results if entry['status'] != 'ok']
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for entry, suggestion in zip(problems, pool.map(lambda e: wayback_suggestion(e['url']), problems)):
+            entry['suggestion'] = suggestion
 
     if args.update_redirects:
         for md, front, body in pending_writes:

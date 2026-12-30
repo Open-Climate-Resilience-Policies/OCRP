@@ -64,7 +64,7 @@ def update_frontmatter_file(path: Path, index: int, new_url: str):
 def main():
     print('Running find_broken_links.py to collect suggestions...')
     results = run_finder()
-    candidates = [r for r in results if r.get('suggestion')]
+    candidates = [r for r in results if r.get('suggestion') and r['location'] == 'official_sources']
     if not candidates:
         print('No Wayback suggestions found; nothing to apply.')
         return

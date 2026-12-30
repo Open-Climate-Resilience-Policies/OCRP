@@ -497,7 +497,7 @@ test -f _site/index.html
 #### Main Production Tools
 - **`consistency_guardian.py`** - Agent D quality checker (Check 1-8, including inline link validation)
 - **`validate_frontmatter.py`** - YAML frontmatter validation
-- **`find_broken_links.py`** - Scans official_sources for dead URLs
+- **`find_broken_links.py`** - Scans official_sources and policy text for dead URLs
 - **`apply_wayback_replacements.py`** - Auto-archives dead links via Wayback Machine
 - **`detect_redundancy.py`** - Identifies overlapping policies
 - **`build_taxonomy.py`** - Generates policy taxonomy
@@ -530,7 +530,7 @@ python scripts/consistency_guardian.py --update-redirects --all
 # Validate YAML frontmatter
 python scripts/validate_frontmatter.py
 
-# Find broken official_sources links
+# Find broken links in policies
 python scripts/find_broken_links.py
 ```
 

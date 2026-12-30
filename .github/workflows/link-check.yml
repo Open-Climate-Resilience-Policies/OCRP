@@ -39,7 +39,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests pyyaml
 
-      - name: Run policy `official_sources` link scanner
+      - name: Check links in policies
         id: policy-links
         run: |
           python3 scripts/find_broken_links.py > link-check.json

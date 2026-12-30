@@ -90,7 +90,7 @@ Much of the policy content in this library was drafted or normalised with the he
 
 - **Policy normalisation:** Raw policy text from legislation, municipal codes, and official reports is fed to AI tools to reformat it into our standard structure (problem statement, mandate, implementation guidance, enforcement, citations).
 - **Gap analysis:** AI prompts and a script flag vague enforcement language, missing thresholds, and potential loopholes so human editors can strengthen them.
-- **Link checking:** An automated test checks the links listed under "Official Sources" each time a change is proposed. It fails when a page is missing. It only warns when a website blocks automated visits, and it does not judge whether a website is authoritative.
+- **Link checking:** An automated test checks the links in every policy, in the text and under "Official Sources", each time a change is proposed. It fails when a page is missing. It only warns when a website blocks automated visits, and it does not judge whether a website is authoritative.
 
 ### What AI does *not* do
 

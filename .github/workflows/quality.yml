@@ -242,6 +242,24 @@ jobs:
 
           echo "✅ Feature/test parity check passed."
 
+  script-tests:
+    name: Script Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+
+      - name: Install Python deps
+        run: pip install requests pyyaml
+
+      - name: Test the link checker and Consistency Guardian
+        run: python3 -m unittest discover -s tests/scripts
+
   javascript-quality:
     name: JavaScript Quality
     runs-on: ubuntu-latest

@@ -26,7 +26,7 @@ official_sources:
 | Check | When it runs | What it does |
 | --- | --- | --- |
 | Site build and search index | Every pull request and every change to the main branch | Fails if a page cannot be built |
-| Link check | Every pull request and every change to the main branch | Fails if a page listed in a policy's official sources is missing. Warns if a website blocks automated visits |
+| Link check | Every pull request and every change to the main branch | Fails if a page that a policy links to is missing. Warns if a website blocks automated visits |
 | Accessibility and behavior tests | Every pull request and every change to the main branch | Tests pages in a browser with automated tools |
 | Frontmatter validation | Before the site is published | Fails if a required field is missing |
 | Consistency Guardian | Only when an editor runs the script | Reports on structure, language, overlap, and links |
@@ -227,7 +227,7 @@ The diagram below shows the process we ask editors to follow, from first draft t
 
   <div class="ie-trust-card">
     <h3>Citation Link Auditing</h3>
-    <p>Each URL in <code>official_sources</code> is requested when a change is proposed. A missing page fails the check. An editor can run <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/blob/main/scripts/apply_wayback_replacements.py">a script that looks for an archived copy</a> in the Wayback Machine. The check cannot tell whether a page is the right source.</p>
+    <p>Each URL in <code>official_sources</code> and in the policy text is requested when a change is proposed. A missing page fails the check. An editor can run <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/blob/main/scripts/apply_wayback_replacements.py">a script that looks for an archived copy</a> in the Wayback Machine. The check cannot tell whether a page is the right source.</p>
   </div>
 
   <div class="ie-trust-card">

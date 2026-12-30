@@ -34,6 +34,8 @@ from urllib.parse import urlparse
 import requests
 from difflib import SequenceMatcher
 
+from find_broken_links import check_urls, classify
+
 # Configure for local LLM support
 LLM_PROVIDERS = {
     'ollama': 'http://localhost:11434',
@@ -298,19 +300,20 @@ class ConsistencyGuardian:
             return
         
         dead_links = []
+        unverified_links = []
         old_citations = []
         news_only = []
+        statuses = check_urls(s['url'] for s in official_sources if isinstance(s, dict) and s.get('url'))
         
         for i, source in enumerate(official_sources):
-            if isinstance(source, dict) and 'url' in source:
+            if isinstance(source, dict) and source.get('url'):
                 url = source['url']
-                # Quick URL check (can be made more robust)
-                try:
-                    response = requests.head(url, timeout=5, allow_redirects=True)
-                    if response.status_code >= 400:
-                        dead_links.append(f"official_sources[{i}]: {url} returns {response.status_code}")
-                except Exception as e:
-                    dead_links.append(f"official_sources[{i}]: {url} unreachable ({str(e)[:50]})")
+                code, _ = statuses[url]
+                status = classify(url, code)
+                if status == 'dead':
+                    dead_links.append(f"official_sources[{i}]: {url} returns {code}")
+                elif status == 'unverified':
+                    unverified_links.append(f"official_sources[{i}]: {url} could not be checked ({code or 'no response'}); open it by hand")
                 
                 # Check for news sources
                 parsed = urlparse(url)
@@ -322,7 +325,12 @@ class ConsistencyGuardian:
             for link in dead_links:
                 review.add_critical(link)
             review.add_recommendation("Replace dead links with Wayback Machine snapshots or updated URLs")
-        else:
+        
+        # A site that blocks scripts, or is down for a moment, is not a dead link
+        for link in unverified_links:
+            review.add_warning(link)
+        
+        if not dead_links and not unverified_links:
             review.add_pass("All official_sources URLs accessible")
         
         if news_only and len(official_sources) == len(news_only):
@@ -351,6 +359,7 @@ class ConsistencyGuardian:
         dead_links = []
         domains = []
         redirected_urls = {}  # Track {old_url: new_url}
+        statuses = check_urls(url for _, url in inline_links if url.startswith(('http://', 'https://')))
         
         for link_text, url in inline_links:
             # Skip internal fragment links
@@ -364,19 +373,19 @@ class ConsistencyGuardian:
             
             # Validate external URLs (skip local/relative links)
             if url.startswith('http://') or url.startswith('https://'):
-                try:
-                    response = requests.head(url, timeout=self.timeout, allow_redirects=True)
-                    
-                    # Capture redirect destination if URL changed
-                    if response.url != url:
-                        redirected_urls[url] = response.url
-                        if update_redirects:
-                            review.add_pass(f"Redirect captured: {url} → {response.url}")
-                    
-                    if response.status_code >= 400:
-                        dead_links.append((link_text, url, response.status_code))
-                except requests.RequestException as e:
-                    dead_links.append((link_text, url, str(e)))
+                code, final_url = statuses[url]
+                status = classify(url, code)
+                
+                # Capture redirect destination if URL changed
+                if code is not None and final_url != url:
+                    redirected_urls[url] = final_url
+                    if update_redirects:
+                        review.add_pass(f"Redirect captured: {url} → {final_url}")
+                
+                if status == 'dead':
+                    dead_links.append((link_text, url, code))
+                elif status == 'unverified':
+                    review.add_warning(f"Inline link could not be checked ({code or 'no response'}); open it by hand: [{link_text}]({url})")
         
         # Report dead links
         if dead_links:
@@ -532,6 +541,38 @@ class ConsistencyGuardian:
         # Check for enforcement authority
         if not re.search(r'\b(department|authority|municipality|jurisdiction|agency|inspector)\s+(shall|must|responsible)\b', content, re.IGNORECASE):
             review.add_warning("No clear enforcement authority specified")
+        
+        # Check for sunset clauses
+        if re.search(r'\b(sunset|expire|repeal|terminate)\b.*\bautomatically\b', content, re.IGNORECASE):
+            review.add_warning("Potential sunset clause vulnerability (automatic expiry)")
+        
+        if llm_enabled and self.llm_provider:
+            # Use local LLM for deeper analysis
+            prompt = f"""You are a policy red-team analyst. Review this policy excerpt and identify:
+1. Loopholes that could be exploited
+2. Missing enforcement mechanisms
+3. Cost-shifting to vulnerable populations
+4. Corruption risks
+
+Policy excerpt:
+{content[:2000]}
+
+Respond in JSON format:
+{{
+  "loopholes": ["description"],
+  "missing_enforcement": ["description"],
+  "cost_shifting_risks": ["description"],
+  "corruption_risks": ["description"]
+}}
+"""
+            try:
+                llm_result = self.query_llm(prompt)
+                if llm_result:
+                    for risk_type, risks in llm_result.items():
+                        for risk in risks:
+                            review.add_warning(f"LLM-detected {risk_type.replace('_', ' ')}: {risk}")
+            except Exception as e:
+                review.add_warning(f"LLM analysis failed: {str(e)}")
 
     def _find_numbers_without_units(self, content: str) -> List[str]:
         text = re.sub(r'https?://\S+', ' ', content)
@@ -580,38 +621,6 @@ class ConsistencyGuardian:
                 continue
             filtered.append(acronym)
         return filtered
-        
-        # Check for sunset clauses
-        if re.search(r'\b(sunset|expire|repeal|terminate)\b.*\bautomatically\b', content, re.IGNORECASE):
-            review.add_warning("Potential sunset clause vulnerability (automatic expiry)")
-        
-        if llm_enabled and self.llm_provider:
-            # Use local LLM for deeper analysis
-            prompt = f"""You are a policy red-team analyst. Review this policy excerpt and identify:
-1. Loopholes that could be exploited
-2. Missing enforcement mechanisms
-3. Cost-shifting to vulnerable populations
-4. Corruption risks
-
-Policy excerpt:
-{content[:2000]}
-
-Respond in JSON format:
-{{
-  "loopholes": ["description"],
-  "missing_enforcement": ["description"],
-  "cost_shifting_risks": ["description"],
-  "corruption_risks": ["description"]
-}}
-"""
-            try:
-                llm_result = self.query_llm(prompt)
-                if llm_result:
-                    for risk_type, risks in llm_result.items():
-                        for risk in risks:
-                            review.add_warning(f"LLM-detected {risk_type.replace('_', ' ')}: {risk}")
-            except Exception as e:
-                review.add_warning(f"LLM analysis failed: {str(e)}")
     
     def query_llm(self, prompt: str) -> Optional[dict]:
         """Query local LLM for adversarial analysis."""
