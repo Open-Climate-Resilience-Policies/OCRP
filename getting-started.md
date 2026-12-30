@@ -19,9 +19,9 @@ New here? Welcome. This page will tell you what OCRP is, who it is built for, an
 **Open Climate Resilience Policies (OCRP)** is a free, open library of model climate-resilience policies that anyone can read, use, adapt, and improve.
 
 Every policy in the library is:
-- **Evidence-based** — grounded in peer-reviewed science and real legislation.
+- **Evidence-based** — built from published research and real legislation, with links to the sources.
 - **Enforceable by design** — written with binding language ("shall", "must") and clear penalties, not wishful wording ("encourage", "strive to").
-- **Verified for integrity** — sources are checked, dead links are archived, and AI-assisted edits are reviewed before publication.
+- **Open to correction** — links are checked automatically, people review changes, and the full history is public. Errors remain, and we fix the ones you report.
 
 We built this because too many Climate Action Plans cite dead links, rely on outdated science, or use "weasel words" that lawyers can drive a truck through. We want to give communities the tools to demand better.
 
@@ -94,7 +94,7 @@ Yes. All content is open. Code is licensed under [AGPL-3.0](https://www.gnu.org/
 Yes. The policies are written as generic model templates. You will need to adapt legal terminology to your jurisdiction. The [Contribute](/contribute/) page includes an AI prompt that helps with this.
 
 **How do I know the information is accurate?**
-Every policy links to official sources. Our consistency checker validates those links automatically. AI-assisted edits are reviewed before publication. That said — errors can slip through. If you find one, [report it](https://github.com/Open-Climate-Resilience-Policies/OCRP/issues/new?labels=content-error&template=content_error.md&title=Content+error%3A+) and we treat it as a priority.
+Every policy links to its sources, so you can check them. An automated test finds missing pages, but it cannot tell whether a source supports a claim. Check the sources before you rely on a policy. If you find an error, [report it](https://github.com/Open-Climate-Resilience-Policies/OCRP/issues/new?labels=content-error&template=content_error.md&title=Content+error%3A+) and we treat it as a priority.
 
 **Do I need a GitHub account to contribute?**
 For code and policy submissions, yes. For suggestions and error reports, you can also [open an issue without signing up](https://github.com/Open-Climate-Resilience-Policies/OCRP/issues) or contact the team through GitHub Discussions.
