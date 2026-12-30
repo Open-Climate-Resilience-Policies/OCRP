@@ -48,9 +48,9 @@ Three things make this library different from a random climate blog:
 
 ## The Four Agents
 
-<div class="ie-agents" role="list" aria-label="Integrity Engine agents">
+<ul class="ie-agents" aria-label="Integrity Engine agents">
 
-  <div class="ie-agent" role="listitem">
+  <li class="ie-agent">
     <div class="ie-agent-icon" aria-hidden="true">🔬</div>
     <div class="ie-agent-body">
       <h3 class="ie-agent-name">Agent A — The Scientist</h3>
@@ -58,9 +58,9 @@ Three things make this library different from a random climate blog:
       <p class="ie-agent-trigger"><strong>Trigger:</strong> Any claim about emissions, health outcomes, or engineering specifications</p>
       <p>Compares factual claims with the cited evidence source. If the evidence doesn't support a claim, the review flags it as <strong>Unsubstantiated</strong> so that an editor can correct the citation or remove the claim.</p>
     </div>
-  </div>
+  </li>
 
-  <div class="ie-agent" role="listitem">
+  <li class="ie-agent">
     <div class="ie-agent-icon" aria-hidden="true">📊</div>
     <div class="ie-agent-body">
       <h3 class="ie-agent-name">Agent B — The CFO</h3>
@@ -68,9 +68,9 @@ Three things make this library different from a random climate blog:
       <p class="ie-agent-trigger"><strong>Trigger:</strong> Any mandate involving procurement timelines, construction, or cost estimates</p>
       <p>Reviews supply-chain lead times and flags "Unfunded Mandates". Catches vague economic language — "strive to be cost-effective" → rejected; "shall not exceed $X per unit" → accepted. Timelines must reference a specific trigger event, not an absolute date.</p>
     </div>
-  </div>
+  </li>
 
-  <div class="ie-agent" role="listitem">
+  <li class="ie-agent">
     <div class="ie-agent-icon" aria-hidden="true">🌡️</div>
     <div class="ie-agent-body">
       <h3 class="ie-agent-name">Agent C — The Sleep Doctor</h3>
@@ -78,9 +78,9 @@ Three things make this library different from a random climate blog:
       <p class="ie-agent-trigger"><strong>Trigger:</strong> Any housing code, heat plan, or air-quality policy</p>
       <p>Checks that every indoor-environment policy defines a <strong>Maximum Indoor Temperature for Nighttime Recovery</strong>. Policies that affect sleep and health need quantified thresholds. A number without a unit, or without a source, should be returned for revision.</p>
     </div>
-  </div>
+  </li>
 
-  <div class="ie-agent" role="listitem">
+  <li class="ie-agent">
     <div class="ie-agent-icon" aria-hidden="true">🛡️</div>
     <div class="ie-agent-body">
       <h3 class="ie-agent-name">Agent D — The Consistency Guardian</h3>
@@ -88,9 +88,9 @@ Three things make this library different from a random climate blog:
       <p class="ie-agent-trigger"><strong>Trigger:</strong> An editor runs the script on new or edited policies, or on the full library</p>
       <p>Runs eight checks: frontmatter completeness, binding language, numeric threshold validity, overlap with existing policies, citation link health, geographic compatibility, readability, and an adversarial "red team" stress test. The script is open-source: <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/blob/main/scripts/consistency_guardian.py"><code>scripts/consistency_guardian.py</code></a>.</p>
     </div>
-  </div>
+  </li>
 
-</div>
+</ul>
 
 ---
 
@@ -169,7 +169,7 @@ The diagram below shows the process we ask editors to follow, from first draft t
 
     <div class="ie-branch">
       <div class="ie-branch-path ie-branch-path--fail">
-        <div class="ie-branch-label" aria-label="If issues found">⚠️ Issues found</div>
+        <div class="ie-branch-label">⚠️ Issues found</div>
         <div class="ie-step ie-step--return">
           <span class="ie-step-icon" aria-hidden="true">↩️</span>
           <span class="ie-step-label">Returned for revision</span>
@@ -180,7 +180,7 @@ The diagram below shows the process we ask editors to follow, from first draft t
       <div class="ie-branch-divider" aria-hidden="true">or</div>
 
       <div class="ie-branch-path ie-branch-path--pass">
-        <div class="ie-branch-label" aria-label="If all checks pass">✅ All checks pass</div>
+        <div class="ie-branch-label">✅ All checks pass</div>
         <div class="ie-step ie-step--human">
           <span class="ie-step-icon" aria-hidden="true">👤</span>
           <span class="ie-step-label">Human Review Required</span>
@@ -362,8 +362,10 @@ Source: [`scripts/consistency_guardian.py`](https://github.com/Open-Climate-Resi
 
 /* Four-agent cards */
 .ie-agents {
+  list-style: none;
+  padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: var(--spacing-md);
   margin: var(--spacing-lg) 0;
 }
@@ -396,6 +398,10 @@ Source: [`scripts/consistency_guardian.py`](https://github.com/Open-Climate-Resi
   color: var(--color-text-light);
 }
 
+.ie-agent-body {
+  min-width: 0;
+}
+
 .ie-agent-body p:last-child {
   margin-bottom: 0;
 }
@@ -415,7 +421,6 @@ Source: [`scripts/consistency_guardian.py`](https://github.com/Open-Climate-Resi
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
-  min-width: 300px;
 }
 
 .ie-step {
@@ -594,7 +599,7 @@ Source: [`scripts/consistency_guardian.py`](https://github.com/Open-Climate-Resi
 /* Trust grid */
 .ie-trust-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: var(--spacing-md);
   margin: var(--spacing-lg) 0;
 }
@@ -658,6 +663,10 @@ Source: [`scripts/consistency_guardian.py`](https://github.com/Open-Climate-Resi
 
 /* Mobile responsiveness */
 @media (max-width: 600px) {
+  .ie-workflow {
+    padding: var(--spacing-sm);
+  }
+
   .ie-dos-donts {
     grid-template-columns: 1fr;
   }

@@ -4,7 +4,7 @@ title: Search Policy Library
 permalink: /search/
 ---
 
-# Search
+# Search {#search-heading}
 
 <noscript>
   <div style="padding: 1rem; border: 2px solid #856404; background-color: #fff3cd; color: #856404; margin-bottom: 1rem; border-radius: 4px;" role="alert">
