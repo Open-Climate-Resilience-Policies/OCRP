@@ -21,35 +21,6 @@
     role: 'activist',
   };
 
-  function getGeolocation() {
-    return new Promise((resolve) => {
-      if (!navigator.geolocation) {
-        resolve(null);
-        return;
-      }
-      navigator.geolocation.getCurrentPosition(
-        (position) => {
-          const { latitude, longitude } = position.coords;
-          fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${latitude}&lon=${longitude}`, {
-            headers: { 'Accept': 'application/json' }
-          })
-            .then((r) => r.json())
-            .then((data) => {
-              const addr = data.address || {};
-              resolve({
-                city: addr.city || addr.town || addr.village || '',
-                region: addr.state || '',
-                country: addr.country || ''
-              });
-            })
-            .catch(() => resolve(null));
-        },
-        () => resolve(null),
-        { timeout: 5000 }
-      );
-    });
-  }
-
   function loadProfile() {
     if (!storage) return null;
     try {
@@ -430,20 +401,6 @@
     
     // Display profile UI: show summary if profile exists, otherwise show form
     showProfileSummary(state.profile, elements);
-    
-    // Auto-detect location on load if no profile yet
-    if (!state.profile || !state.profile.city) {
-      getGeolocation().then((geo) => {
-        if (geo && (!state.profile || !state.profile.city)) {
-          if (!state.profile) state.profile = {};
-          state.profile.city = geo.city;
-          state.profile.region = geo.region;
-          state.profile.country = geo.country;
-          saveProfile(state.profile);
-          showProfileSummary(state.profile, elements);
-        }
-      });
-    }
 
     function openPanel() {
       panel.classList.add('open');

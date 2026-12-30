@@ -14,6 +14,7 @@ Each behavior must be:
 | BDD-001 | As a visitor, I can search the policy library so I can quickly find relevant policies. | `/home/runner/work/OCRP/OCRP/features/search-policies.feature` | `/home/runner/work/OCRP/OCRP/tests/behavior/core-user-journeys.spec.js` (`BDD-001`) | Pilot |
 | BDD-002 | As a visitor, I can open a policy detail page from the library so I can read full requirements and sources. | `/home/runner/work/OCRP/OCRP/features/view-policy-details.feature` | `/home/runner/work/OCRP/OCRP/tests/behavior/core-user-journeys.spec.js` (`BDD-002`) | Pilot |
 | BDD-003 | As a visitor, I can paginate the policy library so I can browse all entries in manageable pages. | `/home/runner/work/OCRP/OCRP/features/browse-policy-library.feature` | `/home/runner/work/OCRP/OCRP/tests/behavior/core-user-journeys.spec.js` (`BDD-003`) | Pilot |
+| BDD-004 | As a visitor, I can read a policy page without it asking for my location or contacting other sites so my privacy is protected. | `features/policy-page-privacy.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-004`) | Pilot |
 
 ## Traceability Rules
 
@@ -29,4 +30,5 @@ Each behavior must be:
 - Search journey: `/search/`
 - Policy detail journey: `/policies/` -> specific policy page
 - Interactive library journey: `/policies/` pagination controls
+- Privacy: policy pages, with the Policy Assistant open
 
