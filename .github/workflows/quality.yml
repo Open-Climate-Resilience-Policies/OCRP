@@ -91,8 +91,11 @@ jobs:
           cache: 'npm'
 
       - name: Install html-validate
-        run: npm install -g html-validate
+        run: npm install -g html-validate@11.30.0
 
+      # The rules set to "off" are about code style, not valid HTML, and flag output
+      # that Jekyll and kramdown generate. valid-id is relaxed because HTML allows
+      # ids that start with a digit, such as the ones kramdown makes from headings.
       - name: Create html-validate config
         run: |
           cat > .htmlvalidate.json << 'EOF'
@@ -100,14 +103,19 @@ jobs:
             "extends": ["html-validate:recommended"],
             "rules": {
               "no-inline-style": "off",
-              "require-sri": "off"
+              "require-sri": "off",
+              "no-trailing-whitespace": "off",
+              "void-style": "off",
+              "attribute-boolean-style": "off",
+              "long-title": "off",
+              "valid-id": ["error", { "relaxed": true }]
             }
           }
           EOF
 
       - name: Validate HTML
         run: |
-          html-validate "_site/**/*.html" || true
+          html-validate "_site/**/*.html"
           echo "✅ HTML validation completed"
 
   accessibility:
