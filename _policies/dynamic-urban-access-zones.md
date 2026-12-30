@@ -22,12 +22,9 @@ keywords:
   - "urban access"
   - "transport equity"
 official_sources:
-  - url: "https://www.chicagofed.org/publications/chicago-fed-letter/2019/417"
-    title: "Federal Reserve Bank of Chicago — Chicago Fed Letter No. 417: Congestion pricing lessons from global pilots"
-    accessed: "2025-12-28"
-  - url: "https://www.nber.org/system/files/working_papers/w20398/w20398.pdf"
-    title: "National Bureau of Economic Research — Welfare analysis of congestion pricing and reinvestment"
-    accessed: "2025-12-28"
+  - url: "https://www.nber.org/papers/w33584"
+    title: "Cook, C. et al. (2025, revised 2026). The Network-Wide Effects of Congestion Pricing: Evidence from New York City. NBER Working Paper 33584"
+    accessed: "2026-12-30"
   - url: "https://tfl.gov.uk/modes/driving/congestion-charge"
     title: "Transport for London — Congestion Charge operations, exemptions, and reinvestment commitments"
     accessed: "2025-12-28"
@@ -58,7 +55,7 @@ This policy is built on three principles:
 2. **Revenue transparency and legal protection**, not general funds.
 3. **Equity by design**, not after-the-fact exemptions.
 
-Independent central-bank analysis (Chicago Fed Letter No. 417, 2019) shows that congestion pricing paired with ring-fenced reinvestment delivers measurable improvements in speeds, emissions, and transit reliability within the first program year.
+An [NBER working paper](https://www.nber.org/papers/w33584) on the New York City toll found that it raised speeds inside the charging zone by 11%, and that many trips on roads without a toll also became faster. It found little effect on air quality.
 
 ## Policy 1: Establish the Dynamic Access Zone
 
@@ -131,7 +128,7 @@ All net revenue must be deposited into a **dedicated mobility fund** that:
 - Independent audit,
 - Standing oversight committee with conflict-of-interest rules.
 
-Welfare analysis from the National Bureau of Economic Research (NBER Working Paper 20398) confirms that dedicating revenue to high-impact transit upgrades maximizes net social benefits and mitigates regressivity.
+Dedicating revenue to high-impact transit upgrades is intended to spread the benefits widely and to reduce the regressive effect of the charge. (Unverified: no source has been found yet for the size of this effect.)
 
 ## Policy 5: Traffic Diversion Management
 

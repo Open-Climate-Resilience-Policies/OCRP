@@ -12,9 +12,9 @@ official_sources:
 - url: https://eur-lex.europa.eu/eli/dir/2010/31/oj
   title: EU Directive 2010/31/EU on the energy performance of buildings (EPBD)
   accessed: '2025-12-27'
-- url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0660
+- url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0299
   title: EU Strategy for Energy System Integration (COM/2020/299)
-  accessed: '2025-12-27'
+  accessed: '2026-12-30'
 - url: https://eur-lex.europa.eu/eli/reg/2018/1999/oj
   title: EU Regulation 2018/1999 on the Governance of the Energy Union and Climate
     Action

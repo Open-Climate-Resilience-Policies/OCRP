@@ -46,8 +46,8 @@ official_sources:
   note: Summarizes bidirectional charging architectures, standards, and resilience
     applications.
   accessed: '2025-12-28'
-- title: "Kempton, W. & Tomi\u0107, J. (2005). Vehicle-to-grid power implementation.\
-    \ Journal of Power Sources 144:268-279"
+- title: "Kempton, W. & Tomi\u0107, J. (2005). Vehicle-to-grid power fundamentals:\
+    \ Calculating capacity and net revenue. Journal of Power Sources 144(1):268-279"
   url: https://linkinghub.elsevier.com/retrieve/pii/S0378775305000352
   note: Quantifies grid services revenue potential and operational constraints for
     V2G fleets.

@@ -25,9 +25,9 @@ official_sources:
   - url: "https://www.volts.wtf/p/nycs-congestion-pricing-has-been"
     title: "Volts — NYC's Congestion Pricing Has Been Running for a Year Now. How's It Doing? (2026)"
     accessed: "2026-04-18"
-  - url: "https://www.nber.org/system/files/working_papers/w20398/w20398.pdf"
-    title: "NBER Working Paper 20398 — Welfare analysis of congestion pricing and reinvestment"
-    accessed: "2025-12-28"
+  - url: "https://www.nber.org/papers/w33584"
+    title: "Cook, C. et al. (2025, revised 2026). The Network-Wide Effects of Congestion Pricing: Evidence from New York City. NBER Working Paper 33584"
+    accessed: "2026-12-30"
   - url: "https://tfl.gov.uk/modes/driving/congestion-charge"
     title: "Transport for London — Congestion Charge (London benchmark)"
     accessed: "2026-04-18"
@@ -129,6 +129,7 @@ The following results are drawn from publicly reported data and analysis by Tran
 
 ### Air Quality
 - Initial monitoring data near CBD boundary points showed reductions in particulate matter (PM2.5, fine airborne particles ≤2.5 micrometres) on days with reduced traffic volumes, consistent with post-launch air quality improvements documented in London and Stockholm (consistent with ITF/OECD documented precedents).
+- An [NBER working paper](https://www.nber.org/papers/w33584) (2025, revised 2026) reports a more cautious result: the toll raised speeds inside the zone by 11%, with little effect on air quality.
 
 ### Public Opinion
 - Consistent with Stockholm's experience, reported opposition softened after launch as drivers adapted and transit users experienced service improvements.

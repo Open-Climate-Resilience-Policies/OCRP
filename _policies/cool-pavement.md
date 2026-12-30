@@ -40,12 +40,12 @@ official_sources:
   note: Overview of permeable pavement materials, installation practices, and hydrologic
     performance considerations.
   accessed: '2025-12-28'
-- url: http://web.archive.org/web/20230210202809/https://onlinelibrary.wiley.com/doi/10.1111/j.1747-6593.2006.00056.x
+- url: https://doi.org/10.1016/j.buildenv.2006.11.016
   title: Scholz, M. & Grabowiecki, P. (2007). Review of permeable pavement systems.
-    Water and Environment Journal 21(2):113-124
+    Building and Environment 42(11):3830-3836
   note: Peer-reviewed synthesis of permeable pavement performance, including winter
     maintenance and de-icing dynamics.
-  accessed: '2025-12-28'
+  accessed: '2026-12-30'
 ---
 ## Overview
 
