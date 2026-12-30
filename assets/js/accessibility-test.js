@@ -16,7 +16,9 @@ const axeOptions = {
   },
   rules: {
     // Experimental in axe-core, so the tags above do not turn it on (WCAG 2.5.3 Label in Name)
-    'label-content-name-mismatch': { enabled: true }
+    'label-content-name-mismatch': { enabled: true },
+    // Best practice, so the tags do not turn it on: headings must not skip a level
+    'heading-order': { enabled: true }
   }
 };
 // WCAG 1.4.10 Reflow: no horizontal scrolling at a width of 320 CSS pixels

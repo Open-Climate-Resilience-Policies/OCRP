@@ -59,7 +59,7 @@ official_sources:
 ---
 ## Overview
 
-    We typically build expensive "Peaker Plants" (gas/coal) that run only a few hours a year during heatwaves. This is inefficient and dirty. Meanwhile, electric vehicles (like the Ford F-150 Lightning) and home batteries sit idle with massive stored energy.
+We typically build expensive "Peaker Plants" (gas/coal) that run only a few hours a year during heatwaves. This is inefficient and dirty. Meanwhile, electric vehicles (like the Ford F-150 Lightning) and home batteries sit idle with massive stored energy.
 
 This policy creates a **"Bring Your Own Device" (BYOD)** market. The utility pays residents to "rent" the energy in their car/home battery during peak hours, creating a **Virtual Power Plant (VPP)** that stabilizes the grid without new construction.
 ## Policy 1: The "Bring Your Own Battery" (BYOD) Rebate

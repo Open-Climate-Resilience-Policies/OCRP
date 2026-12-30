@@ -7,7 +7,7 @@
   --color-accent: #1a7029;         /* Contrast ratio 7.01:1 with white */
   --color-text: #1a1d1f;           /* Contrast ratio 16.1:1 with white */
   --color-text-light: #4a4f54;     /* Contrast ratio 8.59:1 with white */
-  --color-text-muted: #6c757d;
+  --color-text-muted: #5c636a;     /* Contrast ratio 5.78:1 on --color-bg-light */
   --color-bg: #ffffff;
   --color-bg-light: #f8f9fa;
   --color-bg-secondary: #f8f9fa;
@@ -73,7 +73,7 @@
   --color-accent: #1a7029;
   --color-text: #1a1d1f;
   --color-text-light: #4a4f54;
-  --color-text-muted: #6c757d;
+  --color-text-muted: #5c636a;
   --color-bg: #ffffff;
   --color-bg-light: #f8f9fa;
   --color-bg-secondary: #f8f9fa;
