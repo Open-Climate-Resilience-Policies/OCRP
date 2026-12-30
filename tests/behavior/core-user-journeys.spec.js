@@ -16,7 +16,7 @@ test.describe('Core user journeys (BDD pilot)', () => {
   test('BDD-002: policy detail is reachable from policy library', async ({ page }) => {
     await page.goto('/policies/', { waitUntil: 'load' });
 
-    const firstPolicyLink = page.locator('.policy-list-item h3 a').first();
+    const firstPolicyLink = page.locator('.policy-list-item h2 a').first();
     await expect(firstPolicyLink).toBeVisible();
     await firstPolicyLink.click();
 
@@ -72,5 +72,37 @@ test.describe('Core user journeys (BDD pilot)', () => {
     await page.getByLabel('City', { exact: true }).fill('Ottawa');
     await page.locator('#pa-save-profile').click();
     await expect(page.locator('#pa-summary-location')).toHaveText('Ottawa');
+  });
+
+  test('BDD-005: keyboard focus moves to the new policies after changing page', async ({ page }) => {
+    await page.goto('/policies/', { waitUntil: 'load' });
+    const nextLink = page.locator('#next-link');
+    const pageCount = Number((await page.locator('#page-indicator').textContent()).match(/of (\d+)/)[1]);
+
+    for (let current = 2; current <= pageCount; current += 1) {
+      await nextLink.focus();
+      await page.keyboard.press('Enter');
+      await expect(page.locator('#page-indicator')).toHaveText(`Page ${current} of ${pageCount}`);
+      await expect(page.locator('.policy-list-item:visible h2 a').first()).toBeFocused();
+    }
+
+    // Next is hidden on the last page, which used to drop focus to the top of the document
+    await expect(nextLink).toBeHidden();
+  });
+
+  test('BDD-006: Escape closes the Policy Assistant and its hint', async ({ page }) => {
+    await page.goto('/policies/healthy-home/', { waitUntil: 'load' });
+    const launch = page.getByRole('button', { name: 'Policy Assistant', exact: true });
+    const panel = page.getByRole('dialog', { name: 'Policy Assistant' });
+
+    await launch.focus();
+    await page.keyboard.press('Enter');
+    await expect(panel).toBeVisible();
+    await expect(launch).toHaveAttribute('aria-expanded', 'true');
+
+    await page.keyboard.press('Escape');
+    await expect(panel).toBeHidden();
+    await expect(launch).toBeFocused();
+    await expect(page.locator('.pa-hint')).toBeHidden();
   });
 });

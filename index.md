@@ -9,15 +9,15 @@ A collaborative repository of climate resilience policies, strategies, and best 
 
 <div class="feature-grid">
   <div class="feature-item">
-    <h3>🌍 Open Access</h3>
+    <h2>🌍 Open Access</h2>
     <p>Free and accessible climate resilience policies for everyone</p>
   </div>
   <div class="feature-item">
-    <h3>🤝 Community-Driven</h3>
+    <h2>🤝 Community-Driven</h2>
     <p>Collaboratively developed and maintained by experts worldwide</p>
   </div>
   <div class="feature-item">
-    <h3>📚 Evidence-Based</h3>
+    <h2>📚 Evidence-Based</h2>
     <p>Policies grounded in scientific research and real-world implementation</p>
   </div>
 </div>

@@ -15,6 +15,8 @@ Each behavior must be:
 | BDD-002 | As a visitor, I can open a policy detail page from the library so I can read full requirements and sources. | `/home/runner/work/OCRP/OCRP/features/view-policy-details.feature` | `/home/runner/work/OCRP/OCRP/tests/behavior/core-user-journeys.spec.js` (`BDD-002`) | Pilot |
 | BDD-003 | As a visitor, I can paginate the policy library so I can browse all entries in manageable pages. | `/home/runner/work/OCRP/OCRP/features/browse-policy-library.feature` | `/home/runner/work/OCRP/OCRP/tests/behavior/core-user-journeys.spec.js` (`BDD-003`) | Pilot |
 | BDD-004 | As a visitor, I can read a policy page without it asking for my location or contacting other sites so my privacy is protected. | `features/policy-page-privacy.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-004`) | Pilot |
+| BDD-005 | As a keyboard user, I land on the first policy after changing page so I do not lose my place. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-005`) | Pilot |
+| BDD-006 | As a keyboard user, I can press Escape to close the Policy Assistant and its hint so it does not cover the page. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-006`) | Pilot |
 
 ## Traceability Rules
 
@@ -31,4 +33,5 @@ Each behavior must be:
 - Policy detail journey: `/policies/` -> specific policy page
 - Interactive library journey: `/policies/` pagination controls
 - Privacy: policy pages, with the Policy Assistant open
+- Keyboard use: library pagination and the Policy Assistant
 

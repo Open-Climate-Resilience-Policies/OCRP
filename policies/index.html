@@ -11,12 +11,12 @@ title: Policy Library
 {% assign policies = site.policies | sort: 'title' %}
 {% for policy in policies %}
 <article class="policy-list-item" data-policy-index="{{ forloop.index0 }}">
-  <h3><a href="{{ policy.url | relative_url }}">{{ policy.title }}</a></h3>
-  <p class="policy-summary">{{ policy.summary | default: "Generic climate resilience policy" }}</p>
+  <h2><a href="{{ policy.url | relative_url }}">{{ policy.title | escape }}</a></h2>
+  <p class="policy-summary">{{ policy.summary | default: "Generic climate resilience policy" | escape }}</p>
   <div class="policy-meta">
-    {% if policy.type %}<span class="policy-type">{{ policy.type | replace: "-", " " | capitalize }}</span>{% endif %}
-    {% if policy.policy_category %}<span class="policy-category">{{ policy.policy_category | capitalize }}</span>{% endif %}
-    {% if policy.implementation_level %}<span class="policy-level">{{ policy.implementation_level | capitalize }}</span>{% endif %}
+    {% if policy.type %}<span class="policy-type">{{ policy.type | replace: "-", " " | capitalize | escape }}</span>{% endif %}
+    {% if policy.policy_category %}<span class="policy-category">{{ policy.policy_category | capitalize | escape }}</span>{% endif %}
+    {% if policy.implementation_level %}<span class="policy-level">{{ policy.implementation_level | capitalize | escape }}</span>{% endif %}
   </div>
 </article>
 {% endfor %}
@@ -24,7 +24,7 @@ title: Policy Library
 
 <p class="policy-count" role="status" aria-live="polite">Showing <span id="policy-count">{{ policies.size }}</span> policies</p>
 
-<nav class="pagination" role="navigation" aria-label="Pagination" id="pagination-nav" style="display: none;">
+<nav class="pagination" aria-label="Pagination" id="pagination-nav" style="display: none;">
   <a href="#" class="pagination-link" id="prev-link" rel="prev">‹ Previous</a>
   <span class="pagination-current" id="page-indicator"></span>
   <a href="#" class="pagination-link" id="next-link" rel="next">Next ›</a>
@@ -41,6 +41,8 @@ title: Policy Library
   const nextLink = document.getElementById('next-link');
   const pageIndicator = document.getElementById('page-indicator');
   const policyCount = document.getElementById('policy-count');
+  
+  const scrollBehavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
   
   let currentPage = 1;
   
@@ -92,7 +94,15 @@ title: Policy Library
     }
     
     policyCount.textContent = totalPolicies;
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: scrollBehavior });
+  }
+
+  // After Previous or Next, put focus on the first policy shown. The control that
+  // was used can be hidden on the new page, and focus would otherwise be lost.
+  function focusFirstPolicy() {
+    const first = policyItems[(currentPage - 1) * perPage];
+    first.querySelector('a').focus({ preventScroll: true });
+    first.scrollIntoView({ block: 'start', behavior: scrollBehavior });
   }
   
   prevLink.addEventListener('click', function(e) {
@@ -101,6 +111,7 @@ title: Policy Library
       const newPage = currentPage - 1;
       updateURL(newPage);
       showPage(newPage);
+      focusFirstPolicy();
     }
   });
   
@@ -110,6 +121,7 @@ title: Policy Library
       const newPage = currentPage + 1;
       updateURL(newPage);
       showPage(newPage);
+      focusFirstPolicy();
     }
   });
   
