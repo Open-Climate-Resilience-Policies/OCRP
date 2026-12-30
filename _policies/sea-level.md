@@ -6,7 +6,6 @@ slug: "sea-level"
 type: "Climate-adaptation-and-land-use"
 jurisdiction: "Generic / Coastal"
 date: "2026-01-03"
-date_enacted: "2026-01-03"
 keywords:
   - coastal-resilience
   - climate-risk

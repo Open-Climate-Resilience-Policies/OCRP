@@ -15,7 +15,7 @@ fiscal_profile:
   cost_range: high
   cost_type: private sector investment
 language: en
-date_enacted: '2024-11-01'
+date_enacted: '2024-11-13'
 date_effective: '2026-07-01'
 legal_reference: Decree No. 2024-1023
 official_sources:
@@ -23,11 +23,18 @@ official_sources:
   title: 'France to require all large car parks to be covered by solar panels'
   accessed: '2025-12-28'
   note: Coverage of France's solar parking mandate approved by the French Senate
-- url: https://www.transportenvironment.org/articles
-  title: "Transport & Environment (2023) \u2014 Solar canopies over parking lots"
-  note: NGO analysis summarizing generation potential, structural considerations,
-    and EV-ready integration for large parking-lot solar mandates across the EU.
-  accessed: '2025-12-28'
+- url: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050495478
+  title: "D\xE9cret n\xB0 2024-1023 du 13 novembre 2024 (L\xE9gifrance)"
+  accessed: '2026-12-30'
+- url: https://aida.ineris.fr/node/44989
+  title: "Loi n\xB0 2025-1129 du 26 novembre 2025, article 8 (AIDA, Ineris)"
+  accessed: '2026-12-30'
+- url: https://entreprendre.service-public.gouv.fr/vosdroits/F38187
+  title: "French government guidance: shading of existing car parks over 1,500 m\xB2 (in French)"
+  accessed: '2026-12-30'
+- url: https://www.ecologie.gouv.fr/sites/default/files/documents/FAQ%20-%20Avril%202025.pdf
+  title: "French ministry of ecological transition: questions and answers on car park solar obligations, April 2025 (in French)"
+  accessed: '2026-12-30'
 - url: https://linkinghub.elsevier.com/retrieve/pii/S0927024811006970
   title: "Jelle, B.P., Breivik, C. & R\xF8kenes, H.D. (2012). Building integrated\
     \ photovoltaic products: A state-of-the-art review and future research opportunities.\
@@ -61,7 +68,7 @@ keywords:
 
 This model policy outlines requirements and incentives for installing solar canopies on large parking lots to expand distributed solar generation and reduce emissions. It provides implementers with timelines, design requirements, and enforcement options adapted from the French decree.
 
-France's Decree No. 2024-1023, published in November 2024, establishes mandatory solar panel installations on large parking lots across the country. This groundbreaking legislation represents one of the most ambitious parking lot solar mandates globally, requiring at least 50% coverage of parking areas with solar canopies or green energy structures.
+France's Decree No. 2024-1023 of 13 November 2024 sets out how large parking lots across the country must install solar shading. It implements article 40 of Law No. 2023-175 of 10 March 2023. This groundbreaking legislation represents one of the most ambitious parking lot solar mandates globally, requiring at least 50% coverage of parking areas with solar canopies or green energy structures.
 
 ## Key Requirements
 
@@ -73,15 +80,19 @@ France's Decree No. 2024-1023, published in November 2024, establishes mandatory
 ### Implementation Timeline
 
 **Phase 1: Large Parking Lots**
-- **Size**: Over 10,000 square meters (approximately 400+ parking spaces)
+- **Size**: 10,000 square meters or larger (approximately 400+ parking spaces)
 - **Deadline**: July 1, 2026
+- **Possible postponement in France**: before January 1, 2028, if the owner signed an installation contract with a deposit by June 30, 2026 and a purchase order by December 31, 2026
 
 **Phase 2: Medium Parking Lots**
 - **Size**: 1,500 to 10,000 square meters (approximately 60-400 parking spaces)
 - **Deadline**: July 1, 2028
+- **Possible postponement in France**: before January 1, 2030, if the owner signs an installation contract with a deposit by June 30, 2027 and a purchase order by December 31, 2027
+
+**What changed in France in November 2025:** [Law No. 2025-1129 of 26 November 2025, article 8](https://aida.ineris.fr/node/44989) extended postponement to parking lots of 1,500 to 10,000 square meters. The panels must also meet technical criteria set by decree. The same law lets owners combine solar canopies with tree shading, provided that the canopies cover at least 35% of the half of the lot that must be shaded, or meet the obligation with other renewable energy equipment that produces an equivalent amount. Jurisdictions that adapt this model shall decide whether to allow these options and shall state the conditions in the text.
 
 ### Compliance and Penalties
-- **Non-compliance fine**: Up to €40,000 annually
+- **Non-compliance fine**: Up to €20,000 annually for lots under 10,000 square meters, and up to €40,000 annually for larger lots ([French government guidance](https://entreprendre.service-public.gouv.fr/vosdroits/F38187))
 - **Duration**: Fines apply until compliance is achieved
 - **Enforcement**: National environmental regulations and local inspection regimes
 
@@ -96,9 +107,11 @@ The decree provides exemptions for parking lots where solar installations would 
 ## Policy Context
 
 ### Legislative History
-- **2022**: Initial legislation passed requiring solar coverage for parking lots with 80+ spaces
-- **2024**: Updated decree (No. 2024-1023) providing detailed implementation specifications
-- **Enforcement begins**: 2026 for largest facilities
+- **2022**: The French Senate approved a first version covering parking lots with 80 or more spaces
+- **2023**: Law No. 2023-175 of 10 March 2023 (article 40) was enacted with a threshold of 1,500 square meters
+- **2024**: Decree No. 2024-1023 of 13 November 2024 provided detailed implementation specifications
+- **2025**: Law No. 2025-1129 of 26 November 2025 added postponement for medium lots and new ways to comply
+- **Enforcement begins**: 2026 for largest facilities, unless postponed
 
 ### Energy Targets
 This mandate supports national and regional renewable energy transition goals by adding distributed generation capacity to commercial and industrial sites. It integrates with broader energy planning by enabling local generation near demand centers and potential for behind-the-meter integration with EV charging.
@@ -110,7 +123,7 @@ This mandate supports national and regional renewable energy transition goals by
 **France's National Mandate:**
 - [Legislation approved by French Senate](https://www.theguardian.com/world/2022/nov/09/france-to-require-all-large-car-parks-to-be-covered-by-solar-panels) requires all large car parks covered by solar panels
 - Expected to generate **up to 11 gigawatts** of power nationally
-- Applies to car parks with 80+ vehicles
+- The 2022 Senate version covered car parks with 80 or more spaces; the enacted law uses a threshold of 1,500 square meters
 - Major retailers and commercial property owners implementing across the country
 
 **Borgo Solar Car Park, Corsica:**

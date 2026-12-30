@@ -46,9 +46,9 @@ Urban heat islands (UHIs) occur when cities replace natural land cover with dens
 Urban areas experience elevated temperatures compared to surrounding rural areas due to built environment materials and lack of vegetation. This policy describes modeling approaches and interventions to reduce heat exposure and protect vulnerable populations.
 
 **Real-World Examples:**
-- **Paris, France:** The [Urban Cooling Strategy](https://www.paris.fr/pages/ilots-de-chaleur-5466) mandates cool roofs and urban greening to reduce heat island effects by 2°C, with mandatory tree planting targets for all new developments.
-- **Melbourne, Australia:** The [Urban Forest Strategy](https://www.melbourne.vic.gov.au/community/greening-the-city/urban-forest/Pages/urban-forest-strategy.aspx) aims for 40% tree canopy coverage by 2040, using measurable precinct-level targets and cooling performance metrics.
-- **Athens, Greece:** The city's [Resilience Strategy](https://www.cityresilience.org/athens) deployed 25 pocket parks and 50,000 trees in heat-vulnerable neighborhoods, reducing surface temperatures by up to 5°C during heatwaves.
+- **Paris, France:** The city's [climate adaptation programme](https://www.paris.fr/pages/paris-s-adapte-au-changement-climatique-18541) aims to remove 100 hectares of asphalt and plant 170,000 trees between 2020 and 2026. It reports 15,000 trees planted in winter 2024 to 2025 and more than 1,400 cool places open to the public.
+- **Melbourne, Australia:** The [Urban Forest Strategy](https://web.archive.org/web/20240718071651/https://www.melbourne.vic.gov.au/community/greening-the-city/urban-forest/Pages/urban-forest-strategy.aspx) aims to raise tree canopy cover from 22% to 40% by 2040, using measurable precinct-level targets and cooling performance metrics.
+- **Athens, Greece:** The city [reports](https://eu-mayors.ec.europa.eu/en/node/1588) planting nearly 7,500 trees in 18 months. Cool materials and shading in Agia Irini Square reduced surface heat by 4 to 6°C in summer 2025.
 
 ## Key Objectives
 

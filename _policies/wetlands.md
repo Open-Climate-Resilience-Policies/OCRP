@@ -6,7 +6,6 @@ slug: "wetlands"
 type: "Ecosystem-and-watershed-management"
 jurisdiction: "Generic / Multi-level"
 date: "2026-01-03"
-date_enacted: "2026-01-03"
 keywords:
   - ecosystem-restoration
   - biodiversity-corridors

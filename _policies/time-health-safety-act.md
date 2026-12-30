@@ -7,15 +7,22 @@ official_sources:
   - url: https://en.wikipedia.org/wiki/Daylight_saving_time
     title: 'Wikipedia: Daylight saving time'
     accessed: '2025-12-28'
-  - title: "Fatal crash risk after daylight saving time"
-    url: "https://pubmed.ncbi.nlm.nih.gov/32108051/"
-    note: "University of Colorado Boulder researchers quantify a 6% increase in fatal crashes after the spring transition (2020)."
-  - title: "Mexico scraps daylight saving time"
-    url: "https://www.taipeitimes.com/News/world/archives/2022/10/27/2003787828"
-    note: "Taipei Times coverage of Mexico's 2022 vote ending DST."
-  - title: "AASM position statement on permanent standard time"
-    url: "https://pubmed.ncbi.nlm.nih.gov/33372253/"
+  - title: "Fritz, J. et al. (2020). A Chronobiological Evaluation of the Acute Effects of Daylight Saving Time on Traffic Accident Risk. Current Biology 30(4):729-735"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32008905/"
+    note: "University of Colorado Boulder researchers quantify a 6% increase in fatal crash risk after the spring transition (732,835 US crashes, 1996 to 2017)."
+    accessed: "2026-12-30"
+  - title: "University of Colorado Boulder: 'Spring forward' to daylight saving time brings surge in deadly crashes (2020)"
+    url: "https://www.colorado.edu/today/2020/01/30/spring-forward-daylight-saving-time-brings-surge-deadly-crashes"
+    note: "University summary of the study above; source for the estimate of about 28 additional deaths each year."
+    accessed: "2026-12-30"
+  - title: "Mexico: Ley de los Husos Horarios en los Estados Unidos Mexicanos (in force 30 October 2022)"
+    url: "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo124682.html"
+    note: "Text of the law, in Spanish. It repeals the national seasonal time decree and keeps seasonal time only along the northern border."
+    accessed: "2026-12-30"
+  - title: "Rishi, M.A. et al. (2024). Permanent standard time is the optimal choice for health and safety: an American Academy of Sleep Medicine position statement. Journal of Clinical Sleep Medicine 20(1):121-125"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37904574/"
     note: "Peer-reviewed statement from the American Academy of Sleep Medicine supporting permanent standard time."
+    accessed: "2026-12-30"
 status: Draft
 layout: policy
 title: Time Health & Safety Act
@@ -28,7 +35,7 @@ Abolish the biannual clock change (Daylight Saving Time, DST) and adopt Permanen
 
 ## Problem Statement: The Clock Change Is State-Sanctioned Jet Lag
 
-- **Crash math:** 28 fatal US crashes per year are directly attributed to the spring transition-induced fatigue per USDOT modeling.
+- **Crash math:** A University of Colorado Boulder study links the spring transition to about [28 additional US road deaths each year](https://www.colorado.edu/today/2020/01/30/spring-forward-daylight-saving-time-brings-surge-deadly-crashes).
 - **Productivity drag:** Workers lose an estimated 30 minutes of sleep for eight weeks after the spring change, translating to EUR 400 million in lost output across mid-sized economies.
 - **Climate penalty:** Evening load spikes add roughly 400 MW to regional grids. Every megawatt pulled at 19:00 is met by gas peakers, not solar.
 
@@ -43,7 +50,7 @@ Abolish the biannual clock change (Daylight Saving Time, DST) and adopt Permanen
 - **Permanent Standard Time:** Aligns clocks with the sun, reducing "social jetlag" and supporting better sleep, health, and safety outcomes.
 
 ## 3. Global Precedents
-- **Mexico (2022):** Abolished DST, citing negligible energy savings and significant health/accident costs.
+- **Mexico (2022):** Abolished DST nationally, citing negligible energy savings and significant health/accident costs. The [2022 law](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo124682.html) keeps seasonal time only for listed municipalities and states along the northern border.
 - **Yukon, Canada (2020):** Adopted Permanent DST for local context, prioritizing elimination of the disruptive switch.
 - **Arizona & Hawaii:** Never adopted DST; serve as control groups showing no accident spike after "Spring Forward."
 
