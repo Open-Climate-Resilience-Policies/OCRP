@@ -39,6 +39,16 @@ test.describe('Core user journeys (BDD pilot)', () => {
     await expect(pageIndicator).toContainText('Page 2 of');
   });
 
+  test('BDD-007: primary sources and background reading are listed separately', async ({ page }) => {
+    await page.goto('/policies/urban-heat-model/', { waitUntil: 'load' });
+    const listAfter = name => page.locator('.policy-sources').getByRole('heading', { name, level: 2 })
+      .locator('xpath=following-sibling::ul[1]');
+
+    await expect(listAfter('Official Sources').getByRole('link')).not.toHaveCount(0);
+    await expect(listAfter('Official Sources').locator('a[href*="wikipedia.org"]')).toHaveCount(0);
+    await expect(listAfter('Background Reading').locator('a[href*="wikipedia.org"]')).not.toHaveCount(0);
+  });
+
   test('BDD-004: a policy page does not ask for location or call other sites', async ({ page, context }) => {
     // Grant the permission, so that any location lookup would go ahead without a prompt
     await context.grantPermissions(['geolocation']);

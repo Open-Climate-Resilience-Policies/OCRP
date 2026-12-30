@@ -11,3 +11,8 @@ Feature: View policy details
     And the page includes the policy title
     And the page provides a way back to the policy library
 
+  Scenario: BDD-007 visitor can tell primary sources from background reading
+    Given a policy has both official sources and background reading
+    When the visitor opens the policy
+    Then the official sources and the background reading have their own headings
+    And encyclopedia links are listed only under background reading

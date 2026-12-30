@@ -93,6 +93,25 @@ class LinkStatus(unittest.TestCase):
         self.assertFalse([c for c in review.critical if '/blocked' in c], review.critical)
         self.assertEqual(len([w for w in review.warnings if '/blocked' in w]), 2, review.warnings)
 
+    def test_background_reading_is_checked_but_is_not_a_primary_source(self):
+        dead = 'https://example.org/dead'
+        with mock.patch.object(cg, 'check_urls', return_value={dead: (404, '')}):
+            review = cg.PolicyReview('x.md')
+            guardian().check_citation_integrity(review, {
+                'official_sources': [{'title': 't', 'url': dead}], 'background_reading': [{'title': 't', 'url': dead}]})
+            self.assertEqual(len([c for c in review.critical if '/dead' in c]), 2, review.critical)
+            self.assertTrue(any('background_reading[0]' in c for c in review.critical), review.critical)
+            review = cg.PolicyReview('x.md')
+            guardian().check_citation_integrity(review, {'background_reading': [{'title': 't', 'url': dead}]})
+            self.assertIn('No official_sources provided', review.critical)
+
+    def test_front_sources_lists_both_fields(self):
+        a, b = {'title': 'a', 'url': 'https://example.org/a'}, {'title': 'b', 'url': 'https://example.org/b'}
+        self.assertEqual(
+            list(fbl.front_sources({'official_sources': [a, 'no link'], 'background_reading': [b]})),
+            [('official_sources', 0, a), ('background_reading', 0, b)])
+        self.assertEqual(list(fbl.front_sources({'official_sources': None})), [])
+
 
 if __name__ == '__main__':
     unittest.main()

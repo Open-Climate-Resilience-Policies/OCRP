@@ -43,11 +43,11 @@ def remove_source_entry(content, url):
     #   - title: "..."\n    url: "URL"\n    note: "..."
     
     # First try: url comes first
-    pattern1 = r'  - url: "' + re.escape(url) + r'"\n(?:    .*\n)*?(?=  - |official_sources:|improvements:|summary:|hazard_type:|^---$)'
+    pattern1 = r'  - url: "' + re.escape(url) + r'"\n(?:    .*\n)*?(?=  - |official_sources:|background_reading:|improvements:|summary:|hazard_type:|^---$)'
     content = re.sub(pattern1, '', content, flags=re.MULTILINE)
     
     # Second try: title comes first
-    pattern2 = r'  - title: ".*?"\n    url: "' + re.escape(url) + r'"\n(?:    .*\n)*?(?=  - |official_sources:|improvements:|summary:|hazard_type:|^---$)'
+    pattern2 = r'  - title: ".*?"\n    url: "' + re.escape(url) + r'"\n(?:    .*\n)*?(?=  - |official_sources:|background_reading:|improvements:|summary:|hazard_type:|^---$)'
     content = re.sub(pattern2, '', content, flags=re.MULTILINE)
     
     return content

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Scan `_policies/` for URLs in `official_sources` and in the policy text, check
-reachability, and (optionally) emit per-policy stats useful for spotting thin or
+Scan `_policies/` for URLs in `official_sources`, in `background_reading` and in
+the policy text, check reachability, and (optionally) emit per-policy stats useful for spotting thin or
 under-cited policies.
 
 Each result has a `status`:
@@ -26,6 +26,7 @@ from urllib.parse import quote, urlparse
 
 POLICIES_DIR = Path('_policies')
 TIMEOUT = 8
+SOURCE_FIELDS = ('official_sources', 'background_reading')
 SECTION_KEYWORDS = {
     'problem/context': ['problem', 'context', 'overview', 'background'],
     'mandate/requirements': ['mandate', 'policy', 'requirements', 'obligation'],
@@ -123,6 +124,14 @@ def wayback_suggestion(url: str):
         return None
 
 
+def front_sources(front: dict):
+    """Yield (field, index, source) for every source in the frontmatter that has a URL."""
+    for field in SOURCE_FIELDS:
+        for i, src in enumerate(front.get(field) or []):
+            if isinstance(src, dict) and src.get('url'):
+                yield field, i, src
+
+
 def policy_stats(md: Path, front: dict, body: str):
     non_empty_lines = sum(1 for line in body.splitlines() if line.strip())
     sources = front.get('official_sources', []) or []
@@ -166,7 +175,7 @@ def main():
     parser.add_argument('--mode', choices=['links', 'stats', 'both'], default='links',
                         help='links = broken link report (default); stats = policy metadata; both = combined payload')
     parser.add_argument('--update-redirects', action='store_true',
-                        help='Rewrite official_sources URLs to their final redirect destinations when safe')
+                        help='Rewrite official_sources and background_reading URLs to their final redirect destinations when safe')
     args = parser.parse_args()
 
     results = []
@@ -184,30 +193,28 @@ def main():
     if args.mode in ('links', 'both'):
         statuses = check_urls(
             url for _, front, body, _ in policies
-            for url in [s['url'] for s in front.get('official_sources') or [] if isinstance(s, dict) and 'url' in s]
+            for url in [src['url'] for _, _, src in front_sources(front)]
             + [u for _, u in body_links(body)])
 
     for md, front, body, offset in policies:
 
         if args.mode in ('links', 'both'):
-            sources = front.get('official_sources') or []
             front_changed = False
-            for i, src in enumerate(sources):
-                if isinstance(src, dict) and 'url' in src:
-                    url = src['url']
-                    code, final_url = statuses[url]
-                    entry = {'file': str(md), 'location': 'official_sources', 'index': i, 'url': url,
-                             'status_code': code, 'status': classify(url, code)}
-                    if code is None:
-                        entry['error'] = final_url
-                    else:
-                        entry['final_url'] = final_url
-                        if final_url and final_url != url:
-                            entry['redirected'] = True
-                            if args.update_redirects and 200 <= code < 400:
-                                src['url'] = final_url
-                                front_changed = True
-                    results.append(entry)
+            for field, i, src in front_sources(front):
+                url = src['url']
+                code, final_url = statuses[url]
+                entry = {'file': str(md), 'location': field, 'index': i, 'url': url,
+                         'status_code': code, 'status': classify(url, code)}
+                if code is None:
+                    entry['error'] = final_url
+                else:
+                    entry['final_url'] = final_url
+                    if final_url and final_url != url:
+                        entry['redirected'] = True
+                        if args.update_redirects and 200 <= code < 400:
+                            src['url'] = final_url
+                            front_changed = True
+                results.append(entry)
             for line, url in body_links(body):
                 code, final_url = statuses[url]
                 entry = {'file': str(md), 'location': 'body', 'line': line + offset, 'url': url,

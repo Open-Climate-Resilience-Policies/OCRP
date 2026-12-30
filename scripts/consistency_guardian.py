@@ -8,7 +8,7 @@ Checks Performed:
   2. Length & Sections: Ensures policy has minimum content and required sections
   3. Content Structure: Detects vague enforcement language and missing specifications
   4. Overlap & Redundancy: Identifies similar policies in the library
-  5. Citation Integrity: Validates URLs in official_sources, detects dead links
+  5. Citation Integrity: Validates URLs in official_sources and background_reading, detects dead links
   5.5. Inline Examples: Verifies inline markdown links to real-world precedents exist and are accessible
   6. Geographic Compatibility: Checks for imperial-only units, hemisphere assumptions
   7. Readability: Calculates Flesch-Kincaid and flags overly complex sentences
@@ -34,7 +34,7 @@ from urllib.parse import urlparse
 import requests
 from difflib import SequenceMatcher
 
-from find_broken_links import check_urls, classify
+from find_broken_links import check_urls, classify, front_sources
 
 # Configure for local LLM support
 LLM_PROVIDERS = {
@@ -303,23 +303,23 @@ class ConsistencyGuardian:
         unverified_links = []
         old_citations = []
         news_only = []
-        statuses = check_urls(s['url'] for s in official_sources if isinstance(s, dict) and s.get('url'))
+        sources = list(front_sources(frontmatter))
+        statuses = check_urls(src['url'] for _, _, src in sources)
         
-        for i, source in enumerate(official_sources):
-            if isinstance(source, dict) and source.get('url'):
-                url = source['url']
-                code, _ = statuses[url]
-                status = classify(url, code)
-                if status == 'dead':
-                    dead_links.append(f"official_sources[{i}]: {url} returns {code}")
-                elif status == 'unverified':
-                    unverified_links.append(f"official_sources[{i}]: {url} could not be checked ({code or 'no response'}); open it by hand")
-                
-                # Check for news sources
-                parsed = urlparse(url)
-                news_domains = ['cnn.com', 'bbc.com', 'reuters.com', 'apnews.com', 'theguardian.com', 'nytimes.com']
-                if any(nd in parsed.netloc for nd in news_domains):
-                    news_only.append(url)
+        for field, i, source in sources:
+            url = source['url']
+            code, _ = statuses[url]
+            status = classify(url, code)
+            if status == 'dead':
+                dead_links.append(f"{field}[{i}]: {url} returns {code}")
+            elif status == 'unverified':
+                unverified_links.append(f"{field}[{i}]: {url} could not be checked ({code or 'no response'}); open it by hand")
+            
+            # Check for news sources
+            parsed = urlparse(url)
+            news_domains = ['cnn.com', 'bbc.com', 'reuters.com', 'apnews.com', 'theguardian.com', 'nytimes.com']
+            if field == 'official_sources' and any(nd in parsed.netloc for nd in news_domains):
+                news_only.append(url)
         
         if dead_links:
             for link in dead_links:
@@ -331,7 +331,7 @@ class ConsistencyGuardian:
             review.add_warning(link)
         
         if not dead_links and not unverified_links:
-            review.add_pass("All official_sources URLs accessible")
+            review.add_pass("All source URLs accessible")
         
         if news_only and len(official_sources) == len(news_only):
             review.add_warning("Only news articles as sources; add primary sources (legislation, reports)")

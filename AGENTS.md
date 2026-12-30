@@ -329,6 +329,8 @@ Every policy is a folder, not a file:
 - `keywords`: a short array of 2–5 tags for discovery
 - `official_sources`: an array of authoritative citation objects or an empty array if none found
 
+**Optional:** `background_reading`: general introductions (such as Wikipedia) and home pages, in the same format as `official_sources`. The page lists them under their own heading. They do not count as primary sources.
+
 ### 3. Citation and Source Guidelines
 - **Avoid .gov sites:** U.S. government sites (.gov) may become inaccessible or censored under different administrations
 - **Prefer European sources:** EU directives, national legislation from EU member states, and international bodies (UN, ISO, IEC)
@@ -349,6 +351,7 @@ Every policy is a folder, not a file:
 - Ensure the `slug` matches the filename and contains no spaces or uppercase characters
 - Ensure `date` is today's revision date when adding metadata
 - Add `official_sources` entries when available; prefer primary legal sources
+- Link to the document itself, not to the home page of the organisation; put encyclopedias and home pages in `background_reading`
 - Remove any `improvements` bullets that only request metadata already added
 - When renaming a file to remove country tokens, create the new file and delete the old one in the same patch to avoid duplication
 
@@ -497,7 +500,7 @@ test -f _site/index.html
 #### Main Production Tools
 - **`consistency_guardian.py`** - Agent D quality checker (Check 1-8, including inline link validation)
 - **`validate_frontmatter.py`** - YAML frontmatter validation
-- **`find_broken_links.py`** - Scans official_sources and policy text for dead URLs
+- **`find_broken_links.py`** - Scans official_sources, background_reading and policy text for dead URLs
 - **`apply_wayback_replacements.py`** - Auto-archives dead links via Wayback Machine
 - **`detect_redundancy.py`** - Identifies overlapping policies
 - **`build_taxonomy.py`** - Generates policy taxonomy

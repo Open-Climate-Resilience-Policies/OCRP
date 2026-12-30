@@ -227,7 +227,7 @@ The diagram below shows the process we ask editors to follow, from first draft t
 
   <div class="ie-trust-card">
     <h3>Citation Link Auditing</h3>
-    <p>Each URL in <code>official_sources</code> and in the policy text is requested when a change is proposed. A missing page fails the check. An editor can run <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/blob/main/scripts/apply_wayback_replacements.py">a script that looks for an archived copy</a> in the Wayback Machine. The check cannot tell whether a page is the right source.</p>
+    <p>Each URL in the policy text and in its source lists is requested when a change is proposed. A missing page fails the check. An editor can run <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/blob/main/scripts/apply_wayback_replacements.py">a script that looks for an archived copy</a> in the Wayback Machine. The check cannot tell whether a page is the right source.</p>
   </div>
 
   <div class="ie-trust-card">

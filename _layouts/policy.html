@@ -22,7 +22,7 @@ layout: default
     {{ content }}
   </div>
 
-  {% if page.official_sources or page.news_sources %}
+  {% if page.official_sources or page.news_sources or page.background_reading %}
   <div class="policy-sources">
     {% if page.official_sources %}
     <h2>Official Sources</h2>
@@ -34,6 +34,14 @@ layout: default
     {% if page.news_sources %}
     <h2>News Coverage</h2>
     <ul>{% for source in page.news_sources %}
+      <li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if page.background_reading %}
+    <h2>Background Reading</h2>
+    <p>General introductions and home pages. These are not primary sources.</p>
+    <ul>{% for source in page.background_reading %}
       <li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a></li>{% endfor %}
     </ul>
     {% endif %}
