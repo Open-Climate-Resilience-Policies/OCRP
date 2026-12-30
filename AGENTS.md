@@ -516,7 +516,7 @@ Not actively maintained. Replaced by consistency_guardian capabilities:
 # Setup
 python3 -m venv venv
 source venv/bin/activate
-pip install -r scripts/requirements.txt
+pip install -r requirements.txt
 
 # Full quality check (recommended before commits)
 python scripts/consistency_guardian.py --all

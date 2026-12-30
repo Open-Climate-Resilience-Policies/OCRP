@@ -298,7 +298,7 @@ You can run the Consistency Guardian script locally:
 ```bash
 # 1. Set up
 python3 -m venv venv && source venv/bin/activate
-pip install -r scripts/requirements.txt
+pip install -r requirements.txt
 
 # 2. Check all policies
 python scripts/consistency_guardian.py --all

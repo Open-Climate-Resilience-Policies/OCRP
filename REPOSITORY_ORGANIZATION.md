@@ -285,7 +285,7 @@ src/
 - Include usage examples in README
 
 **Dependencies**:
-- Always in `scripts/requirements.txt`
+- Always in `requirements.txt`
 - Pin versions for reproducibility
 
 **Testing**:
