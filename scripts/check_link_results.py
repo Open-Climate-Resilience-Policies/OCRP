@@ -8,6 +8,7 @@ Exit codes:
   1 — broken links found (HTTP 404/410 on non-archive.org hosts)
 
 HTTP codes that are treated as warnings (not failures):
+  202 — browser check shown instead of the page
   401/403/429 — bot-blocking or auth-required
   500/502/503/504 — transient server errors
 

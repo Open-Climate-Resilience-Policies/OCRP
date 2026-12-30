@@ -62,7 +62,7 @@ class LinkStatus(unittest.TestCase):
         page, snapshot = 'https://example.org/a', 'https://web.archive.org/web/2020/https://example.org/a'
         for url, code, expected in [
             (page, 200, 'ok'), (page, 404, 'dead'), (page, 410, 'dead'),
-            (page, 403, 'unverified'), (page, 429, 'unverified'), (page, 503, 'unverified'), (page, None, 'unverified'),
+            (page, 202, 'unverified'), (page, 403, 'unverified'), (page, 429, 'unverified'), (page, 503, 'unverified'), (page, None, 'unverified'),
             (snapshot, 404, 'unverified'),
         ]:
             self.assertEqual(fbl.classify(url, code), expected, (url, code))

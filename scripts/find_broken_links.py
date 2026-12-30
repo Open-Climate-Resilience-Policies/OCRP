@@ -34,8 +34,9 @@ SECTION_KEYWORDS = {
     'metrics/verification': ['metrics', 'verification', 'monitoring', 'success', 'compliance']
 }
 ENFORCEMENT_TERMS = ['shall', 'must', 'penalty', 'inspection', 'report', 'revoked', 'license', 'permit']
-# 401/403/429: bot-blocking or auth-required. 500/502/503/504: often transient.
-UNCERTAIN_CODES = {401, 403, 429, 500, 502, 503, 504}
+# 202: some sites, such as EUR-Lex, answer scripts with a browser check instead of
+# the page. 401/403/429: bot-blocking or auth-required. 500/502/503/504: often transient.
+UNCERTAIN_CODES = {202, 401, 403, 429, 500, 502, 503, 504}
 ARCHIVE_ORG_HOST = 'web.archive.org'
 SESSION = requests.Session()
 SESSION.headers.update({
