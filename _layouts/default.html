@@ -53,7 +53,7 @@
           <li><a href="{{ nav[0] | relative_url }}"{% if current_url == nav[0] %} aria-current="page"{% elsif is_policy == 'true' and nav[0] == '/policies/' %} aria-current="true"{% endif %}>{{ nav[1] }}</a></li>{% endfor %}
         </ul>
       </nav>
-      <label class="theme-control" for="theme-select">
+      <label class="theme-control">
         <span class="theme-control-label">Theme</span>
         <select id="theme-select" name="theme">
           <option value="system">System</option>
