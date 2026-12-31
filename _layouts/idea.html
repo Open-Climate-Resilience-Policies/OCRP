@@ -13,7 +13,7 @@ layout: default
   </div>
 
   {% if page.taxonomy and site.data.knowledge %}
-  <div class="policy-taxonomy" aria-label="Idea topics">
+  <div class="policy-taxonomy" role="group" aria-label="Idea topics">
     {% assign facet_names = "sectors,hazards,levels,instruments,impacts" | split: "," %}
     {% for facet in facet_names %}
       {% assign values = page.taxonomy[facet] %}
