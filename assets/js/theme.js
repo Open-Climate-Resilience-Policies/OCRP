@@ -1,51 +1,42 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const themeToggle = document.getElementById('theme-toggle');
-  
-  if (!themeToggle) return;
+  const themeSelect = document.getElementById('theme-select');
+  if (!themeSelect) return;
 
+  const root = document.documentElement;
   const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
-  const savedTheme = localStorage.getItem('theme');
-  
-  let currentTheme;
-  let userHasOverride = false;
-  
-  if (savedTheme) {
-    // User has explicitly set a preference
-    currentTheme = savedTheme;
-    userHasOverride = true;
-  } else {
-    // No user override - inherit from browser/OS default
-    currentTheme = prefersDarkScheme.matches ? 'dark' : 'light';
+  const allowed = ['system', 'light', 'dark'];
+  let preference = 'system';
+
+  try {
+    const savedTheme = localStorage.getItem('theme');
+    if (allowed.includes(savedTheme)) preference = savedTheme;
+  } catch (e) {
+    // Storage can be unavailable in private or restricted contexts.
   }
-  
-  function applyTheme(theme) {
-    // Set data-theme on root document element
-    document.documentElement.setAttribute('data-theme', theme);
-    
-    // Update button label to reflect the action
-    if (theme === 'dark') {
-      themeToggle.setAttribute('aria-label', 'Switch to light mode');
-    } else {
-      themeToggle.setAttribute('aria-label', 'Switch to dark mode');
-    }
+
+  function applyTheme() {
+    const theme = preference === 'system'
+      ? (prefersDarkScheme.matches ? 'dark' : 'light')
+      : preference;
+    root.setAttribute('data-theme', theme);
+    root.setAttribute('data-theme-preference', preference);
+    themeSelect.value = preference;
   }
-  
-  themeToggle.addEventListener('click', () => {
-    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-    currentTheme = newTheme;
-    userHasOverride = true;
-    localStorage.setItem('theme', newTheme);
-    applyTheme(newTheme);
-  });
-  
-  // Listen for system theme preference changes (only when no user override exists)
-  prefersDarkScheme.addEventListener('change', (e) => {
-    if (!userHasOverride) {
-      currentTheme = e.matches ? 'dark' : 'light';
-      applyTheme(currentTheme);
+
+  themeSelect.addEventListener('change', () => {
+    preference = allowed.includes(themeSelect.value) ? themeSelect.value : 'system';
+    try {
+      localStorage.setItem('theme', preference);
+    } catch (e) {
+      // The choice still applies for this page when storage is unavailable.
     }
+    applyTheme();
   });
 
-  // Apply theme on load
-  applyTheme(currentTheme);
+  // Follow the OS only while the user has chosen "System".
+  prefersDarkScheme.addEventListener('change', () => {
+    if (preference === 'system') applyTheme();
+  });
+
+  applyTheme();
 });

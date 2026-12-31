@@ -18,6 +18,8 @@ Each behavior must be:
 | BDD-005 | As a keyboard user, I land on the first policy after changing page so I do not lose my place. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-005`) | Pilot |
 | BDD-006 | As a keyboard user, I can press Escape to close the Policy Assistant and its hint so it does not cover the page. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-006`) | Pilot |
 | BDD-007 | As a visitor, I can tell primary sources from background reading so I can judge what a policy is based on. | `features/view-policy-details.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-007`) | Pilot |
+| BDD-009 | As a visitor, I can choose System, Light, or Dark theme and have it persist and follow my OS when System is selected. | `features/theme-preferences.feature` | `tests/behavior/theme-preferences.spec.js` (`BDD-009`) | Pilot |
+| BDD-010 | As a visitor, the site respects reduced-motion and forced-colour preferences. | `features/theme-preferences.feature` | `tests/behavior/theme-preferences.spec.js` (`BDD-010`) | Pilot |
 
 ## Traceability Rules
 

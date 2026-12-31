@@ -69,6 +69,24 @@ test.describe('WCAG 2.2 AA Accessibility Deep Crawl', () => {
     expect(pagesToTest.length, `No HTML files found in ${SITE_DIR}. Build the site first.`).toBeGreaterThan(0);
   });
 
+  test('A11y Test: explicit theme preference overrides the OS preference', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'light' });
+    await page.goto(`${baseURL}/`, { waitUntil: 'load' });
+    await page.evaluate(() => localStorage.setItem('theme', 'dark'));
+    await page.reload({ waitUntil: 'load' });
+    await injectAxe(page);
+    const violations = await getViolations(page, undefined, axeOptions);
+    expect(describeViolations(violations), 'axe violations with explicit dark preference').toEqual([]);
+
+    await page.goto(`${baseURL}/`, { waitUntil: 'load' });
+    await page.evaluate(() => localStorage.setItem('theme', 'light'));
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.reload({ waitUntil: 'load' });
+    await injectAxe(page);
+    const lightViolations = await getViolations(page, undefined, axeOptions);
+    expect(describeViolations(lightViolations), 'axe violations with explicit light preference').toEqual([]);
+  });
+
   pagesToTest.forEach(pageUrl => {
     for (const theme of themes) {
       test(`A11y Test: ${pageUrl || '/'} in ${theme.toUpperCase()} mode`, async ({ page }) => {
