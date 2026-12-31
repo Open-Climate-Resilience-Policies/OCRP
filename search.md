@@ -42,7 +42,21 @@ permalink: /search/
 
         const initialQuery = queryFromLocation();
         if (initialQuery) {
-          search.triggerSearch(initialQuery);
+          let attempts = 0;
+          const applyInitialQuery = () => {
+            if (!container.querySelector('.pagefind-ui__search-input')) {
+              if (attempts++ < 50) window.setTimeout(applyInitialQuery, 100);
+              return;
+            }
+            try {
+              search.triggerSearch(initialQuery);
+            } catch (error) {
+              // The UI bundle can still be mounting on a cold load.
+              if (attempts++ < 50) window.setTimeout(applyInitialQuery, 100);
+              else console.error("Pagefind initial search failed", error);
+            }
+          };
+          window.requestAnimationFrame(applyInitialQuery);
         }
 
         // Keep the query in the URL, so a search can be shared or reloaded.
