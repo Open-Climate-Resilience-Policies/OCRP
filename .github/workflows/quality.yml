@@ -260,6 +260,9 @@ jobs:
       - name: Install Python deps
         run: pip install requests pyyaml
 
+      - name: Install MCP server deps
+        run: pip install -r mcp/requirements.txt
+
       - name: Test the link checker and Consistency Guardian
         run: python3 -m unittest discover -s tests/scripts
 
