@@ -83,7 +83,7 @@ layout: default
           <strong>{{ policy.title | escape }}</strong>
           {% if policy.summary %}<span class="related-summary">{{ policy.summary | truncate: 120 | escape }}</span>{% endif %}
         </a>
-        {% if policy.reasons %}<span class="related-reason">{{ policy.reasons | join: "; " | escape }}</span>{% endif %}
+        {% if policy.reasons %}<span class="related-reason">{{ policy.reasons | slice: 0, 3 | join: "; " | escape }}{% if policy.reasons.size > 3 %} …{% endif %}</span>{% endif %}
       </li>{% endfor %}
     </ul>
     <p><a href="{{ '/topics/' | relative_url }}">Browse all topics →</a></p>

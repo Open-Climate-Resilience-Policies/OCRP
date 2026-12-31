@@ -230,7 +230,7 @@ facets:
         label: Access to mobility
         description: Access to mobility
       safety:
-        label: Safety & injuries
+        label: Safety
         description: Safety
       public-trust:
         label: Public trust & accountability
