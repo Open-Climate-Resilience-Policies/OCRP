@@ -40,7 +40,10 @@ jobs:
       
       - name: Validate frontmatter
         run: python3 scripts/validate_frontmatter.py
-          
+
+      - name: Build knowledge layer
+        run: python3 scripts/build_knowledge.py
+
       - name: Build with Jekyll
         run: bundle exec jekyll build --strict_front_matter
         env:

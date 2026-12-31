@@ -38,7 +38,7 @@
   <a href="#main-content" class="skip-link" data-pagefind-ignore>Skip to main content</a>
   <header data-pagefind-ignore>
     <div class="brand">
-      <img src="{{ '/assets/img/ocrap-logo.svg' | relative_url }}" alt="OCRaP Logo" class="brand-mark" width="180" height="48" loading="lazy">
+      <img src="{{ '/assets/img/ocrap-logo.svg' | relative_url }}" alt="OCRP logo" class="brand-mark" width="180" height="48" loading="lazy">
       <div class="brand-text">
         <div class="brand-name">{{ site.title }}</div>
         <div class="brand-acronym">OCRP</div>
@@ -47,7 +47,7 @@
     <div class="header-nav-row">
       <nav aria-label="Main navigation">
         <ul>
-          {% assign nav_items = "/|Home,/getting-started/|Getting Started,/policies/|Policy Library,/contribute/|Contribute,/resources/|Resources,/about/|About,/search/|Search" | split: "," %}
+          {% assign nav_items = "/|Home,/getting-started/|Getting Started,/policies/|Policy Library,/topics/|Topics,/ideas/|Ideas,/contribute/|Contribute,/resources/|Resources,/about/|About,/search/|Search" | split: "," %}
           {% assign current_url = page.url | replace: 'index.html', '' %}
           {% for nav_item in nav_items %}{% assign nav = nav_item | split: "|" %}
           <li><a href="{{ nav[0] | relative_url }}"{% if current_url == nav[0] %} aria-current="page"{% elsif is_policy == 'true' and nav[0] == '/policies/' %} aria-current="true"{% endif %}>{{ nav[1] }}</a></li>{% endfor %}

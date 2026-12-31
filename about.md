@@ -15,13 +15,13 @@ official_sources:
     accessed: "2025-12-27"
 ---
 
-# About OCRaP.net
+# About OCRP
 
 ## The Mission: Radical Competence
 
 We know what it looks like. We know what it sounds like.
 
-OCRaP.net started because looking at the state of climate legislation often makes us say, "Oh, crap."
+OCRP started because looking at the state of climate legislation often makes us say, "Oh, crap." The site keeps the domain ocrap.net because the name is memorable; the work is serious.
 
 We saw Climate Action Plans citing dead links. We saw zoning codes based on outdated science. We saw critical mandates diluted by "weasel words" until they meant nothing.
 

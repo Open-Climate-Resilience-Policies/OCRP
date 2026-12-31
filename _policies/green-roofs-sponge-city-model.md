@@ -33,6 +33,22 @@ implementation_level: "municipal"
 related_policies:
   - "cool-pavement"
   - "biodiversity-corridors-rewilding"
+taxonomy:
+  sectors:
+    - environment
+    - infrastructure
+  hazards:
+    - extreme-heat
+    - flooding
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - zoning-land-use
+  impacts:
+    - health
+    - climate-resilience
+    - safety
 ---
 
 ## Overview

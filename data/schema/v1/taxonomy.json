@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ocrap.net/api/v1/schema/taxonomy.json",
+  "title": "OCRP taxonomy v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "version",
+    "facets"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "version": {
+      "type": "integer"
+    },
+    "facets": {
+      "type": "object",
+      "required": [
+        "sectors",
+        "hazards",
+        "levels",
+        "instruments",
+        "impacts"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "label",
+          "terms"
+        ]
+      }
+    }
+  }
+}

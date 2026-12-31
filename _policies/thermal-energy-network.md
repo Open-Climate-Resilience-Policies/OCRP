@@ -41,6 +41,25 @@ implementation_level: municipal/state
 related_policies:
 - data-center-constraints
 - building-performance-standards
+taxonomy:
+  sectors:
+    - energy
+    - infrastructure
+  hazards:
+    - greenhouse-gas-emissions
+    - energy-security
+    - housing-affordability
+  levels:
+    - municipal
+    - state-provincial
+  instruments:
+    - subsidy-financing
+    - planning-target
+  impacts:
+    - affordability
+    - equity
+    - emissions-reduction
+    - energy-security
 ---
 ## Overview
 

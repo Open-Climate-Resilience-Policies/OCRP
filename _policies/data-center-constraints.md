@@ -45,6 +45,27 @@ improvements:
   - "Add a transparency regime: public dashboards, third-party audits, incident reporting, and enforcement steps."
   - "Add an explicit Community Benefits Agreement (CBA) requirement with a draft template appendix."
   - "Clarify decommissioning, e-waste handling, and financial assurance (bond) conditions."
+taxonomy:
+  sectors:
+    - infrastructure
+  hazards:
+    - drought
+    - air-quality
+    - energy-security
+    - noise
+    - governance-accountability
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - disclosure-reporting
+  impacts:
+    - health
+    - affordability
+    - climate-resilience
+    - energy-security
+    - public-trust
+    - water-security
 ---
 
 ## Overview

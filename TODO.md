@@ -28,14 +28,14 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
 8. **Run Docker Jekyll build (optional)** — **not-started**
    - Build site via `make build-docker` to validate `_site` without native Ruby toolchain.
 
-9. **Update taxonomy data for Jekyll** — **not-started**
-   - Move `src/data/taxonomy_index.json` to `_data/taxonomy_index.json` or update scripts accordingly.
+9. **Update taxonomy data for Jekyll** — **completed**
+   - Taxonomy now lives in `data/taxonomy.yaml` and feeds `_data/knowledge.json`, the policy API, and generated topic hubs via `scripts/build_knowledge.py`.
 
 10. **Add optional policy media include** — **not-started**
     - Add a `media` array to policy frontmatter plus a shared include that renders optional images/diagrams (with required alt text) so visual asides can be dropped into policies without layout churn.
 
-11. **Standardize metadata vocabulary** — **not-started**
-   - Align `policy_category`, `hazard_type`, and related tags with the hyphenated taxonomy used elsewhere; ensure each policy carries consistent `equity`/`cost` notes where prior reviews flagged gaps.
+11. **Standardize metadata vocabulary** — **completed**
+   - Every policy now has a canonical `taxonomy:` block with stable facet IDs. Legacy fields remain deprecated for compatibility; see `TAXONOMY.md`.
 
 12. **Embed equity & cost sections** — **not-started**
    - When policies reference affordability impacts (e.g., 15-minute city, balcony solar), add explicit equity/cost subsections or tags to maintain comparability across the library.

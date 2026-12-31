@@ -33,6 +33,22 @@ related_policies:
 improvements:
   - "Add `procurement_examples` and sample RFP language for circular procurement."
   - "Include `metrics` for lifecycle cost comparisons and enforcement roles."
+taxonomy:
+  sectors:
+    - governance
+  hazards:
+    - greenhouse-gas-emissions
+    - climate-resilience
+    - governance-accountability
+  levels:
+    - municipal
+  instruments:
+    - procurement
+    - disclosure-reporting
+  impacts:
+    - emissions-reduction
+    - climate-resilience
+    - public-trust
 ---
 
 ## Overview

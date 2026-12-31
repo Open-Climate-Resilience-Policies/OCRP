@@ -57,6 +57,22 @@ background_reading:
   note: Summarizes bidirectional charging architectures, standards, and resilience
     applications.
   accessed: '2025-12-28'
+taxonomy:
+  sectors:
+    - energy
+  hazards:
+    - greenhouse-gas-emissions
+    - energy-security
+  levels:
+    - municipal
+    - regional
+  instruments:
+    - pricing
+    - subsidy-financing
+  impacts:
+    - affordability
+    - emissions-reduction
+    - energy-security
 ---
 ## Overview
 

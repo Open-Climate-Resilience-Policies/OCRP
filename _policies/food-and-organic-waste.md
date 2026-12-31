@@ -38,6 +38,24 @@ improvements:
   - "Separate edible food recovery metrics from residual organics diversion metrics."
   - "Define generator thresholds, contamination limits, service levels, and enforcement ladders."
   - "Add procurement-ready specifications and contracting requirements for processors and haulers."
+taxonomy:
+  sectors:
+    - waste
+  hazards:
+    - greenhouse-gas-emissions
+    - waste-and-resources
+    - public-health
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - procurement
+  impacts:
+    - health
+    - equity
+    - emissions-reduction
+    - waste-reduction
+    - resource-efficiency
 ---
 ## Overview
 

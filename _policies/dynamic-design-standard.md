@@ -39,6 +39,21 @@ hazard_type:
 related_policies:
 - urban-heat-model
 - green-roofs-sponge-city-model
+taxonomy:
+  sectors:
+    - environment
+    - infrastructure
+  hazards:
+    - flooding
+    - climate-resilience
+  levels:
+    - regional
+  instruments:
+    - mandate-standard
+    - planning-target
+  impacts:
+    - climate-resilience
+    - safety
 ---
 # The Dynamic Design Standard Act
 *Also known as: The "Stationarity is Dead" Act*

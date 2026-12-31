@@ -23,6 +23,17 @@ jobs:
           ruby-version: '3.1.7'
           bundler-cache: true
 
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+
+      - name: Install Python dependencies
+        run: pip install pyyaml
+
+      - name: Build knowledge layer
+        run: python3 scripts/build_knowledge.py
+
       - name: Build Jekyll site
         run: |
           bundle exec jekyll build --strict_front_matter
@@ -258,7 +269,10 @@ jobs:
           python-version: '3.x'
 
       - name: Install Python deps
-        run: pip install requests pyyaml
+        run: pip install requests pyyaml jsonschema
+
+      - name: Install MCP server deps
+        run: pip install -r mcp/requirements.txt
 
       - name: Test the link checker and Consistency Guardian
         run: python3 -m unittest discover -s tests/scripts

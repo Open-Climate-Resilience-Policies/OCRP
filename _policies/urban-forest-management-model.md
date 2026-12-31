@@ -35,6 +35,25 @@ background_reading:
   - url: "https://efuf.org/"
     title: "European Forum on Urban Forestry"
     accessed: "2026-12-30"
+taxonomy:
+  sectors:
+    - land-use
+    - environment
+  hazards:
+    - extreme-heat
+    - flooding
+    - air-quality
+    - biodiversity-loss
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - planning-target
+  impacts:
+    - health
+    - climate-resilience
+    - biodiversity
+    - safety
 ---
 
 ## Overview
