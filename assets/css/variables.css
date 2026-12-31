@@ -85,3 +85,11 @@
   --color-warning-bg: #fff8e1;
   --color-warning-border: #d4a017;
 }
+
+@media (prefers-contrast: more) {
+  :root,
+  :root[data-theme="light"],
+  :root[data-theme="dark"] {
+    --color-border: var(--color-text-muted);
+  }
+}

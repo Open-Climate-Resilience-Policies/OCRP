@@ -20,9 +20,9 @@ official_sources:
   title: "Singapore PUB: Code of Practice on Surface Water Drainage, 7th edition, with amendments up to April 2025"
   accessed: '2026-12-30'
 background_reading:
-- url: https://knowledge4policy.ec.europa.eu/home_en
+- url: https://web.archive.org/web/20260910115357/https://knowledge4policy.ec.europa.eu/home_en
   title: "European Commission Knowledge for Policy \u2014 resilience and adaptation\
-    \ resources"
+    \ resources (archived)"
   accessed: '2025-12-27'
 - url: https://en.wikipedia.org/wiki/Climate_change_adaptation
   title: 'Wikipedia: Climate change adaptation'
