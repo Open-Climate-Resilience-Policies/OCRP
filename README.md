@@ -50,6 +50,7 @@ python -m unittest discover -s tests/scripts
 - `archive/` — Deprecated policies and backups
 - `evidence/` — Supporting research documents
 - `data/` — Auto-generated indices and metadata
+- `mcp/` — Read-only MCP server package for the knowledge API
 - `.github/` — GitHub Actions workflows (site build, accessibility tests, HTML checks, link check)
 
 **Full guide**: See [REPOSITORY_ORGANIZATION.md](REPOSITORY_ORGANIZATION.md)

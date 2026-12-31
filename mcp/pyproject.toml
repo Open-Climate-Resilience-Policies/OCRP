@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocrap-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for the Open Climate Resilience Policies knowledge API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.9,<3"]
+
+[project.scripts]
+ocrap-mcp = "ocrap_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ocrap_mcp*"]

@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "facets": {
+    "sectors": {
+      "label": "Sector",
+      "description": "Sector",
+      "terms": {
+        "environment": {
+          "id": "environment",
+          "label": "Environment",
+          "description": "Environment",
+          "url": "/topics/sectors/environment/",
+          "policies": [
+            "urban-heat"
+          ],
+          "count": 1
+        },
+        "health": {
+          "id": "health",
+          "label": "Health",
+          "description": "Health",
+          "url": "/topics/sectors/health/",
+          "policies": [
+            "urban-heat"
+          ],
+          "count": 1
+        },
+        "energy": {
+          "id": "energy",
+          "label": "Energy",
+          "description": "Energy",
+          "url": "/topics/sectors/energy/",
+          "policies": [
+            "solar-parking"
+          ],
+          "count": 1
+        },
+        "transport": {
+          "id": "transport",
+          "label": "Transport",
+          "description": "Transport",
+          "url": "/topics/sectors/transport/",
+          "policies": [
+            "solar-parking"
+          ],
+          "count": 1
+        }
+      }
+    },
+    "hazards": {
+      "label": "Hazard",
+      "description": "Hazard",
+      "terms": {
+        "extreme-heat": {
+          "id": "extreme-heat",
+          "label": "Extreme heat",
+          "description": "Extreme heat",
+          "url": "/topics/hazards/extreme-heat/",
+          "policies": [
+            "urban-heat",
+            "solar-parking"
+          ],
+          "count": 2
+        },
+        "greenhouse-gas-emissions": {
+          "id": "greenhouse-gas-emissions",
+          "label": "Greenhouse gas emissions",
+          "description": "Emissions",
+          "url": "/topics/hazards/greenhouse-gas-emissions/",
+          "policies": [
+            "solar-parking"
+          ],
+          "count": 1
+        }
+      }
+    },
+    "levels": {
+      "label": "Level",
+      "description": "Level",
+      "terms": {}
+    },
+    "instruments": {
+      "label": "Instrument",
+      "description": "Instrument",
+      "terms": {}
+    },
+    "impacts": {
+      "label": "Impact",
+      "description": "Impact",
+      "terms": {}
+    }
+  }
+}
