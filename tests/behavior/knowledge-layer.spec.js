@@ -65,3 +65,18 @@ test.describe('Policy knowledge layer', () => {
     await expect(page.locator('main')).toContainText(ideaTitle);
   });
 });
+
+test.describe('Policy media', () => {
+  test('BDD-014: policy media shows its text alternative, caption, and loads', async ({ page }) => {
+    await page.goto('/policies/urban-heat-model/', { waitUntil: 'load' });
+
+    const media = page.locator('.policy-media').first();
+    await expect(media).toBeVisible();
+    const image = media.locator('img');
+    await expect(image).toHaveAttribute('alt', /city skyline with trees/i);
+    await expect(media.locator('figcaption')).toContainText('Illustrative graphic of urban green infrastructure');
+
+    await image.scrollIntoViewIfNeeded();
+    await expect.poll(() => image.evaluate((element) => element.naturalWidth)).toBeGreaterThan(0);
+  });
+});

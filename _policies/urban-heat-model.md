@@ -51,6 +51,12 @@ taxonomy:
   impacts:
     - health
     - climate-resilience
+media:
+  - url: /assets/img/hero-urban-green.svg
+    alt: "Illustration of a city skyline with trees and green space"
+    caption: "Illustrative graphic of urban green infrastructure."
+    width: 800
+    height: 300
 ---
 # Urban Heat Island Mitigation Model Policy
 

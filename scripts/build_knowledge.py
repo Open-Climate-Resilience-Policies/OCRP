@@ -63,6 +63,49 @@ def read_markdown(path):
     return fm, body
 
 
+def validate_media(slug, fm, errors):
+    """Validate optional policy media and its explicit alt-text decision."""
+    media = fm.get('media')
+    if media is None:
+        return []
+    if not isinstance(media, list):
+        errors.append(f'{slug}: media must be a list')
+        return []
+    placeholders = {
+        'alt', 'image', 'photo', 'picture', 'graphic', 'diagram',
+        'thumbnail', 'tbd', 'todo', 'null', 'undefined', 'decorative', 'spacer',
+    }
+    for index, item in enumerate(media):
+        prefix = f'{slug}: media[{index}]'
+        if not isinstance(item, dict):
+            errors.append(f'{prefix} must be an object')
+            continue
+        url = item.get('url')
+        if not isinstance(url, str) or not url.strip():
+            errors.append(f'{prefix}.url is required')
+        if 'alt' not in item:
+            errors.append(
+                f'{prefix}.alt is required even for decorative images: use alt: "" to make the decorative decision explicit'
+            )
+        elif not isinstance(item.get('alt'), str):
+            errors.append(f'{prefix}.alt must be a string')
+        else:
+            alt = item['alt'].strip()
+            if alt.lower() in placeholders:
+                errors.append(f'{prefix}.alt is a placeholder or missing; describe the image or use alt: "" if it is decorative')
+            if isinstance(url, str) and url and alt.lower() == Path(url).name.lower():
+                errors.append(f'{prefix}.alt must not repeat the filename')
+        for field in ('caption', 'credit', 'description'):
+            if field in item and not isinstance(item[field], str):
+                errors.append(f'{prefix}.{field} must be a string')
+        for field in ('width', 'height'):
+            if field in item and (
+                not isinstance(item[field], int) or isinstance(item[field], bool) or item[field] <= 0
+            ):
+                errors.append(f'{prefix}.{field} must be a positive integer')
+    return media
+
+
 def load_policies(taxonomy, policy_dir=POLICY_DIR, strict=True):
     terms = {facet: set(taxonomy['facets'][facet]['terms']) for facet in FACETS}
     policies = {}
@@ -101,6 +144,7 @@ def load_policies(taxonomy, policy_dir=POLICY_DIR, strict=True):
             errors.append(f'{slug}: duplicate related_policies values')
         if slug in related:
             errors.append(f'{slug}: related_policies contains itself')
+        validate_media(slug, fm, errors)
         policies[slug] = {
             'slug': slug,
             'file': path,
@@ -108,6 +152,7 @@ def load_policies(taxonomy, policy_dir=POLICY_DIR, strict=True):
             'body': body,
             'taxonomy': normalized,
             'related_policies': related,
+            'media': fm.get('media') or [],
         }
     for slug, policy in policies.items():
         for related in policy['related_policies']:
@@ -323,6 +368,7 @@ def build_policy_data(policies, terms, related):
             'related_all': related[slug],
             'official_source_count': len(fm.get('official_sources') or []),
             'background_reading_count': len(fm.get('background_reading') or []),
+            'media_count': len(fm.get('media') or []),
             'date': str(fm.get('date', '')),
             'jurisdiction': fm.get('jurisdiction', ''),
         }
@@ -361,6 +407,7 @@ def api_policy_record(policy, terms, related, taxonomy):
         'related_policies': related[slug],
         'official_sources': sources,
         'background_reading': background,
+        'media': fm.get('media') or [],
         'content_markdown': policy['body'],
         'license': 'CC BY 4.0',
         'attribution': 'Open Climate Resilience Policies (OCRP)',

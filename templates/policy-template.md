@@ -6,6 +6,17 @@ published: false
 template: true
 summary: "Template file for creating new policy documents. This file should not be listed in the public index."
 improvements: []
+
+# Optional media. Every item needs a url and an explicit alt decision:
+# use alt: "" only for a decorative image; otherwise describe its content/purpose.
+# media:
+#   - url: /assets/images/example.png
+#     alt: "Short description of the image content or purpose"
+#     caption: "Optional visible caption"
+#     credit: "Optional visible credit"
+#     description: "Optional detailed equivalent for a chart or diagram"
+#     width: 1200
+#     height: 630
 ---
 
 ## Overview
