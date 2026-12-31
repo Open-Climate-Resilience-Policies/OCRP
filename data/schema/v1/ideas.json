@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ocrap.net/api/v1/schema/ideas.json",
+  "title": "OCRP ideas v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "count",
+    "ideas"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ideas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "url",
+          "status"
+        ]
+      }
+    }
+  }
+}

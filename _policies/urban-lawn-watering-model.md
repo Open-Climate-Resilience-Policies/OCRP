@@ -29,6 +29,20 @@ background_reading:
 - url: https://en.wikipedia.org/wiki/Water_conservation
   title: 'Wikipedia: Water conservation'
   accessed: '2025-12-28'
+taxonomy:
+  sectors:
+    - water
+    - environment
+  hazards:
+    - drought
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - pricing
+  impacts:
+    - climate-resilience
+    - water-security
 ---
 ## Overview
 

@@ -43,6 +43,23 @@ improvements:
   - "Add measurable targets (e.g., km of corridor, % canopy cover) for implementation."
   - "Include maintenance cost estimates and responsible department (parks/transport)."
   - "Note monitoring metrics (pollinator counts, water temperature) for each pilot."
+taxonomy:
+  sectors:
+    - environment
+  hazards:
+    - extreme-heat
+    - flooding
+    - biodiversity-loss
+  levels:
+    - municipal
+  instruments:
+    - zoning-land-use
+    - planning-target
+  impacts:
+    - health
+    - climate-resilience
+    - biodiversity
+    - safety
 ---
 
 ## Overview

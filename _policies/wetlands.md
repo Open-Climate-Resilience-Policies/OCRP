@@ -18,7 +18,27 @@ official_sources:
   - title: "New Zealand Biosecurity Act 1993"
     url: "https://www.legislation.govt.nz/act/public/1993/95/en/latest/"
 related_policies:
-  - "Biodiversity Corridors & Rewilding Mandate"
+  - biodiversity-corridors-rewilding
+taxonomy:
+  sectors:
+    - water
+    - land-use
+    - environment
+  hazards:
+    - flooding
+    - biodiversity-loss
+    - climate-resilience
+  levels:
+    - municipal
+    - regional
+    - national
+  instruments:
+    - mandate-standard
+    - planning-target
+  impacts:
+    - climate-resilience
+    - biodiversity
+    - safety
 ---
 
 ## Purpose

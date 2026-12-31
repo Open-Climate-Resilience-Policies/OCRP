@@ -22,6 +22,9 @@ collections:
   policies:
     output: true
     permalink: /policies/:name/
+  ideas:
+    output: true
+    permalink: /ideas/:name/
 
 # Exclude from processing
 exclude:

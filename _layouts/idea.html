@@ -1,0 +1,64 @@
+---
+layout: default
+---
+
+<article class="policy-content idea-content">
+  <p class="idea-banner" role="note"><strong>Idea, not adopted policy.</strong> This page records a proposal for discussion. It is not legal advice and has not been verified as a policy.</p>
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.summary %}<p class="policy-summary"><strong>{{ page.summary | escape }}</strong></p>{% endif %}
+  <div class="policy-metadata">
+    <div><strong>Status:</strong> {{ page.status | capitalize }}</div>
+    {% if page.created %}<div><strong>Created:</strong> {{ page.created | date: "%B %d, %Y" }}</div>{% endif %}
+    {% if page.updated %}<div><strong>Updated:</strong> {{ page.updated | date: "%B %d, %Y" }}</div>{% endif %}
+  </div>
+
+  {% if page.taxonomy and site.data.knowledge %}
+  <div class="policy-taxonomy" role="group" aria-label="Idea topics">
+    {% assign facet_names = "sectors,hazards,levels,instruments,impacts" | split: "," %}
+    {% for facet in facet_names %}
+      {% assign values = page.taxonomy[facet] %}
+      {% if values and values.size > 0 %}
+        {% assign facet_data = site.data.knowledge.facets[facet] %}
+        <div class="policy-taxonomy-group">
+          <span class="policy-taxonomy-label">{{ facet_data.label }}:</span>
+          {% for term_id in values %}{% assign term = facet_data.terms[term_id] %}
+            <a class="taxonomy-tag" href="{{ term.url | relative_url }}">{{ term.label | escape }}</a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="policy-body">
+    {{ content }}
+  </div>
+
+  {% if page.related_policies and page.related_policies.size > 0 %}
+  <h2>Related policies</h2>
+  <ul>
+    {% for slug in page.related_policies %}{% assign policy = site.policies | where: "slug", slug | first %}{% if policy %}
+    <li><a href="{{ policy.url | relative_url }}">{{ policy.title | escape }}</a></li>
+    {% endif %}{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if page.sources and page.sources.size > 0 %}
+  <h2>Sources and evidence</h2>
+  <ul>
+    {% for source in page.sources %}<li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if page.discussion_url or page.issue_url %}
+  <h2>Discuss</h2>
+  <ul>
+    {% if page.discussion_url %}<li><a href="{{ page.discussion_url | escape }}">GitHub Discussion</a></li>{% endif %}
+    {% if page.issue_url %}<li><a href="{{ page.issue_url | escape }}">GitHub Issue</a></li>{% endif %}
+  </ul>
+  {% endif %}
+
+  <div class="policy-footer">
+    <a href="{{ '/ideas/' | relative_url }}" class="back-link">← Back to Ideas</a>
+  </div>
+</article>

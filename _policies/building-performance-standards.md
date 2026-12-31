@@ -56,6 +56,21 @@ improvements:
 - Add quick-reference metrics (EUI, emissions intensity, target years).
 - Clarify enforcement authority, compliance cycles, and penalties.
 - Strengthen global case study sourcing with primary references.
+taxonomy:
+  sectors:
+    - energy
+  hazards:
+    - greenhouse-gas-emissions
+    - energy-security
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - disclosure-reporting
+  impacts:
+    - affordability
+    - emissions-reduction
+    - energy-security
 ---
 ## Overview
 

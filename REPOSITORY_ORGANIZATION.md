@@ -31,7 +31,8 @@ scripts/
 ├── validate_frontmatter.py      YAML validation
 ├── find_broken_links.py         URL scanner for the sources and policy text
 ├── detect_redundancy.py         Policy overlap detection
-├── build_taxonomy.py            Taxonomy generation
+├── build_knowledge.py           Taxonomy, graph, topic and API generation
+├── build_taxonomy.py            Backward-compatible entry point
 ├── apply_wayback_replacements.py Dead link archiving
 ├── requirements.txt             Python dependencies
 ├── README.md                    Usage guide
@@ -221,7 +222,7 @@ data/
 **Key Principle**:
 - Auto-generated from policies (don't edit manually)
 - Used by policy-engine.js for filtering/display
-- Regenerate after policy changes: `python scripts/build_taxonomy.py`
+- Regenerate after policy changes: `python scripts/build_knowledge.py`
 
 ---
 
