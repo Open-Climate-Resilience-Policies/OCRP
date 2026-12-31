@@ -18,6 +18,7 @@ Each behavior must be:
 | BDD-005 | As a keyboard user, I land on the first policy after changing page so I do not lose my place. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-005`) | Pilot |
 | BDD-006 | As a keyboard user, I can press Escape to close the Policy Assistant and its hint so it does not cover the page. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-006`) | Pilot |
 | BDD-007 | As a visitor, I can tell primary sources from background reading so I can judge what a policy is based on. | `features/view-policy-details.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-007`) | Pilot |
+| BDD-008 | As a visitor using light or dark mode, I can read search results with sufficient contrast. | `features/search-policies.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-008`) | Pilot |
 
 ## Traceability Rules
 
@@ -31,8 +32,8 @@ Each behavior must be:
 ## Scope for Current Pilot
 
 - Search journey: `/search/`
+- Search theme contrast: `/search/?q=climate` in light and dark mode
 - Policy detail journey: `/policies/` -> specific policy page
 - Interactive library journey: `/policies/` pagination controls
 - Privacy: policy pages, with the Policy Assistant open
 - Keyboard use: library pagination and the Policy Assistant
-

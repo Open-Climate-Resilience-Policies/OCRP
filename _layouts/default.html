@@ -35,8 +35,8 @@
   <meta name="theme-color" content="#0b6e4f">
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-  <header>
+  <a href="#main-content" class="skip-link" data-pagefind-ignore>Skip to main content</a>
+  <header data-pagefind-ignore>
     <div class="brand">
       <img src="{{ '/assets/img/ocrap-logo.svg' | relative_url }}" alt="OCRaP Logo" class="brand-mark" width="180" height="48" loading="lazy">
       <div class="brand-text">
@@ -81,7 +81,7 @@
       | replace: ' role="doc-endnote"', '' }}
   </main>
 
-  <footer>
+  <footer data-pagefind-ignore>
     <div class="ai-disclosure" role="note" aria-label="AI content disclosure">
       <p><span role="img" aria-label="Warning">⚠️</span> <strong>AI-Assisted Content:</strong> Much of the policy text in this library was drafted or normalised with AI assistance. Links to sources are checked automatically, but the match between claims and sources is not. Errors may remain. If you spot a problem, please <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/issues/new?labels=content-error&amp;template=content_error.md&amp;title=Content+error%3A+" target="_blank" rel="noopener">report it via GitHub Issues</a>. <a href="{{ '/about/#quality-assurance' | relative_url }}">Learn about our QA process →</a></p>
     </div>

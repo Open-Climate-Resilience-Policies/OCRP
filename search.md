@@ -8,7 +8,7 @@ permalink: /search/
 # Search {#search-heading}
 
 <noscript>
-  <div style="padding: 1rem; border: 2px solid #856404; background-color: #fff3cd; color: #856404; margin-bottom: 1rem; border-radius: 4px;" role="alert">
+  <div class="search-alert" role="alert">
     <strong>JavaScript is disabled.</strong> The search feature operates locally in your browser and requires JavaScript. You can still navigate all policies sequentially in the <a href="{{ '/policies/' | relative_url }}">Policy Library</a>.
   </div>
 </noscript>
@@ -18,20 +18,54 @@ permalink: /search/
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>
   window.addEventListener('DOMContentLoaded', (event) => {
+    const container = document.getElementById('search');
+    const queryFromLocation = () => new URLSearchParams(window.location.search).get('q') || '';
+
+    function updateUrl(query) {
+      const url = new URL(window.location.href);
+      const term = query.trim();
+      if (term) {
+        url.searchParams.set('q', term);
+      } else {
+        url.searchParams.delete('q');
+      }
+      window.history.replaceState(null, '', url.toString());
+    }
+
     try {
       if (typeof PagefindUI !== 'undefined') {
-        new PagefindUI({ 
-          element: "#search", 
-          showSubResults: true,
+        const search = new PagefindUI({
+          element: "#search",
+          showSubResults: false,
           showImages: false
+        });
+
+        const initialQuery = queryFromLocation();
+        if (initialQuery) {
+          search.triggerSearch(initialQuery);
+        }
+
+        // Keep the query in the URL, so a search can be shared or reloaded.
+        let urlTimer;
+        container.addEventListener('input', (event) => {
+          if (!event.target.matches('.pagefind-ui__search-input')) return;
+          window.clearTimeout(urlTimer);
+          urlTimer = window.setTimeout(() => updateUrl(event.target.value), 150);
+        });
+        container.addEventListener('click', (event) => {
+          if (event.target.closest('.pagefind-ui__search-clear')) updateUrl('');
+        });
+
+        window.addEventListener('popstate', () => {
+          search.triggerSearch(queryFromLocation());
         });
       } else {
         throw new Error("PagefindUI script did not load.");
       }
     } catch (e) {
       console.error("Pagefind initialization failed", e);
-      document.getElementById("search").innerHTML = 
-        `<div style="padding: 1rem; border: 2px solid #721c24; background-color: #f8d7da; color: #721c24; margin-bottom: 1rem; border-radius: 4px;" role="alert">
+      container.innerHTML =
+        `<div class="search-alert" role="alert">
            Search failed to load. Please verify your network connection and try again later.
          </div>`;
     }
@@ -42,17 +76,50 @@ permalink: /search/
 <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
 
 <style>
-/* Base overrides for Pagefind UI to match AGENTS.md accessibility rules */
+/* Pagefind ships light-only colors. Map its variables to the site tokens so
+   every theme, including an explicit light/dark override, is readable. */
+#search {
+  --pagefind-ui-primary: var(--color-primary);
+  --pagefind-ui-text: var(--color-text);
+  --pagefind-ui-background: var(--color-bg-light);
+  --pagefind-ui-border: var(--color-border);
+  --pagefind-ui-tag: var(--color-bg-secondary);
+  --pagefind-ui-font: inherit;
+}
+
 .search-container {
     margin-top: 2rem;
     margin-bottom: 4rem;
 }
-.pagefind-ui__search-input {
-    border: 2px solid var(--border-color, #ccc);
+#search .pagefind-ui__search-input {
+    color: var(--color-text);
+    border: 2px solid var(--color-text-muted);
     border-radius: 4px;
 }
-.pagefind-ui__search-input:focus {
-    outline: 3px solid var(--focus-color, #0b6e4f);
+#search .pagefind-ui__search-input::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+}
+#search .pagefind-ui__search-input:focus {
+    outline: 3px solid var(--color-primary);
     outline-offset: 2px;
+}
+#search .pagefind-ui__search-clear {
+    color: var(--color-text);
+}
+#search .pagefind-ui__result-excerpt mark {
+    background: var(--color-warning-bg);
+    color: var(--color-text);
+}
+#search .pagefind-ui__filter-checkbox {
+    border-color: var(--color-text-muted);
+}
+.search-alert {
+    padding: 1rem;
+    border: 2px solid var(--color-warning-border);
+    background-color: var(--color-warning-bg);
+    color: var(--color-text);
+    margin-bottom: 1rem;
+    border-radius: 4px;
 }
 </style>
