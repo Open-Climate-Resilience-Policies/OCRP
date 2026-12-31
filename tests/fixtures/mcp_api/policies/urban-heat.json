@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "urban-heat",
+  "slug": "urban-heat",
+  "title": "Urban Heat Test Policy",
+  "url": "/policies/urban-heat/",
+  "canonical_url": "https://ocrap.net/policies/urban-heat/",
+  "summary": "A test policy for reducing urban heat with cool roofs and trees.",
+  "status": "Published",
+  "type": "generic-policy",
+  "jurisdiction": "",
+  "date": "2026-12-31",
+  "keywords": [
+    "urban heat",
+    "cool roofs",
+    "tree canopy"
+  ],
+  "taxonomy": {
+    "sectors": [
+      "environment",
+      "health"
+    ],
+    "hazards": [
+      "extreme-heat"
+    ],
+    "levels": [
+      "municipal"
+    ],
+    "instruments": [
+      "mandate-standard"
+    ],
+    "impacts": [
+      "health",
+      "climate-resilience"
+    ]
+  },
+  "tags": [
+    {
+      "facet": "sectors",
+      "id": "environment",
+      "label": "Environment",
+      "url": "/topics/sectors/environment/"
+    },
+    {
+      "facet": "sectors",
+      "id": "health",
+      "label": "Health",
+      "url": "/topics/sectors/health/"
+    },
+    {
+      "facet": "hazards",
+      "id": "extreme-heat",
+      "label": "Extreme heat",
+      "url": "/topics/hazards/extreme-heat/"
+    },
+    {
+      "facet": "levels",
+      "id": "municipal",
+      "label": "Municipal",
+      "url": "/topics/levels/municipal/"
+    },
+    {
+      "facet": "instruments",
+      "id": "mandate-standard",
+      "label": "Mandate standard",
+      "url": "/topics/instruments/mandate-standard/"
+    },
+    {
+      "facet": "impacts",
+      "id": "health",
+      "label": "Health",
+      "url": "/topics/impacts/health/"
+    },
+    {
+      "facet": "impacts",
+      "id": "climate-resilience",
+      "label": "Climate resilience",
+      "url": "/topics/impacts/climate-resilience/"
+    }
+  ],
+  "related_policies": [
+    {
+      "slug": "solar-parking",
+      "title": "Solar Parking Test Policy",
+      "url": "/policies/solar-parking/",
+      "summary": "Solar canopies over parking lots.",
+      "score": 20.0,
+      "reasons": [
+        "Shared hazard: Extreme heat"
+      ],
+      "explicit": false
+    }
+  ],
+  "official_sources": [
+    {
+      "url": "https://example.org/source",
+      "title": "Example source"
+    }
+  ],
+  "background_reading": [],
+  "content_markdown": "## Policy\n\nCities shall install cool roofs and plant trees to reduce extreme heat. Cool roofs lower rooftop temperatures. Monitoring shall be public.\n",
+  "license": "CC BY 4.0",
+  "attribution": "Open Climate Resilience Policies (OCRP)",
+  "disclaimer": "Model policy, not legal advice. Verify sources and adapt to local law."
+}

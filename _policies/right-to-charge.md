@@ -46,6 +46,25 @@ official_sources:
   - url: "https://www.ul.com/services/e-bikes-certificationevaluating-and-testing-ul-2849"
     title: "UL Solutions — UL 2849 certification overview (e-bike electrical systems safety)"
     accessed: "2025-12-28"
+taxonomy:
+  sectors:
+    - buildings
+    - transport
+  hazards:
+    - greenhouse-gas-emissions
+    - safety
+    - housing-affordability
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - zoning-land-use
+  impacts:
+    - health
+    - affordability
+    - equity
+    - emissions-reduction
+    - safety
 ---
 
 ## Overview

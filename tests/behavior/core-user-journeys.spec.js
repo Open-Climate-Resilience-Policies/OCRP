@@ -13,6 +13,81 @@ test.describe('Core user journeys (BDD pilot)', () => {
     await expect(page.locator('.pagefind-ui__result').first()).toBeVisible({ timeout: 15000 });
   });
 
+  test('BDD-001: a search query can be shared in the URL', async ({ page }) => {
+    await page.goto('/search/?q=climate', { waitUntil: 'load' });
+
+    const searchInput = page.locator('.pagefind-ui__search-input');
+    await expect(searchInput).toHaveValue('climate');
+    await expect(page.locator('.pagefind-ui__result').first()).toBeVisible({ timeout: 15000 });
+
+    const resultPaths = await page.locator('.pagefind-ui__result-link').evaluateAll(
+      links => links.map(link => new URL(link.href, window.location.href).pathname)
+    );
+    expect(resultPaths.length).toBeGreaterThan(0);
+    for (const resultPath of resultPaths) {
+      expect(resultPath).toMatch(/^\/policies\//);
+    }
+
+    const firstResult = await page.locator('.pagefind-ui__result').first().innerText();
+    expect(firstResult).not.toContain('main content');
+  });
+
+  test('BDD-001: typing updates the search URL and clearing removes it', async ({ page }) => {
+    await page.goto('/search/', { waitUntil: 'load' });
+
+    const searchInput = page.locator('.pagefind-ui__search-input');
+    await searchInput.fill('solar');
+    await expect(page).toHaveURL(/[?&]q=solar\b/);
+    await expect(page.locator('.pagefind-ui__result').first()).toBeVisible({ timeout: 15000 });
+
+    await page.locator('.pagefind-ui__search-clear').click();
+    await expect(searchInput).toHaveValue('');
+    await expect(page).not.toHaveURL(/[?&]q=/);
+  });
+
+  test('BDD-008: search results remain readable in light and dark mode', async ({ page }) => {
+    for (const theme of ['light', 'dark']) {
+      await page.emulateMedia({ colorScheme: theme });
+      await page.goto('/search/?q=climate', { waitUntil: 'load' });
+      await expect(page.locator('.pagefind-ui__result').first()).toBeVisible({ timeout: 15000 });
+
+      const contrasts = await page.evaluate(() => {
+        const parse = (value) => {
+          const match = value.match(/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)/);
+          return match ? match.slice(1, 4).map(Number) : null;
+        };
+        const luminance = (rgb) => {
+          const [r, g, b] = rgb.map((channel) => {
+            const value = channel / 255;
+            return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+          });
+          return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+        };
+        const ratio = (foreground, background) => {
+          const light = Math.max(luminance(foreground), luminance(background));
+          const dark = Math.min(luminance(foreground), luminance(background));
+          return (light + 0.05) / (dark + 0.05);
+        };
+        const background = parse(getComputedStyle(document.body).backgroundColor);
+        const selectors = [
+          '.pagefind-ui__result-link',
+          '.pagefind-ui__result-excerpt',
+          '.pagefind-ui__search-input',
+          '.pagefind-ui__search-clear'
+        ];
+        return selectors.map((selector) => {
+          const element = document.querySelector(selector);
+          const foreground = parse(getComputedStyle(element).color);
+          return { selector, ratio: ratio(foreground, background) };
+        });
+      });
+
+      for (const { selector, ratio } of contrasts) {
+        expect(ratio, `${selector} contrast in ${theme} mode`).toBeGreaterThanOrEqual(4.5);
+      }
+    }
+  });
+
   test('BDD-002: policy detail is reachable from policy library', async ({ page }) => {
     await page.goto('/policies/', { waitUntil: 'load' });
 

@@ -97,8 +97,12 @@ test.describe('WCAG 2.2 AA Accessibility Deep Crawl', () => {
         await page.emulateMedia({ colorScheme: theme });
 
         // Navigate
-        const fullUrl = `${baseURL}${pageUrl}`;
+        const targetUrl = pageUrl === '/search/' ? '/search/?q=climate' : pageUrl;
+        const fullUrl = `${baseURL}${targetUrl}`;
         await page.goto(fullUrl, { waitUntil: 'load' });
+        if (pageUrl === '/search/') {
+          await page.locator('.pagefind-ui__result').first().waitFor({ timeout: 15000 });
+        }
 
         // Inject Axe-core
         await injectAxe(page);
@@ -112,10 +116,14 @@ test.describe('WCAG 2.2 AA Accessibility Deep Crawl', () => {
       });
     }
 
-    test(`Reflow Test: ${pageUrl || '/'} at ${REFLOW_WIDTH}px`, async ({ page, isMobile }) => {
-      test.skip(isMobile, 'The width is set here, so one project is enough');
-      await page.setViewportSize({ width: REFLOW_WIDTH, height: 640 });
-      await page.goto(`${baseURL}${pageUrl}`, { waitUntil: 'load' });
+      test(`Reflow Test: ${pageUrl || '/'} at ${REFLOW_WIDTH}px`, async ({ page, isMobile }) => {
+        test.skip(isMobile, 'The width is set here, so one project is enough');
+        await page.setViewportSize({ width: REFLOW_WIDTH, height: 640 });
+        const targetUrl = pageUrl === '/search/' ? '/search/?q=climate' : pageUrl;
+        await page.goto(`${baseURL}${targetUrl}`, { waitUntil: 'load' });
+        if (pageUrl === '/search/') {
+          await page.locator('.pagefind-ui__result').first().waitFor({ timeout: 15000 });
+        }
 
       const overflow = await page.evaluate((width) => {
         const pageWidth = document.documentElement.scrollWidth;

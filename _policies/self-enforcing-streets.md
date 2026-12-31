@@ -28,6 +28,20 @@ background_reading:
   - url: https://en.wikipedia.org/wiki/Traffic_calming
     title: 'Wikipedia: Traffic calming'
     accessed: '2025-12-28'
+taxonomy:
+  sectors:
+    - transport
+    - health
+  hazards:
+    - safety
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - planning-target
+  impacts:
+    - health
+    - safety
 ---
 
 # The Self-Enforcing Street Design Code

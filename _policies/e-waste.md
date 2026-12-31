@@ -31,6 +31,21 @@ improvements:
   - "Add `legal_references` for landfill bans and retailer take-back obligations."
   - "Include `metrics` (tonnage diverted, repair-fund revenue) and targets."
   - "Document data-destruction and privacy protocols for collected devices."
+taxonomy:
+  sectors:
+    - waste
+    - governance
+  hazards:
+    - waste-and-resources
+  levels:
+    - municipal
+    - state-provincial
+  instruments:
+    - mandate-standard
+    - disclosure-reporting
+  impacts:
+    - waste-reduction
+    - resource-efficiency
 ---
 
 

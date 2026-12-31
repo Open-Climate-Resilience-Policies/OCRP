@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "count": 1,
+  "ideas": [
+    {
+      "schema_version": "1.0",
+      "id": "cool-roof-pilot",
+      "slug": "cool-roof-pilot",
+      "title": "Cool roof pilot",
+      "url": "/ideas/cool-roof-pilot/",
+      "canonical_url": "https://ocrap.net/ideas/cool-roof-pilot/",
+      "status": "exploring",
+      "summary": "Try cool roofs on public buildings.",
+      "problem": "Public roofs are hot.",
+      "proposed_action": "Pilot reflective roofs and publish monitoring.",
+      "related_policies": [
+        "urban-heat"
+      ],
+      "taxonomy": {
+        "sectors": [
+          "environment"
+        ],
+        "hazards": [
+          "extreme-heat"
+        ],
+        "levels": [
+          "municipal"
+        ],
+        "instruments": [
+          "mandate-standard"
+        ],
+        "impacts": [
+          "health"
+        ]
+      },
+      "sources": [],
+      "discussion_url": "",
+      "issue_url": "",
+      "owner": "",
+      "created": "2026-12-31",
+      "updated": "2026-12-31",
+      "content_markdown": "## Origin\n\nA test idea.\n"
+    }
+  ]
+}

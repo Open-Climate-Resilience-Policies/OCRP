@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "nodes": [
+    {
+      "id": "policy:urban-heat",
+      "type": "policy",
+      "label": "Urban Heat Test Policy"
+    },
+    {
+      "id": "policy:solar-parking",
+      "type": "policy",
+      "label": "Solar Parking Test Policy"
+    }
+  ],
+  "edges": [
+    {
+      "source": "policy:urban-heat",
+      "target": "policy:solar-parking",
+      "type": "related_to",
+      "weight": 20.0,
+      "reasons": [
+        "Shared hazard: Extreme heat"
+      ],
+      "explicit": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+---
+layout: default
+title: Ideas
+summary: Policy ideas and proposals being explored by the OCRP community, with links to related policies and topics.
+permalink: /ideas/
+---
+
+<h1>Policy Ideas</h1>
+
+<p>These are ideas and proposals being explored by the OCRP community. They are <strong>not adopted policy or legal advice</strong>. Ideas link to the policies they could improve and to the topics they address.</p>
+
+{% if site.ideas and site.ideas.size > 0 %}
+<ul class="idea-list">
+  {% assign ideas = site.ideas | sort: 'title' %}
+  {% for idea in ideas %}
+  <li class="idea-list-item">
+    <h2><a href="{{ idea.url | relative_url }}">{{ idea.title | escape }}</a></h2>
+    <p><strong>Status:</strong> {{ idea.status | default: "seed" | capitalize }}</p>
+    {% if idea.summary %}<p>{{ idea.summary | escape }}</p>{% endif %}
+    {% if idea.related_policies and idea.related_policies.size > 0 %}
+    <p class="idea-related"><strong>Related policies:</strong>
+      {% for slug in idea.related_policies %}{% assign policy = site.policies | where: "slug", slug | first %}{% if policy %}<a href="{{ policy.url | relative_url }}">{{ policy.title | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}
+    </p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No ideas have been recorded yet. Start a conversation in <a href="https://github.com/Open-Climate-Resilience-Policies/OCRP/discussions">GitHub Discussions</a> or open an issue.</p>
+{% endif %}

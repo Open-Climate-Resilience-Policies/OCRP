@@ -47,6 +47,24 @@ background_reading:
   note: Overview of permeable pavement materials, installation practices, and hydrologic
     performance considerations.
   accessed: '2025-12-28'
+taxonomy:
+  sectors:
+    - health
+    - infrastructure
+  hazards:
+    - extreme-heat
+    - flooding
+    - public-health
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - procurement
+  impacts:
+    - health
+    - equity
+    - climate-resilience
+    - safety
 ---
 ## Overview
 

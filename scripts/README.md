@@ -8,7 +8,10 @@ scripts/
 ├── validate_frontmatter.py          # YAML validation
 ├── find_broken_links.py             # Scan URLs in the sources and policy text
 ├── detect_redundancy.py             # Find policy overlap
-├── build_taxonomy.py                # Generate policy taxonomy
+├── build_knowledge.py               # Generate taxonomy, graph, topic hubs and API
+├── build_taxonomy.py                # Backward-compatible entry point
+├── migrate_taxonomy.py              # Add canonical taxonomy blocks to policy frontmatter
+├── validate_registry.py             # Validate taxonomy IDs and relationships
 ├── apply_wayback_replacements.py    # Auto-archive dead links
 ├── requirements.txt                 # Python dependencies
 ├── README.md                        # This file

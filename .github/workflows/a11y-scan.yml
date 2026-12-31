@@ -39,6 +39,8 @@ jobs:
             https://ocrap.net/policies/
             https://ocrap.net/about/
             https://ocrap.net/contribute/
+            https://ocrap.net/search/
+            https://ocrap.net/search/?q=climate
             https://ocrap.net/policies/solar-parking/
           repository: Open-Climate-Resilience-Policies/OCRP
           token: ${{ secrets.GH_TOKEN }}

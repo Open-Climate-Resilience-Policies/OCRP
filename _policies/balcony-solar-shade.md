@@ -44,6 +44,25 @@ improvements:
 - "Map utility notification timelines to jurisdictional interconnection rules (15\u2013\
   30 day target)."
 - Include cost/equity notes for low-income tenant support programs.
+taxonomy:
+  sectors:
+    - buildings
+    - energy
+    - environment
+  hazards:
+    - extreme-heat
+    - energy-security
+  levels:
+    - municipal
+    - regional
+  instruments:
+    - mandate-standard
+    - zoning-land-use
+  impacts:
+    - health
+    - affordability
+    - climate-resilience
+    - energy-security
 ---
 ## Overview
 

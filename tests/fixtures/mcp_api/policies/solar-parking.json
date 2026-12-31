@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "solar-parking",
+  "slug": "solar-parking",
+  "title": "Solar Parking Test Policy",
+  "url": "/policies/solar-parking/",
+  "canonical_url": "https://ocrap.net/policies/solar-parking/",
+  "summary": "A test policy requiring solar canopies over large parking lots.",
+  "status": "Published",
+  "type": "generic-policy",
+  "jurisdiction": "",
+  "date": "2026-12-31",
+  "keywords": [
+    "solar canopy",
+    "parking lots"
+  ],
+  "taxonomy": {
+    "sectors": [
+      "energy",
+      "transport"
+    ],
+    "hazards": [
+      "extreme-heat",
+      "greenhouse-gas-emissions"
+    ],
+    "levels": [
+      "national"
+    ],
+    "instruments": [
+      "mandate-standard"
+    ],
+    "impacts": [
+      "emissions-reduction"
+    ]
+  },
+  "tags": [
+    {
+      "facet": "sectors",
+      "id": "energy",
+      "label": "Energy",
+      "url": "/topics/sectors/energy/"
+    },
+    {
+      "facet": "sectors",
+      "id": "transport",
+      "label": "Transport",
+      "url": "/topics/sectors/transport/"
+    },
+    {
+      "facet": "hazards",
+      "id": "extreme-heat",
+      "label": "Extreme heat",
+      "url": "/topics/hazards/extreme-heat/"
+    },
+    {
+      "facet": "hazards",
+      "id": "greenhouse-gas-emissions",
+      "label": "Greenhouse gas emissions",
+      "url": "/topics/hazards/greenhouse-gas-emissions/"
+    },
+    {
+      "facet": "levels",
+      "id": "national",
+      "label": "National",
+      "url": "/topics/levels/national/"
+    },
+    {
+      "facet": "instruments",
+      "id": "mandate-standard",
+      "label": "Mandate standard",
+      "url": "/topics/instruments/mandate-standard/"
+    },
+    {
+      "facet": "impacts",
+      "id": "emissions-reduction",
+      "label": "Emissions reduction",
+      "url": "/topics/impacts/emissions-reduction/"
+    }
+  ],
+  "related_policies": [
+    {
+      "slug": "urban-heat",
+      "title": "Urban Heat Test Policy",
+      "url": "/policies/urban-heat/",
+      "summary": "A test policy for reducing urban heat.",
+      "score": 20.0,
+      "reasons": [
+        "Shared hazard: Extreme heat"
+      ],
+      "explicit": false
+    }
+  ],
+  "official_sources": [
+    {
+      "url": "https://example.org/source",
+      "title": "Example source"
+    }
+  ],
+  "background_reading": [],
+  "content_markdown": "## Policy\n\nParking lots larger than 1,500 square metres shall have solar canopies. The canopies generate renewable electricity and provide shade.\n",
+  "license": "CC BY 4.0",
+  "attribution": "Open Climate Resilience Policies (OCRP)",
+  "disclaimer": "Model policy, not legal advice. Verify sources and adapt to local law."
+}

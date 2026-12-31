@@ -1,29 +1,29 @@
 #!/usr/bin/env python3
-import yaml, os
+"""Validate taxonomy IDs and policy/idea relationships.
 
-ROOT = os.path.dirname(os.path.dirname(__file__))
-REG = os.path.join(ROOT, 'data', 'registry.yaml')
+Kept under its historical name because CI and contributor docs reference it.
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_knowledge import load_taxonomy, load_policies, load_ideas  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+
 
 def main():
-    with open(REG,'r',encoding='utf-8') as f:
-        reg=yaml.safe_load(f)
-    defs=reg.get('taxonomy_definitions',{})
-    valid_sectors={s['id'] for s in defs.get('sectors',[])}
-    valid_impacts={s['id'] for s in defs.get('impacts',[])}
-    errors=[]
-    for pid,meta in reg.get('policies',{}).items():
-        for s in meta.get('sectors',[]):
-            if s not in valid_sectors:
-                errors.append(f"Policy {pid} references unknown sector '{s}'")
-        for imp in meta.get('impacts',[]):
-            if imp not in valid_impacts:
-                errors.append(f"Policy {pid} references unknown impact '{imp}'")
+    taxonomy = load_taxonomy(ROOT / 'data' / 'taxonomy.yaml')
+    policies, policy_errors = load_policies(taxonomy, ROOT / '_policies', strict=False)
+    _, idea_errors = load_ideas(set(policies), taxonomy, ROOT / '_ideas', strict=False)
+    errors = policy_errors + idea_errors
     if errors:
         print('Validation errors:')
-        for e in errors:
-            print('- ',e)
+        for error in errors:
+            print('-', error)
         raise SystemExit(2)
-    print('Registry validation passed')
+    print(f"Registry validation passed ({len(policies)} policies)")
 
-if __name__=='__main__':
+
+if __name__ == '__main__':
     main()
