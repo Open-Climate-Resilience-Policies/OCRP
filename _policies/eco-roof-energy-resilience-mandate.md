@@ -42,6 +42,24 @@ improvements:
   - "Add `cost_estimates` and incentive examples (tax abatement figures)."
   - "Cite legal precedents for mandatory solar/green roofs and their enforcement."
   - "Clarify measurement: % roof coverage vs. energy offset goals."
+taxonomy:
+  sectors:
+    - infrastructure
+  hazards:
+    - extreme-heat
+    - greenhouse-gas-emissions
+    - energy-security
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - zoning-land-use
+  impacts:
+    - health
+    - affordability
+    - emissions-reduction
+    - climate-resilience
+    - energy-security
 ---
 
 ## Overview

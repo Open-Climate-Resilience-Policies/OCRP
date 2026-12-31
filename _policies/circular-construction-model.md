@@ -34,6 +34,22 @@ improvements:
   - "Define hazardous materials handling and exemptions."
   - "Establish governance and accessibility requirements for Material Passports."
   - "Add incentives alongside penalties to support adoption."
+taxonomy:
+  sectors:
+    - waste
+  hazards:
+    - greenhouse-gas-emissions
+    - waste-and-resources
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - procurement
+    - disclosure-reporting
+  impacts:
+    - emissions-reduction
+    - waste-reduction
+    - resource-efficiency
 ---
 
 ## Overview

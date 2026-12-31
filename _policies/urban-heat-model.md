@@ -35,6 +35,22 @@ fiscal_profile:
   cost_range: medium
   cost_type: public and private investment
 language: en
+taxonomy:
+  sectors:
+    - environment
+    - health
+    - infrastructure
+  hazards:
+    - extreme-heat
+  levels:
+    - municipal
+    - regional
+  instruments:
+    - mandate-standard
+    - planning-target
+  impacts:
+    - health
+    - climate-resilience
 ---
 # Urban Heat Island Mitigation Model Policy
 

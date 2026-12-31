@@ -34,6 +34,25 @@ improvements:
   - "Include grid constraint assessment checklist for clustered deployments."
   - "Provide sample amortization tables for PACE and on-bill terms."
   - "Publish tenant protection covenants for landlord participation."
+taxonomy:
+  sectors:
+    - buildings
+    - energy
+  hazards:
+    - extreme-heat
+    - greenhouse-gas-emissions
+    - energy-security
+  levels:
+    - municipal
+  instruments:
+    - disclosure-reporting
+    - subsidy-financing
+  impacts:
+    - health
+    - affordability
+    - emissions-reduction
+    - climate-resilience
+    - energy-security
 ---
 
 ## Overview

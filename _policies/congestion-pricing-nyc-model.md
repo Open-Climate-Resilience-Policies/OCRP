@@ -50,6 +50,24 @@ privacy:
   - "data retention limited to billing and dispute resolution"
   - "no secondary law enforcement use without warrant"
   - "aggregated anonymized public reporting only"
+taxonomy:
+  sectors:
+    - transport
+  hazards:
+    - air-quality
+    - greenhouse-gas-emissions
+    - congestion
+    - public-health
+  levels:
+    - municipal
+  instruments:
+    - pricing
+  impacts:
+    - health
+    - equity
+    - emissions-reduction
+    - climate-resilience
+    - mobility
 ---
 
 ## Overview

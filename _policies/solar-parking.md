@@ -63,6 +63,22 @@ keywords:
 - solar canopy
 - parking lots
 - solar parking
+taxonomy:
+  sectors:
+    - energy
+    - transport
+  hazards:
+    - greenhouse-gas-emissions
+    - energy-security
+  levels:
+    - national
+  instruments:
+    - mandate-standard
+    - zoning-land-use
+  impacts:
+    - affordability
+    - emissions-reduction
+    - energy-security
 ---
 ## Overview
 

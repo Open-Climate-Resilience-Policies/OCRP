@@ -36,6 +36,23 @@ implementation_level: "regional"
 related_policies:
   - "thermal-energy-network"
   - "data-center-constraints"
+taxonomy:
+  sectors:
+    - energy
+  hazards:
+    - greenhouse-gas-emissions
+    - energy-security
+    - economic-disruption
+  levels:
+    - regional
+  instruments:
+    - subsidy-financing
+    - workforce-training
+  impacts:
+    - affordability
+    - emissions-reduction
+    - energy-security
+    - economic-resilience
 ---
 
 ## Overview

@@ -28,6 +28,21 @@ background_reading:
   title: "\xCEle-de-France Mobilit\xE9s \u2014 Versement Mobilit\xE9 employer payroll\
     \ levy for transit operations"
   accessed: '2025-12-28'
+taxonomy:
+  sectors:
+    - transport
+  hazards:
+    - greenhouse-gas-emissions
+    - congestion
+  levels:
+    - municipal
+  instruments:
+    - subsidy-financing
+    - planning-target
+  impacts:
+    - health
+    - emissions-reduction
+    - mobility
 ---
 # The "Frequency First" Transit Mandate
 *Also known as: The "Show Up and Go" Act*

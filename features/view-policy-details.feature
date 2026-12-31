@@ -16,3 +16,10 @@ Feature: View policy details
     When the visitor opens the policy
     Then the official sources and the background reading have their own headings
     And encyclopedia links are listed only under background reading
+
+  Scenario: BDD-012 visitor can follow related policy and topic links
+    Given a policy has related policies and taxonomy terms
+    When the visitor opens the policy
+    Then related policies are shown with reasons
+    And topic tags link to topic pages
+    And the topic page lists the policy

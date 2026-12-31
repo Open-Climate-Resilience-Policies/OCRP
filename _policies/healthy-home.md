@@ -41,6 +41,24 @@ implementation_level: "municipal"
 related_policies:
   - "building-performance-standards"
   - "circular-construction-model"
+taxonomy:
+  sectors:
+    - buildings
+    - health
+  hazards:
+    - air-quality
+    - greenhouse-gas-emissions
+    - public-health
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - disclosure-reporting
+  impacts:
+    - health
+    - equity
+    - emissions-reduction
+    - climate-resilience
 ---
 
 ## Overview

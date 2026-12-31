@@ -27,6 +27,23 @@ background_reading:
 status: Draft
 layout: policy
 title: Time Health & Safety Act
+taxonomy:
+  sectors:
+    - health
+    - governance
+  hazards:
+    - greenhouse-gas-emissions
+    - safety
+    - public-health
+  levels:
+    - national
+  instruments:
+    - mandate-standard
+  impacts:
+    - health
+    - equity
+    - emissions-reduction
+    - safety
 ---
 
 # Time Health & Safety Act

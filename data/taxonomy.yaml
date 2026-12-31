@@ -1,0 +1,446 @@
+version: 1
+facets:
+  sectors:
+    label: Sector
+    description: The policy area or system the policy acts on.
+    terms:
+      buildings:
+        label: Buildings & housing
+        description: Buildings, housing and the built environment
+      energy:
+        label: Energy
+        description: Energy supply, demand and resilience
+      transport:
+        label: Transport & mobility
+        description: Mobility, streets and transport
+      waste:
+        label: Waste & circular economy
+        description: Waste, materials and the circular economy
+      water:
+        label: Water
+        description: Water resources and water management
+      land-use:
+        label: Land use & planning
+        description: Land use, planning, forestry and urban form
+      environment:
+        label: Environment & ecosystems
+        description: Ecosystems and environmental protection
+      health:
+        label: Health
+        description: Public health and healthy homes
+      governance:
+        label: Governance & finance
+        description: Governance, finance and public administration
+      infrastructure:
+        label: Infrastructure & resilience
+        description: Infrastructure and climate adaptation
+  hazards:
+    label: Hazard or problem
+    description: The climate hazard, environmental pressure or governance problem
+      the policy addresses.
+    terms:
+      extreme-heat:
+        label: Extreme heat
+        description: Extreme heat and urban heat
+        impacts:
+        - health
+        - climate-resilience
+      flooding:
+        label: Flooding
+        description: Flooding, stormwater and extreme rainfall
+        impacts:
+        - safety
+        - climate-resilience
+      drought:
+        label: Drought & water scarcity
+        description: Drought and water scarcity
+        impacts:
+        - water-security
+        - climate-resilience
+      air-quality:
+        label: Air quality
+        description: Air pollution and air quality
+        impacts:
+        - health
+        - climate-resilience
+      biodiversity-loss:
+        label: Biodiversity loss
+        description: Biodiversity loss and habitat fragmentation
+        impacts:
+        - biodiversity
+        - climate-resilience
+      greenhouse-gas-emissions:
+        label: Greenhouse gas emissions
+        description: Greenhouse gas emissions and mitigation
+        impacts:
+        - emissions-reduction
+      energy-security:
+        label: Energy security
+        description: Energy security, grid resilience and energy affordability
+        impacts:
+        - energy-security
+        - affordability
+      waste-and-resources:
+        label: Waste & resource depletion
+        description: Waste, resource depletion and hazardous materials
+        impacts:
+        - waste-reduction
+        - resource-efficiency
+      congestion:
+        label: Traffic congestion
+        description: Traffic congestion and inefficient mobility
+        impacts:
+        - mobility
+        - health
+      urban-sprawl:
+        label: Urban sprawl
+        description: Urban sprawl and inefficient land use
+        impacts:
+        - mobility
+        - affordability
+        - climate-resilience
+      safety:
+        label: Safety & injuries
+        description: Traffic, electrical, fire and pedestrian safety
+        impacts:
+        - safety
+        - health
+      noise:
+        label: Noise pollution
+        description: Noise pollution
+        impacts:
+        - health
+      social-isolation:
+        label: Social isolation
+        description: Social isolation and community cohesion
+        impacts:
+        - health
+        - community
+      housing-affordability:
+        label: Housing affordability
+        description: Housing affordability and tenant access
+        impacts:
+        - affordability
+        - equity
+      public-health:
+        label: Public health
+        description: Public health, including asthma and indoor health
+        impacts:
+        - health
+        - equity
+      climate-resilience:
+        label: Climate resilience
+        description: Climate resilience and extreme weather
+        impacts:
+        - climate-resilience
+      governance-accountability:
+        label: Governance accountability
+        description: Public trust, accountability and fiscal risk
+        impacts:
+        - public-trust
+      economic-disruption:
+        label: Economic disruption
+        description: Industrial transition and economic disruption
+        impacts:
+        - economic-resilience
+        - affordability
+  levels:
+    label: Implementation level
+    description: The level of government that can adopt or implement the policy.
+    terms:
+      municipal:
+        label: Municipal or local
+        description: Municipal or local government
+      regional:
+        label: Regional or metropolitan
+        description: Regional or metropolitan government
+      state-provincial:
+        label: State or provincial
+        description: State, provincial or subnational government
+      national:
+        label: National
+        description: National government
+      international:
+        label: International
+        description: International or cross-border body
+  instruments:
+    label: Policy instrument
+    description: The main mechanism the policy uses to change behaviour.
+    terms:
+      mandate-standard:
+        label: Mandate or performance standard
+        description: Mandate or performance standard
+      pricing:
+        label: Pricing or market mechanism
+        description: Pricing or market mechanism
+      procurement:
+        label: Public procurement
+        description: Public procurement requirement
+      zoning-land-use:
+        label: Zoning or land use
+        description: Zoning, land-use or permitting rule
+      disclosure-reporting:
+        label: Disclosure or reporting
+        description: Disclosure, reporting or audit requirement
+      subsidy-financing:
+        label: Subsidy or financing
+        description: Subsidy, grant or financing mechanism
+      planning-target:
+        label: Plan or target
+        description: Plan, target or strategy requirement
+      workforce-training:
+        label: Workforce or skills
+        description: Workforce or skills development
+      monitoring-research:
+        label: Monitoring or research
+        description: Monitoring, evaluation or research
+  impacts:
+    label: Impact or co-benefit
+    description: The outcome the policy is intended to deliver. These are derived
+      from the hazards when not stated separately.
+    terms:
+      health:
+        label: Health
+        description: Health and wellbeing
+      affordability:
+        label: Affordability & cost of living
+        description: Affordability and cost of living
+      equity:
+        label: Equity & inclusion
+        description: Equity and inclusion
+      emissions-reduction:
+        label: Emissions reduction
+        description: Emissions reduction
+      climate-resilience:
+        label: Climate resilience
+        description: Climate resilience
+      biodiversity:
+        label: Biodiversity & ecosystems
+        description: Biodiversity and ecosystems
+      energy-security:
+        label: Energy security
+        description: Energy security
+      waste-reduction:
+        label: Waste reduction
+        description: Waste reduction
+      resource-efficiency:
+        label: Resource efficiency
+        description: Resource efficiency
+      mobility:
+        label: Access to mobility
+        description: Access to mobility
+      safety:
+        label: Safety & injuries
+        description: Safety
+      public-trust:
+        label: Public trust & accountability
+        description: Public trust and accountability
+      economic-resilience:
+        label: Economic resilience
+        description: Economic resilience
+      water-security:
+        label: Water security
+        description: Water security
+      community:
+        label: Community & social connection
+        description: Community and social connection
+legacy_aliases:
+  sectors:
+    urban planning:
+    - buildings
+    - transport
+    - land-use
+    - infrastructure
+    energy:
+    - energy
+    housing:
+    - buildings
+    climate-resilience:
+    - environment
+    environmental-protection:
+    - environment
+    waste-management:
+    - waste
+    buildings-and-energy:
+    - buildings
+    - energy
+    transportation & mobility:
+    - transport
+    infrastructure-health:
+    - infrastructure
+    - health
+    housing-land-use:
+    - buildings
+    - land-use
+    infrastructure:
+    - infrastructure
+    infrastructure & resilience:
+    - infrastructure
+    - environment
+    waste management & economy:
+    - waste
+    - governance
+    infrastructure & climate adaptation:
+    - infrastructure
+    - environment
+    public health & housing:
+    - health
+    - buildings
+    housing & health:
+    - buildings
+    - health
+    transportation & housing:
+    - transport
+    - buildings
+    transportation & safety:
+    - transport
+    - health
+    energy & infrastructure:
+    - energy
+    - infrastructure
+    urban forestry:
+    - land-use
+    - environment
+    water management:
+    - water
+    - environment
+    governance & finance:
+    - governance
+    waste management:
+    - waste
+  hazards:
+    urban heat island:
+    - extreme-heat
+    extreme heat:
+    - extreme-heat
+    heat stress:
+    - extreme-heat
+    indoor heat:
+    - extreme-heat
+    tropical nights:
+    - extreme-heat
+    flooding:
+    - flooding
+    stormwater flooding:
+    - flooding
+    extreme rainfall:
+    - flooding
+    combined sewer overflow:
+    - flooding
+    water scarcity:
+    - drought
+    drought:
+    - drought
+    air pollution:
+    - air-quality
+    air quality:
+    - air-quality
+    indoor air pollution (NOx/Benzene):
+    - air-quality
+    biodiversity loss:
+    - biodiversity-loss
+    habitat fragmentation:
+    - biodiversity-loss
+    greenhouse gas emissions:
+    - greenhouse-gas-emissions
+    climate emissions:
+    - greenhouse-gas-emissions
+    transportation emissions:
+    - greenhouse-gas-emissions
+    transport emissions:
+    - greenhouse-gas-emissions
+    heating emissions:
+    - greenhouse-gas-emissions
+    supply chain emissions (Scope 3):
+    - greenhouse-gas-emissions
+    embodied carbon:
+    - greenhouse-gas-emissions
+    high embodied carbon:
+    - greenhouse-gas-emissions
+    emissions:
+    - greenhouse-gas-emissions
+    climate change mitigation:
+    - greenhouse-gas-emissions
+    methane emissions:
+    - greenhouse-gas-emissions
+    methane leakage:
+    - greenhouse-gas-emissions
+    natural gas leakage:
+    - greenhouse-gas-emissions
+    energy burden:
+    - energy-security
+    energy insecurity:
+    - energy-security
+    grid instability:
+    - energy-security
+    grid peak demand:
+    - energy-security
+    energy inefficiency:
+    - energy-security
+    heating affordability:
+    - energy-security
+    - housing-affordability
+    fossil dependence:
+    - energy-security
+    energy transition:
+    - energy-security
+    renewable energy:
+    - energy-security
+    waste generation:
+    - waste-and-resources
+    electronic waste:
+    - waste-and-resources
+    resource depletion:
+    - waste-and-resources
+    planned obsolescence:
+    - waste-and-resources
+    hazardous leakage:
+    - waste-and-resources
+    resource inefficiency:
+    - waste-and-resources
+    traffic congestion:
+    - congestion
+    urban sprawl:
+    - urban-sprawl
+    traffic injuries:
+    - safety
+    pedestrian safety:
+    - safety
+    electrical safety:
+    - safety
+    lithium-ion fire risk:
+    - safety
+    noise pollution:
+    - noise
+    social isolation:
+    - social-isolation
+    housing affordability:
+    - housing-affordability
+    public health:
+    - public-health
+    childhood asthma:
+    - public-health
+    tenant access inequity:
+    - housing-affordability
+    public trust / accountability:
+    - governance-accountability
+    fiscal risk:
+    - governance-accountability
+    infrastructure resilience:
+    - climate-resilience
+    climate resilience:
+    - climate-resilience
+    extreme weather:
+    - climate-resilience
+    industrial job loss:
+    - economic-disruption
+  levels:
+    municipal:
+    - municipal
+    regional:
+    - regional
+    municipal/state:
+    - municipal
+    - state-provincial
+    national:
+    - national

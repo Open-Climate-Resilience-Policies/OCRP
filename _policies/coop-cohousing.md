@@ -50,6 +50,27 @@ improvements:
   - "Define enforcement mechanisms for shared-space requirements."
   - "Operationalize equity and anti-displacement measures."
   - "Include governance requirements to improve long-term project success."
+taxonomy:
+  sectors:
+    - buildings
+    - land-use
+  hazards:
+    - greenhouse-gas-emissions
+    - social-isolation
+    - housing-affordability
+    - climate-resilience
+  levels:
+    - municipal
+  instruments:
+    - zoning-land-use
+    - planning-target
+  impacts:
+    - health
+    - affordability
+    - equity
+    - emissions-reduction
+    - climate-resilience
+    - community
 ---
 
 ## Overview

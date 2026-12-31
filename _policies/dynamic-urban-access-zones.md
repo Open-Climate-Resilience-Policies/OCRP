@@ -42,6 +42,25 @@ privacy:
   - "strict data minimization"
   - "time-limited retention"
   - "no secondary law enforcement use without warrant"
+taxonomy:
+  sectors:
+    - transport
+  hazards:
+    - air-quality
+    - greenhouse-gas-emissions
+    - congestion
+    - public-health
+  levels:
+    - municipal
+  instruments:
+    - pricing
+    - planning-target
+  impacts:
+    - health
+    - equity
+    - emissions-reduction
+    - climate-resilience
+    - mobility
 ---
 
 ## Overview

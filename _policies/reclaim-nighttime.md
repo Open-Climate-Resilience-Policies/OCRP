@@ -34,6 +34,20 @@ background_reading:
 - url: https://en.wikipedia.org/wiki/Thermal_comfort
   title: 'Wikipedia: Thermal comfort'
   accessed: '2025-12-28'
+taxonomy:
+  sectors:
+    - buildings
+    - health
+  hazards:
+    - extreme-heat
+  levels:
+    - municipal
+  instruments:
+    - mandate-standard
+    - planning-target
+  impacts:
+    - health
+    - climate-resilience
 ---
 # The Nighttime Recovery Standard
 

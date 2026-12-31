@@ -18,6 +18,9 @@ Each behavior must be:
 | BDD-005 | As a keyboard user, I land on the first policy after changing page so I do not lose my place. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-005`) | Pilot |
 | BDD-006 | As a keyboard user, I can press Escape to close the Policy Assistant and its hint so it does not cover the page. | `features/keyboard-use.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-006`) | Pilot |
 | BDD-007 | As a visitor, I can tell primary sources from background reading so I can judge what a policy is based on. | `features/view-policy-details.feature` | `tests/behavior/core-user-journeys.spec.js` (`BDD-007`) | Pilot |
+| BDD-011 | As a visitor, I can filter and sort the policy library and share the filtered state through the URL. | `features/browse-policy-library.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-011`) | Pilot |
+| BDD-012 | As a visitor, I can follow related policy links and topic hubs from a policy page. | `features/view-policy-details.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-012`) | Pilot |
+| BDD-013 | As a visitor, I can browse policy ideas and see their related policies and topics. | `features/policy-ideas.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-013`) | Pilot |
 
 ## Traceability Rules
 

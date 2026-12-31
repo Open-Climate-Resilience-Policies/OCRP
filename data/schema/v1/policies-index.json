@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ocrap.net/api/v1/schema/policies-index.json",
+  "title": "OCRP policy index v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "count",
+    "policies"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "policies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "url",
+          "canonical_url",
+          "taxonomy"
+        ],
+        "properties": {
+          "taxonomy": {
+            "type": "object",
+            "properties": {
+              "sectors": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "hazards": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "levels": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "instruments": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "impacts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}

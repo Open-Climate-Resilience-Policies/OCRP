@@ -20,8 +20,28 @@ official_sources:
   - title: "UK Shoreline Management Plans"
     url: "https://www.gov.uk/government/publications/shoreline-management-plans-smps"
 related_policies:
-  - "Integrated Freshwater, Wetland, and Marine Ecosystem Management Policy"
-  - "Biodiversity Corridors & Rewilding Mandate"
+  - wetlands
+  - biodiversity-corridors-rewilding
+taxonomy:
+  sectors:
+    - water
+    - land-use
+    - environment
+    - infrastructure
+  hazards:
+    - flooding
+    - climate-resilience
+  levels:
+    - municipal
+    - regional
+    - national
+  instruments:
+    - zoning-land-use
+    - disclosure-reporting
+    - planning-target
+  impacts:
+    - climate-resilience
+    - safety
 ---
 
 ## Purpose

@@ -59,6 +59,30 @@ improvements:
 - Standardize `policy_category` to use hyphenated tags (e.g., 'urban-planning').
 - Include clear citations for quoted laws and data.
 - Add 'equity' and 'cost' sections or tags to align with other policies.
+taxonomy:
+  sectors:
+    - buildings
+    - transport
+    - land-use
+    - infrastructure
+  hazards:
+    - greenhouse-gas-emissions
+    - urban-sprawl
+    - social-isolation
+    - public-health
+  levels:
+    - municipal
+  instruments:
+    - zoning-land-use
+    - planning-target
+  impacts:
+    - health
+    - affordability
+    - equity
+    - emissions-reduction
+    - climate-resilience
+    - mobility
+    - community
 ---
 ## Overview
 
