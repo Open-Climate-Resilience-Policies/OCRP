@@ -2,7 +2,7 @@
 
 > **The "No Camps" Rule:** We don't care who you voted for. We care about your citations.
 
-**OCRaP.ai** is an engineering project, not a debating society. We are here to build legislation that works. These guidelines ensure our "Drafting Room" (GitHub Discussions) remains a place for high-signal, low-noise collaboration.
+**OCRP — Open Climate Resilience Policies** is an engineering project, not a debating society. We are here to build legislation that works. These guidelines ensure our "Drafting Room" (GitHub Discussions) remains a place for high-signal, low-noise collaboration.
 
 ---
 

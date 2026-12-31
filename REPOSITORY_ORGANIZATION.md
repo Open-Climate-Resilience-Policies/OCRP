@@ -2,7 +2,7 @@
 
 ## Directory Hierarchy Overview
 
-This document explains the purpose and organization of OCRaP.ai's directory structure, with emphasis on maintaining clarity, accessibility, and ease of contribution.
+This document explains the purpose and organization of Open Climate Resilience Policies (OCRP)'s directory structure, with emphasis on maintaining clarity, accessibility, and ease of contribution.
 
 ---
 
