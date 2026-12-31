@@ -1,4 +1,4 @@
-# How to Contribute to OCRaP.ai
+# How to Contribute to OCRP
 
 **We don't need you to be a coder. We need you to be angry, accurate, and active.**
 

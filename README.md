@@ -61,9 +61,9 @@ python -m unittest discover -s tests/scripts
 
 **Full guide**: See [REPOSITORY_ORGANIZATION.md](REPOSITORY_ORGANIZATION.md)
 
-## ❓ What does OCRaP stand for?
+## ❓ Why is the domain ocrap.net?
 
-It is a **nacronym** (*noun*): a lexical construct that masquerades as an acronym but holds no allegiance to specific words. It started because looking at the state of legislative drafting made us say, *"Oh, crap."*
+The project is **Open Climate Resilience Policies (OCRP)**. The domain `ocrap.net` is a play on *"Oh, crap,"* our reaction to the state of legislative drafting. It is a **nacronym** (*noun*): a lexical construct that masquerades as an acronym but holds no allegiance to specific words.
 
 ## 🔍 How policies are checked
 
