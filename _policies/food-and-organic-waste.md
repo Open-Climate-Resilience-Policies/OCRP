@@ -71,7 +71,7 @@ The policy aligns municipal practice with jurisdictions that mandate **separate 
 
 **Real-World Examples:**
 * **Milan, Italy:** The city's [mandatory organics separation program](https://www.comune.milano.it/en/news/milan-first-european-city-separate-collection-organic-waste) achieved 60% diversion rates through universal curbside collection and commercial food service mandates.
-* **San Francisco, USA:** The city's mandatory composting ordinance requires all residents and businesses to separate compostables, achieving 80% landfill diversion. Details available on [SF.gov Recycling Programs](https://sfgov.org/topics/composting-recycling).
+* **San Francisco, USA:** The city's mandatory composting ordinance requires all residents and businesses to separate compostables, achieving 80% landfill diversion. Details available in the [SF Environment Mandatory Recycling and Composting Ordinance](https://www.sfenvironment.org/mandatory-recycling-and-composting-ordinance).
 * **South Korea:** The [volume-based food waste fee system](https://www.undp.org/sites/g/files/zskgke326/files/migration/seoul_policy_center/USPC-Policy-Brief-6-Food-Waste.pdf) includes RFID-based machines that charge by weight. In a test run, these machines cut food waste by 31%, compared with 14% and 13% for the two other payment methods.
 
 ## Definitions
