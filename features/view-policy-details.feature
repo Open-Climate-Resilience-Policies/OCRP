@@ -30,3 +30,10 @@ Feature: View policy details
     Then the image is displayed with its alternative text
     And the visible caption is shown
     And the image loads successfully
+
+  Scenario: BDD-015 visitor can compare equity and cost summaries
+    Given a policy has equity and cost metadata
+    When the visitor opens the policy
+    Then the Equity and cost section is displayed
+    And the equity mechanisms and cost considerations are shown
+    And existing fiscal profile fields are rendered when present

@@ -232,6 +232,30 @@
         },
         "additionalProperties": false
       }
+    },
+    "equity_mechanism": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cost_considerations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fiscal_profile": {
+      "type": "object",
+      "properties": {
+        "cost_range": {
+          "type": "string"
+        },
+        "cost_type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
     }
   }
 }

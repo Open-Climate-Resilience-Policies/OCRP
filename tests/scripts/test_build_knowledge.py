@@ -135,6 +135,47 @@ class KnowledgeBuildTest(unittest.TestCase):
             _, errors = load_with_media(media)
             self.assertTrue(any(expected in error for error in errors), (media, errors))
 
+    def test_equity_cost_metadata_is_validated(self):
+        taxonomy = bk.load_taxonomy(ROOT / 'data' / 'taxonomy.yaml')
+
+        def load_with_fields(extra):
+            with tempfile.TemporaryDirectory() as tmp:
+                policy_dir = Path(tmp)
+                frontmatter = {
+                    'layout': 'policy', 'title': 'Test policy', 'slug': 'test-policy',
+                    'date': '2026-12-31', 'keywords': ['test', 'example'],
+                    'summary': 'A test policy', 'official_sources': [],
+                    'related_policies': [],
+                    'taxonomy': {
+                        'sectors': ['buildings'], 'hazards': ['extreme-heat'],
+                        'levels': ['municipal'], 'instruments': ['mandate-standard'],
+                        'impacts': ['affordability', 'equity'],
+                    },
+                }
+                frontmatter.update(extra)
+                (policy_dir / 'test-policy.md').write_text(
+                    '---\n' + yaml.safe_dump(frontmatter, sort_keys=False) + '---\nBody\n', encoding='utf-8'
+                )
+                return bk.load_policies(taxonomy, policy_dir, strict=False)
+
+        policies, errors = load_with_fields({
+            'equity_mechanism': ['Tenant right to install cooling equipment'],
+            'cost_considerations': ['Permit fees are waived for low-income households'],
+            'fiscal_profile': {'cost_range': 'medium', 'cost_type': 'public investment'},
+        })
+        self.assertEqual(errors, [])
+        self.assertEqual(len(policies['test-policy']['equity_mechanism']), 1)
+        self.assertEqual(policies['test-policy']['fiscal_profile']['cost_range'], 'medium')
+
+        for extra, expected in [
+            ({'equity_mechanism': 'not-a-list'}, 'equity_mechanism must be a list'),
+            ({'cost_considerations': [42]}, 'cost_considerations[0] must be a non-empty string'),
+            ({'fiscal_profile': 'not-an-object'}, 'fiscal_profile must be an object'),
+            ({'fiscal_profile': {'cost_range': 42}}, 'fiscal_profile.cost_range must be a string'),
+        ]:
+            _, errors = load_with_fields(extra)
+            self.assertTrue(any(expected in error for error in errors), (extra, errors))
+
 
 if __name__ == '__main__':
     unittest.main()

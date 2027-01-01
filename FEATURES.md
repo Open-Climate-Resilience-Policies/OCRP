@@ -25,6 +25,7 @@ Each behavior must be:
 | BDD-012 | As a visitor, I can follow related policy links and topic hubs from a policy page. | `features/view-policy-details.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-012`) | Pilot |
 | BDD-013 | As a visitor, I can browse policy ideas and see their related policies and topics. | `features/policy-ideas.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-013`) | Pilot |
 | BDD-014 | As a visitor, I can view policy media with a meaningful text alternative and visible caption. | `features/view-policy-details.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-014`) | Pilot |
+| BDD-015 | As a visitor, I can compare standardized equity and cost summaries on policy pages. | `features/view-policy-details.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-015`) | Pilot |
 
 ## Traceability Rules
 

@@ -7,6 +7,16 @@ template: true
 summary: "Template file for creating new policy documents. This file should not be listed in the public index."
 improvements: []
 
+# Optional standardized equity and cost summary.
+# Use only claims already present in the policy text/sources; do not invent figures.
+# equity_mechanism:
+#   - "Specific equity safeguard or mechanism"
+# cost_considerations:
+#   - "Specific cost, funding, or affordability consideration"
+# fiscal_profile:
+#   cost_range: medium
+#   cost_type: public and private investment
+
 # Optional media. Every item needs a url and an explicit alt decision:
 # use alt: "" only for a decorative image; otherwise describe its content/purpose.
 # media:
