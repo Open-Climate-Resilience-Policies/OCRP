@@ -277,6 +277,32 @@ jobs:
       - name: Test the link checker and Consistency Guardian
         run: python3 -m unittest discover -s tests/scripts
 
+  consistency-guardian:
+    name: Policy Consistency Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+
+      - name: Install Python deps
+        run: pip install requests pyyaml
+
+      - name: Run Consistency Guardian on all policies
+        run: python3 scripts/consistency_guardian.py --all --output consistency-report.md
+
+      - name: Upload consistency report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: consistency-report
+          path: consistency-report.md
+          retention-days: 7
+
   javascript-quality:
     name: JavaScript Quality
     runs-on: ubuntu-latest
