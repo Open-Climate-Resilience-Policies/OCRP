@@ -46,6 +46,6 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
 
 14. **Automate link checker runs** — **completed**
    - Wire `scripts/find_broken_links.py` into CI or a scheduled job to catch dead/redirected citations regularly, using the redirect-rewrite flag we recently added.
-   - `.github/workflows/link-check.yml` runs on every pull request and on `main`. It does not run on a schedule.
+   - `.github/workflows/link-check.yml` runs on pull requests, pushes to `main`, and weekly on Mondays at 09:00 UTC. It also runs the knowledge build before Jekyll so the schedule validates the current site build path.
 
 _Roadmap complete._
