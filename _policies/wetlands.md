@@ -168,7 +168,7 @@ Long-term ecosystem protection requires public participation and accountability.
 
 Requirements:
 1. Watershed and coastal plans shall include structured public participation processes with minimum two public consultation rounds, 30-day written comment periods, and documented response to comments; final plans shall be published with summary of public input.
-2. Citizen science and community monitoring programs are encouraged and supported by [Authority]; data quality standards shall be established per program; citizen data shall be integrated into official monitoring where it meets standards.
+2. The [Authority] shall support citizen science and community monitoring programs; data quality standards shall be established per program; citizen data shall be integrated into official monitoring where it meets standards.
 3. Annual public reporting (published online, accessible in plain language) shall describe ecological condition and trends (water quality metrics, species presence, habitat area, invasive species extent), not only completed projects; report shall include comparison to targets and explanation of variance.
 
 **Canadian example:**  

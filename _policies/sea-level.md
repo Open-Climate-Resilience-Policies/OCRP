@@ -164,7 +164,7 @@ Requirements:
 
 ## Annex A: Construction and Permitting Checklist (Non-exhaustive)
 
-Authorities and proponents should demonstrate:
+Authorities and proponents shall demonstrate:
 
 - Use of current sea level rise and coastal flood projections
 - Site-specific erosion and sediment risk assessment
@@ -187,7 +187,7 @@ Requirements:
 2. Public funds must not subsidize insurance or rebuilding in chronically high-risk areas.
 3. Infrastructure investments must account for full lifecycle climate costs, including retreat.
 4. Insurance availability and affordability must not be used to justify unsafe development.
-5. Planning decisions should consider the potential for stranded assets and declining insurability.
+5. Planning decisions shall consider the potential for stranded assets and declining insurability.
 
 ---
 
