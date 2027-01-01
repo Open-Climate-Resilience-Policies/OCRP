@@ -25,8 +25,8 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
    - After pushing, confirm Pages/Actions builds finish without errors.
    - The last deployment of `main` (2026-05-17) succeeded.
 
-8. **Run Docker Jekyll build (optional)** — **not-started**
-   - Build site via `make build-docker` to validate `_site` without native Ruby toolchain.
+8. **Run Docker Jekyll build (optional)** — **completed**
+   - `make build-docker` now builds and validates the complete site inside the container, including the knowledge build, strict frontmatter, policy pages, and API output. The Dockerfile uses `bundle exec` and installs PyYAML in the image.
 
 9. **Update taxonomy data for Jekyll** — **completed**
    - Taxonomy now lives in `data/taxonomy.yaml` and feeds `_data/knowledge.json`, the policy API, and generated topic hubs via `scripts/build_knowledge.py`.
@@ -48,4 +48,4 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
    - Wire `scripts/find_broken_links.py` into CI or a scheduled job to catch dead/redirected citations regularly, using the redirect-rewrite flag we recently added.
    - `.github/workflows/link-check.yml` runs on every pull request and on `main`. It does not run on a schedule.
 
-_Next focus: run the optional Docker Jekyll build validation (item 8)._
+_Roadmap complete._
