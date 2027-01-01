@@ -71,6 +71,3 @@ backups/
 .amazonq/
 .github/copilot/
 .kittify/.dashboard
-
-# Local Playwright browser cache
-.playwright-browsers/
