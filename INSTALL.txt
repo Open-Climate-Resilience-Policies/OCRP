@@ -15,19 +15,21 @@ RUNNING LOCALLY
 2. Navigate to the project directory:
    cd /path/to/OCRP
 
-3. Run the following command to start the server:
+3. Build the image (this also validates the generated site):
 
-   docker run --rm \
-     -p 4000:4000 \
-     -v "$PWD:/srv/jekyll" \
-     jekyll/jekyll:4.2.2 \
-     jekyll serve --watch --force_polling --host 0.0.0.0
+   make build-docker
+
+4. Start the local server:
+
+   make serve-docker
 
    Note: 
    - On Windows PowerShell, replace "$PWD" with "${PWD}".
    - On Windows Command Prompt, replace "$PWD" with "%cd%".
 
-4. Once the server starts (you'll see "Server running..."), open your browser and go to:
+   The container runs the knowledge build before serving, so generated topic pages and the policy API are available.
+
+5. Once the server starts (you'll see "Server running..."), open your browser and go to:
    http://localhost:4000/
 
 If you host the site at a custom domain (for example `https://ocrap.net`), set `url` in `_config.yml` and leave `baseurl` empty.
