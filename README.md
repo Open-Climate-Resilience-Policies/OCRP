@@ -61,6 +61,8 @@ python -m unittest discover -s tests/scripts
 
 **Policy media**: See [POLICY_MEDIA.md](POLICY_MEDIA.md) for optional images/diagrams and alt-text requirements.
 
+**Equity and cost**: See [EQUITY_AND_COST.md](EQUITY_AND_COST.md) for the standardized policy summary fields.
+
 **Full guide**: See [REPOSITORY_ORGANIZATION.md](REPOSITORY_ORGANIZATION.md)
 
 ## ❓ Why is the domain ocrap.net?

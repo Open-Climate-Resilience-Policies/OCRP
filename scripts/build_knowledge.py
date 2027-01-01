@@ -106,6 +106,29 @@ def validate_media(slug, fm, errors):
     return media
 
 
+def validate_equity_cost(slug, fm, errors):
+    """Validate the optional structured equity and cost metadata."""
+    for field in ('equity_mechanism', 'cost_considerations'):
+        value = fm.get(field)
+        if value is None:
+            continue
+        if not isinstance(value, list):
+            errors.append(f'{slug}: {field} must be a list')
+            continue
+        for index, item in enumerate(value):
+            if not isinstance(item, str) or not item.strip():
+                errors.append(f'{slug}: {field}[{index}] must be a non-empty string')
+    fiscal = fm.get('fiscal_profile')
+    if fiscal is not None:
+        if not isinstance(fiscal, dict):
+            errors.append(f'{slug}: fiscal_profile must be an object')
+        else:
+            for field in ('cost_range', 'cost_type'):
+                value = fiscal.get(field)
+                if value is not None and not isinstance(value, str):
+                    errors.append(f'{slug}: fiscal_profile.{field} must be a string')
+
+
 def load_policies(taxonomy, policy_dir=POLICY_DIR, strict=True):
     terms = {facet: set(taxonomy['facets'][facet]['terms']) for facet in FACETS}
     policies = {}
@@ -145,14 +168,18 @@ def load_policies(taxonomy, policy_dir=POLICY_DIR, strict=True):
         if slug in related:
             errors.append(f'{slug}: related_policies contains itself')
         validate_media(slug, fm, errors)
+        validate_equity_cost(slug, fm, errors)
         policies[slug] = {
             'slug': slug,
             'file': path,
             'frontmatter': fm,
             'body': body,
             'taxonomy': normalized,
-            'related_policies': related,
-            'media': fm.get('media') or [],
+        'related_policies': related,
+        'media': fm.get('media') or [],
+        'equity_mechanism': fm.get('equity_mechanism') or [],
+        'cost_considerations': fm.get('cost_considerations') or [],
+        'fiscal_profile': fm.get('fiscal_profile') or {},
         }
     for slug, policy in policies.items():
         for related in policy['related_policies']:
@@ -408,6 +435,9 @@ def api_policy_record(policy, terms, related, taxonomy):
         'official_sources': sources,
         'background_reading': background,
         'media': fm.get('media') or [],
+        'equity_mechanism': fm.get('equity_mechanism') or [],
+        'cost_considerations': fm.get('cost_considerations') or [],
+        'fiscal_profile': fm.get('fiscal_profile') or {},
         'content_markdown': policy['body'],
         'license': 'CC BY 4.0',
         'attribution': 'Open Climate Resilience Policies (OCRP)',

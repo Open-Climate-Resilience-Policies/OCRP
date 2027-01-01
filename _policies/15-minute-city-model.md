@@ -58,7 +58,6 @@ related_policies:
 improvements:
 - Standardize `policy_category` to use hyphenated tags (e.g., 'urban-planning').
 - Include clear citations for quoted laws and data.
-- Add 'equity' and 'cost' sections or tags to align with other policies.
 taxonomy:
   sectors:
     - buildings
@@ -83,6 +82,12 @@ taxonomy:
     - climate-resilience
     - mobility
     - community
+equity_mechanism:
+  - "Portland case study: inclusionary housing requirements for residential buildings with 20+ units, with an affordable-unit or fee-in-lieu compliance option."
+cost_considerations:
+  - "Reuse existing buildings and permit small neighborhood businesses to reduce the need for new construction."
+  - "Remove unnecessary parking minimums to lower construction costs."
+  - "Calculate tax revenue per acre of mixed-use versus single-use zones during the research phase."
 ---
 ## Overview
 

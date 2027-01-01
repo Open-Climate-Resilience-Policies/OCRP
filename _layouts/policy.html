@@ -44,6 +44,10 @@ layout: default
     {{ content }}
   </div>
 
+  {% if page.equity_mechanism or page.cost_considerations or page.fiscal_profile %}
+  {% include policy-equity-cost.html equity_mechanism=page.equity_mechanism cost_considerations=page.cost_considerations fiscal_profile=page.fiscal_profile %}
+  {% endif %}
+
   {% if page.official_sources or page.news_sources or page.background_reading %}
   <div class="policy-sources">
     {% if page.official_sources %}

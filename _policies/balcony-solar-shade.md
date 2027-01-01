@@ -43,7 +43,6 @@ improvements:
   is available.
 - "Map utility notification timelines to jurisdictional interconnection rules (15\u2013\
   30 day target)."
-- Include cost/equity notes for low-income tenant support programs.
 taxonomy:
   sectors:
     - buildings
@@ -63,6 +62,12 @@ taxonomy:
     - affordability
     - climate-resilience
     - energy-security
+equity_mechanism:
+  - "Tenant right to request balcony solar and non-permanent external shading; landlords and HOAs may not unreasonably refuse."
+  - "Phase 3 proposes a group purchase program to bring the cost of a certified balcony kit under $500 per unit."
+cost_considerations:
+  - "Systems under 800 W are exempt from building permits and electrician installation requirements."
+  - "Missed 30-day meter-swap deadlines trigger a $500 credit to the affected tenant."
 ---
 ## Overview
 

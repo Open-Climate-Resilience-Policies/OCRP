@@ -37,8 +37,8 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
 11. **Standardize metadata vocabulary** — **completed**
    - Every policy now has a canonical `taxonomy:` block with stable facet IDs. Legacy fields remain deprecated for compatibility; see `TAXONOMY.md`.
 
-12. **Embed equity & cost sections** — **not-started**
-   - When policies reference affordability impacts (e.g., 15-minute city, balcony solar), add explicit equity/cost subsections or tags to maintain comparability across the library.
+12. **Embed equity & cost sections** — **completed**
+   - Added standardized equity_mechanism, cost_considerations, and fiscal_profile display through `_includes/policy-equity-cost.html`; added metadata to the 15-minute city and balcony solar examples; documented the pattern in [EQUITY_AND_COST.md](EQUITY_AND_COST.md). All policies retain taxonomy affordability/equity tags and topic hubs.
 
 13. **Implement Quality GitHub Actions workflow** — **completed**
    - Build `.github/workflows/quality.yml` with the planned Jekyll build, HTML validation, accessibility (axe), and JavaScript lint jobs so manual checks become automated.
@@ -48,4 +48,4 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
    - Wire `scripts/find_broken_links.py` into CI or a scheduled job to catch dead/redirected citations regularly, using the redirect-rewrite flag we recently added.
    - `.github/workflows/link-check.yml` runs on every pull request and on `main`. It does not run on a schedule.
 
-_Next focus: embed equity and cost sections (item 12)._
+_Next focus: run the optional Docker Jekyll build validation (item 8)._

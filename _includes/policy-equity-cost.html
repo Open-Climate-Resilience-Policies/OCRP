@@ -1,0 +1,35 @@
+{% comment %}
+  Standard equity and cost summary for a policy.
+
+  Optional frontmatter:
+    equity_mechanism: [string, ...]
+    cost_considerations: [string, ...]
+    fiscal_profile: {cost_range: string, cost_type: string}
+{% endcomment %}
+{% if include.equity_mechanism or include.cost_considerations or include.fiscal_profile %}
+<section class="policy-equity-cost" aria-labelledby="equity-cost-heading">
+  <h2 id="equity-cost-heading">Equity and cost</h2>
+
+  {% if include.equity_mechanism %}
+  <h3>Equity mechanisms</h3>
+  <ul>
+    {% for item in include.equity_mechanism %}<li>{{ item | escape }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if include.cost_considerations %}
+  <h3>Cost considerations</h3>
+  <ul>
+    {% for item in include.cost_considerations %}<li>{{ item | escape }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if include.fiscal_profile %}
+  <h3>Cost profile</h3>
+  <dl class="fiscal-profile">
+    {% if include.fiscal_profile.cost_range %}<div><dt>Cost range</dt><dd>{{ include.fiscal_profile.cost_range | escape }}</dd></div>{% endif %}
+    {% if include.fiscal_profile.cost_type %}<div><dt>Cost type</dt><dd>{{ include.fiscal_profile.cost_type | escape }}</dd></div>{% endif %}
+  </dl>
+  {% endif %}
+</section>
+{% endif %}

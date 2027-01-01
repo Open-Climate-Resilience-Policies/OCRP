@@ -80,3 +80,23 @@ test.describe('Policy media', () => {
     await expect.poll(() => image.evaluate((element) => element.naturalWidth)).toBeGreaterThan(0);
   });
 });
+
+test.describe('Equity and cost', () => {
+  test('BDD-015: policies show standardized equity and cost summaries', async ({ page }) => {
+    await page.goto('/policies/15-minute-city-model/', { waitUntil: 'load' });
+    const section = page.locator('.policy-equity-cost');
+    await expect(section).toBeVisible();
+    await expect(section.getByRole('heading', { name: 'Equity and cost' })).toBeVisible();
+    await expect(section).toContainText('Equity mechanisms');
+    await expect(section).toContainText('inclusionary housing');
+    await expect(section).toContainText('Cost considerations');
+    await expect(section).toContainText('parking minimums');
+
+    await page.goto('/policies/congestion-pricing-nyc-model/', { waitUntil: 'load' });
+    await expect(page.locator('.policy-equity-cost')).toContainText('low-income driver toll credit');
+
+    await page.goto('/policies/solar-parking/', { waitUntil: 'load' });
+    await expect(page.locator('.policy-equity-cost')).toContainText('Cost profile');
+    await expect(page.locator('.policy-equity-cost')).toContainText('private sector investment');
+  });
+});
