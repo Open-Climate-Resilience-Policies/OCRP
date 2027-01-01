@@ -23,3 +23,10 @@ Feature: View policy details
     Then related policies are shown with reasons
     And topic tags link to topic pages
     And the topic page lists the policy
+
+  Scenario: BDD-014 visitor can view policy media with a text alternative
+    Given a policy includes a media item
+    When the visitor opens the policy
+    Then the image is displayed with its alternative text
+    And the visible caption is shown
+    And the image loads successfully

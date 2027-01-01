@@ -31,8 +31,8 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
 9. **Update taxonomy data for Jekyll** — **completed**
    - Taxonomy now lives in `data/taxonomy.yaml` and feeds `_data/knowledge.json`, the policy API, and generated topic hubs via `scripts/build_knowledge.py`.
 
-10. **Add optional policy media include** — **not-started**
-    - Add a `media` array to policy frontmatter plus a shared include that renders optional images/diagrams (with required alt text) so visual asides can be dropped into policies without layout churn.
+10. **Add optional policy media include** — **completed**
+    - Added a `media` array schema, shared `_includes/policy-media.html` include, required explicit alt-text validation, styles, API output, and [POLICY_MEDIA.md](POLICY_MEDIA.md).
 
 11. **Standardize metadata vocabulary** — **completed**
    - Every policy now has a canonical `taxonomy:` block with stable facet IDs. Legacy fields remain deprecated for compatibility; see `TAXONOMY.md`.
@@ -48,4 +48,4 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
    - Wire `scripts/find_broken_links.py` into CI or a scheduled job to catch dead/redirected citations regularly, using the redirect-rewrite flag we recently added.
    - `.github/workflows/link-check.yml` runs on every pull request and on `main`. It does not run on a schedule.
 
-_Next focus: tackle the optional media include (item 10) to unlock richer policy documentation._
+_Next focus: embed equity and cost sections (item 12)._

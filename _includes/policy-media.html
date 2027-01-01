@@ -1,0 +1,29 @@
+{% comment %}
+  Render optional policy media from frontmatter.
+
+  Each media item requires a url and an explicit alt decision:
+    - informative image: alt describes its content or purpose
+    - decorative image: alt: "" (the empty string is intentional)
+  Optional fields: caption, credit, description (visible detailed equivalent),
+  width and height (to reserve layout space).
+{% endcomment %}
+{% if include.media %}
+<div class="policy-media-list">
+  {% for media in include.media %}
+  <figure class="policy-media">
+    {% if media.alt == nil or media.url == nil or media.url == "" %}
+      <p class="policy-media-error" role="alert">This policy media item is incomplete. Add a url and an explicit alt attribute (use <code>alt: ""</code> only for decorative images).</p>
+    {% else %}
+      <img src="{{ media.url | escape }}" alt="{{ media.alt | escape }}"{% if media.width %} width="{{ media.width | escape }}"{% endif %}{% if media.height %} height="{{ media.height | escape }}"{% endif %} loading="lazy" decoding="async">
+      {% if media.caption or media.credit or media.description %}
+      <figcaption>
+        {% if media.caption %}<span class="policy-media-caption">{{ media.caption | escape }}</span>{% endif %}
+        {% if media.credit %}<span class="policy-media-credit">{{ media.credit | escape }}</span>{% endif %}
+        {% if media.description %}<div class="policy-media-description">{{ media.description | escape | newline_to_br }}</div>{% endif %}
+      </figcaption>
+      {% endif %}
+    {% endif %}
+  </figure>
+  {% endfor %}
+</div>
+{% endif %}

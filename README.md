@@ -59,6 +59,8 @@ python -m unittest discover -s tests/scripts
 
 **Knowledge layer**: See [TAXONOMY.md](TAXONOMY.md) for facets, relationships, generated API files and the build step.
 
+**Policy media**: See [POLICY_MEDIA.md](POLICY_MEDIA.md) for optional images/diagrams and alt-text requirements.
+
 **Full guide**: See [REPOSITORY_ORGANIZATION.md](REPOSITORY_ORGANIZATION.md)
 
 ## ❓ Why is the domain ocrap.net?

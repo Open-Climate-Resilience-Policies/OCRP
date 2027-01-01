@@ -88,6 +88,53 @@ class KnowledgeBuildTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 bk.load_policies(taxonomy, policy_dir, strict=True)
 
+    def test_media_requires_explicit_alt_and_rejects_placeholders(self):
+        taxonomy = bk.load_taxonomy(ROOT / 'data' / 'taxonomy.yaml')
+
+        def load_with_media(media):
+            with tempfile.TemporaryDirectory() as tmp:
+                policy_dir = Path(tmp)
+                frontmatter = {
+                    'layout': 'policy', 'title': 'Test policy', 'slug': 'test-policy',
+                    'date': '2026-12-31', 'keywords': ['test', 'example'],
+                    'summary': 'A test policy', 'official_sources': [],
+                    'related_policies': [],
+                    'taxonomy': {
+                        'sectors': ['buildings'], 'hazards': ['extreme-heat'],
+                        'levels': ['municipal'], 'instruments': ['mandate-standard'],
+                        'impacts': ['health'],
+                    },
+                    'media': media,
+                }
+                (policy_dir / 'test-policy.md').write_text(
+                    '---\n' + yaml.safe_dump(frontmatter, sort_keys=False) + '---\nBody\n', encoding='utf-8'
+                )
+                return bk.load_policies(taxonomy, policy_dir, strict=False)
+
+        policies, errors = load_with_media([{
+            'url': '/assets/images/heat-map.png',
+            'alt': 'Map showing neighborhoods with the highest urban heat exposure',
+            'caption': 'Urban heat exposure by neighborhood',
+            'description': 'Dark areas mark the hottest neighborhoods; values are annual averages.',
+            'width': 1200, 'height': 630,
+        }])
+        self.assertEqual(errors, [])
+        self.assertEqual(len(policies['test-policy']['media']), 1)
+
+        policies, errors = load_with_media([{'url': '/assets/images/divider.png', 'alt': ''}])
+        self.assertEqual(errors, [])
+
+        for media, expected in [
+            ([{'url': '/assets/images/heat-map.png'}], 'alt is required'),
+            ([{'url': '/assets/images/heat-map.png', 'alt': 'image'}], 'placeholder'),
+            ([{'url': '/assets/images/heat-map.png', 'alt': 'heat-map.png'}], 'must not repeat the filename'),
+            ([{'url': '/assets/images/heat-map.png', 'alt': 'A map', 'width': 0}], 'positive integer'),
+            ([{'url': '/assets/images/heat-map.png', 'alt': 'A map', 'caption': 42}], 'caption must be a string'),
+            ('not-a-list', 'media must be a list'),
+        ]:
+            _, errors = load_with_media(media)
+            self.assertTrue(any(expected in error for error in errors), (media, errors))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -24,6 +24,7 @@ Each behavior must be:
 | BDD-011 | As a visitor, I can filter and sort the policy library and share the filtered state through the URL. | `features/browse-policy-library.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-011`) | Pilot |
 | BDD-012 | As a visitor, I can follow related policy links and topic hubs from a policy page. | `features/view-policy-details.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-012`) | Pilot |
 | BDD-013 | As a visitor, I can browse policy ideas and see their related policies and topics. | `features/policy-ideas.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-013`) | Pilot |
+| BDD-014 | As a visitor, I can view policy media with a meaningful text alternative and visible caption. | `features/view-policy-details.feature` | `tests/behavior/knowledge-layer.spec.js` (`BDD-014`) | Pilot |
 
 ## Traceability Rules
 
