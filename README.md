@@ -71,7 +71,7 @@ The project is **Open Climate Resilience Policies (OCRP)**. The domain `ocrap.ne
 
 ## 🔍 How policies are checked
 
-Scripts check the links and the metadata of every policy. AI review roles, described on the [Integrity Engine page](https://ocrap.net/integrity-engine/), are prompts that an editor runs by hand. No script checks whether a source supports a claim, so errors can remain. See [About](https://ocrap.net/about/#quality-assurance).
+CI checks links, metadata, HTML, accessibility, behavior, and JavaScript on every change. The [Consistency Guardian](scripts/README.md) also runs over every policy on pull requests and uploads its report as an artifact. AI review roles, described on the [Integrity Engine page](https://ocrap.net/integrity-engine/), are prompts that an editor runs by hand. No script checks whether a source supports a claim, so errors can remain. See [About](https://ocrap.net/about/#quality-assurance).
 
 ## 🌐 Live Site
 

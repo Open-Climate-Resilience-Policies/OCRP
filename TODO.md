@@ -42,7 +42,7 @@ _Generated 2025-12-21 · Converted to Markdown 2025-12-28 · Checked against the
 
 13. **Implement Quality GitHub Actions workflow** — **completed**
    - Build `.github/workflows/quality.yml` with the planned Jekyll build, HTML validation, accessibility (axe), and JavaScript lint jobs so manual checks become automated.
-   - All jobs, including JavaScript linting, run on every pull request.
+   - All jobs, including JavaScript linting, run on every pull request. The Policy Consistency Audit runs the full Consistency Guardian suite on every pull request and uploads its report as an artifact.
 
 14. **Automate link checker runs** — **completed**
    - Wire `scripts/find_broken_links.py` into CI or a scheduled job to catch dead/redirected citations regularly, using the redirect-rewrite flag we recently added.
