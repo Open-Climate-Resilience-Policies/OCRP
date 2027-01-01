@@ -1,5 +1,7 @@
 # Integration of Inline Link Validation into Consistency Guardian
 
+> Historical integration report: policy counts in this document reflect the library at the time it was written. The current library has 32 policies.
+
 ## Summary
 
 Successfully integrated automated validation of real-world example links into the OCRaP.ai policy quality assurance system. The new **Check 5.5: Inline Examples Verification** validates that all policies include properly formatted and accessible links to real-world precedents and case studies.

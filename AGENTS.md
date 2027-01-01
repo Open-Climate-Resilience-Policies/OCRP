@@ -7,7 +7,7 @@
 
 ## 1. Project Identity & Scope
 
-* **Name:** OCRaP.ai
+* **Name:** Open Climate Resilience Policies (OCRP)
 * **Mission:** To move governance from "Trust Us" to **"Verify Everything."**
 * **Repository Type:** Public GitHub Pages site built with Jekyll
 * **Content:** Climate resilience policy library (markdown in `_policies/`) and public-facing interactive tools (static HTML/CSS/JS)
@@ -399,25 +399,25 @@ AI agents **must not** without explicit human approval:
 
 ---
 
-## 10. Quality Enforcement Model (Phased)
+## 10. Quality Enforcement Model
 
-This project uses a phased approach to quality enforcement to avoid blocking deployment while pages and tools are still stabilizing.
+Manual judgment remains essential for policy content and accessibility. Automated checks catch regressions and are now enforced in GitHub Actions.
 
-### Phase 1: Manual enforcement (current)
-All requirements below are mandatory, but verified manually.
+### Phase 1: Manual judgment (ongoing)
+Policy content, source-to-claim verification, and manual accessibility testing remain human responsibilities. The Consistency Guardian and other tools assist these reviews.
 
-### Phase 2: Automated enforcement (planned)
-Once the site builds reliably, these checks become enforced via GitHub Actions. No new requirements are introduced at that point; automation only enforces what already exists.
+### Phase 2: Automated enforcement (active)
+GitHub Actions run the Jekyll build, HTML validation, accessibility and behavior tests, script tests, JavaScript lint, the Consistency Guardian audit, link checking, and security/privacy checks. Automation enforces the existing requirements; it does not replace human review.
 
 ---
 
-## 11. Planned GitHub Actions (Not Yet Enforced)
+## 11. GitHub Actions
 
-The following checks are defined as requirements but are not yet enforced automatically. They must be run locally or manually until CI is enabled.
+The following checks are defined as requirements and enforced automatically by `.github/workflows/quality.yml` and `.github/workflows/link-check.yml`.
 
 ### Workflow Configuration
 
-**File:** `.github/workflows/quality.yml` (to be created)
+**File:** `.github/workflows/quality.yml` (active)
 
 **CI Assumptions:**
 - Runs on: `ubuntu-latest`
@@ -503,7 +503,8 @@ test -f _site/index.html
 - **`find_broken_links.py`** - Scans official_sources, background_reading and policy text for dead URLs
 - **`apply_wayback_replacements.py`** - Auto-archives dead links via Wayback Machine
 - **`detect_redundancy.py`** - Identifies overlapping policies
-- **`build_taxonomy.py`** - Generates policy taxonomy
+- **`build_knowledge.py`** - Generates taxonomy, graph, topic hubs and policy API
+- **`build_taxonomy.py`** - Backward-compatible entry point
 - **`requirements.txt`** - Python dependencies for all tools
 
 #### `/scripts/tools/` - Experimental Verification Tools (Legacy)
@@ -549,7 +550,7 @@ CSS, JavaScript, and images served to site visitors:
 - **`assets/manifest/`** - Web app manifest files
 
 ### Core Content Directories
-- **`/_policies/`** - Policy markdown source files (31 policies)
+- **`/_policies/`** - Policy markdown source files (32 policies)
 - **`/_layouts/`** - Jekyll page templates (default.html, policy.html)
 - **`/_site/`** - Generated static site (git-ignored, built by Jekyll)
 
@@ -557,7 +558,7 @@ CSS, JavaScript, and images served to site visitors:
 - **`/archive/`** - Deprecated policies, backup files (.bak), and migration records
 - **`/templates/`** - Policy authoring templates and style guides
 - **`/evidence/`** - Supporting documentation, research PDFs, and source files
-- **`/data/`** - Structured data files (taxonomy, indices)
+- **`/data/`** - Structured data files (taxonomy, JSON Schemas, glossary)
 - **`/.github/`** - GitHub workflows and Actions configuration (planned CI/CD)
 
 ---
@@ -673,4 +674,4 @@ A change is not considered complete until all of the following are true:
 
 ---
 
-*Verified by OCRaP.ai Command.*
+*Verified by OCRP Command.*

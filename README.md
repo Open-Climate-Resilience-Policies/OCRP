@@ -53,15 +53,17 @@ python -m unittest discover -s tests/scripts
 **Supporting**:
 - `archive/` — Deprecated policies and backups
 - `evidence/` — Supporting research documents
-- `data/` — Auto-generated indices and metadata
+- `data/` — Taxonomy vocabulary, JSON Schemas, glossary and locale data
 - `mcp/` — Read-only MCP server package for the knowledge API
-- `.github/` — GitHub Actions workflows (site build, accessibility tests, HTML checks, link check)
+- `.github/` — GitHub Actions workflows (site build, accessibility, behavior, HTML, link, consistency, dependency audit and JavaScript lint checks)
 
 **Knowledge layer**: See [TAXONOMY.md](TAXONOMY.md) for facets, relationships, generated API files and the build step.
 
 **Policy media**: See [POLICY_MEDIA.md](POLICY_MEDIA.md) for optional images/diagrams and alt-text requirements.
 
 **Equity and cost**: See [EQUITY_AND_COST.md](EQUITY_AND_COST.md) for the standardized policy summary fields.
+
+**Lessons learned**: See [LESSONS_LEARNED.md](LESSONS_LEARNED.md) for the wrap-up notes from building the knowledge layer and quality gates.
 
 **Full guide**: See [REPOSITORY_ORGANIZATION.md](REPOSITORY_ORGANIZATION.md)
 

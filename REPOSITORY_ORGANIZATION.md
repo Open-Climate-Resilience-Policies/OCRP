@@ -68,11 +68,11 @@ scripts/
 **Structure**:
 ```
 _policies/
-├── solar-parking.md             31 policies total
+├── solar-parking.md             32 policies total
 ├── urban-forest-management-model.md
 ├── thermal-energy-network.md
 ├── ... (one file per policy)
-└── README.md                    Policy authoring template
+└── ... (one file per policy; see templates/policy-template.md for the authoring template)
 ```
 
 **Key Principle**:
@@ -290,7 +290,7 @@ src/
 - Pin versions for reproducibility
 
 **Testing**:
-- Run against all 31 policies before committing
+- Run against all 32 policies before committing
 - Document known limitations
 
 ### JavaScript Files (`assets/js/*.js`)
@@ -422,7 +422,7 @@ src/
    - Replaced 3 municipal website restructures (Aurora, Toronto)
    - Archived 1 Wikipedia link (403 Forbidden)
    
-   Validation: 31/31 policies pass consistency_guardian"
+   Validation: 32/32 policies pass consistency_guardian"
    ```
 
 ---
@@ -435,7 +435,7 @@ src/
 | Policy example link | Inline in `_policies/*.md` | Check 5.5 validates automatically |
 | CSS styling | `assets/css/` | Manual WCAG AA review |
 | Interactive JS | `assets/js/` | `accessibility-test.js` tests |
-| Python QA tool | `scripts/` | Peer review + testing on all 31 policies |
+| Python QA tool | `scripts/` | Peer review + testing on all 32 policies |
 | Experimental tool | `scripts/tools/` | Keep, document, but don't use in workflow |
 | Archived policy | `archive/` with `.YYYY-MM-DD.bak` | Link to evidence in README |
 | Research PDF | `evidence/{policy-name}/` | Cite in official_sources |
