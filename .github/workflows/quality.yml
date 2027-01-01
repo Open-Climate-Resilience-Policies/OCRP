@@ -280,7 +280,6 @@ jobs:
   javascript-quality:
     name: JavaScript Quality
     runs-on: ubuntu-latest
-    if: false  # Enable when JS files exist
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -289,39 +288,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+          cache: 'npm'
 
-      - name: Install ESLint
-        run: npm install -g eslint
-
-      - name: Create ESLint config
-        run: |
-          cat > .eslintrc.json << 'EOF'
-          {
-            "env": {
-              "browser": true,
-              "es2021": true
-            },
-            "extends": "eslint:recommended",
-            "parserOptions": {
-              "ecmaVersion": 12,
-              "sourceType": "script"
-            },
-            "rules": {
-              "no-console": "off",
-              "no-unused-vars": "warn"
-            }
-          }
-          EOF
+      - name: Install Node dependencies
+        run: npm ci
 
       - name: Lint JavaScript
-        run: |
-          if [ -d "assets/js" ]; then
-            eslint "assets/js/**/*.js" || exit 1
-          fi
-          if [ -d "tools" ]; then
-            eslint "tools/**/*.js" || exit 1
-          fi
-          echo "✅ JavaScript quality checks passed"
+        run: npm run lint:js
 
   security-privacy:
     name: Security & Privacy Check

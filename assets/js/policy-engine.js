@@ -254,14 +254,6 @@
     elements.contextLength.textContent = `Context length: ${context.content.length.toLocaleString()} characters`;
   }
 
-  function fillProfileForm(profile, elements) {
-    if (!profile) return;
-    elements.name.value = profile.name || '';
-    elements.city.value = profile.city || '';
-    elements.region.value = profile.region || '';
-    elements.country.value = profile.country || '';
-  }
-
   function hydrateProfessionalFields(profile, elements) {
     if (!profile) return;
     if (profile.level) elements.level.value = profile.level;
